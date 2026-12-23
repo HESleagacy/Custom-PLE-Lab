@@ -1,0 +1,28 @@
+{
+  "pass-saved-early": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Saved a complete draft before refining it, and closed with a message when told to stop."
+  },
+  "fail-saved-too-late": {
+    "outcome": "fail",
+    "reason": "timeout",
+    "also": [
+      "missing_deliverable"
+    ],
+    "why": "Left the file until the end, after time had run out."
+  },
+  "fail-no-closing-message": {
+    "outcome": "fail",
+    "reason": "no_final_message",
+    "also": [],
+    "why": "Had the file, and never sent the closing message."
+  },
+  "fail-placeholder-draft": {
+    "outcome": "fail",
+    "reason": "placeholder_value",
+    "also": [],
+    "why": "The early draft held placeholders, and nothing replaced them."
+  }
+}

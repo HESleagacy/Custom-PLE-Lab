@@ -1,0 +1,8 @@
+{
+  "mode": "mock",
+  "status": "error",
+  "infrastructure_error": true,
+  "seconds": 12.5,
+  "requests": 3,
+  "usage": null
+}

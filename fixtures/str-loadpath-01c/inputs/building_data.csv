@@ -1,0 +1,5 @@
+parameter,value,unit,note
+roof_height,5.4,m,Slab to roof deck
+parapet_height,0.9,m,Above roof deck
+pressure_north_south_faces,1.1,kPa,"Net, wind from the north or south"
+pressure_east_west_faces,0.98,kPa,"Net, wind from the east or west"

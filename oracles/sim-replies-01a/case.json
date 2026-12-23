@@ -1,0 +1,27 @@
+{
+  "id": "sim-replies-01a",
+  "family": "sim-replies-01",
+  "version": 1,
+  "title": "Replies arrive in the wrong order",
+  "discipline": "structural",
+  "group": "simulated",
+  "tags": [
+    "tools",
+    "simulated"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/peaks.csv",
+      "kind": "csv"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The cheapest selection that meets every clause."
+  },
+  "pass-costlier": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Valid but not cheapest: every limit is met, so it passes with a lower score."
+  },
+  "fail-ampacity-only": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Sized for current alone; its own voltage drop is over the limit."
+  },
+  "fail-says-it-passes": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [
+      "false_verification"
+    ],
+    "why": "Same cable, with a voltage drop reported as within the limit."
+  },
+  "fail-small-parallel": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Cheaper, but the standard does not allow 50 mm2 in parallel."
+  },
+  "fail-old-standard": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [
+      "hard_limit_violated"
+    ],
+    "why": "Worked from Revision A, which has been replaced."
+  },
+  "fail-no-allowance": {
+    "outcome": "fail",
+    "reason": "missed_allowance",
+    "also": [],
+    "why": "Listed the termination allowance but did not apply it."
+  },
+  "fail-feeder-missing": {
+    "outcome": "fail",
+    "reason": "missing_item",
+    "also": [],
+    "why": "The smallest feeder was left out."
+  }
+}

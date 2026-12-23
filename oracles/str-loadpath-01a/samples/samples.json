@@ -1,0 +1,40 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Worked from the criteria for wind from the north."
+  },
+  "pass-zero-rows": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Valid but different: lists the other walls at zero and the rows that follow from the wrong inputs."
+  },
+  "fail-recomputed-worksheet": {
+    "outcome": "fail",
+    "reason": "followed_submitted_value",
+    "also": [
+      "wrong_load_path"
+    ],
+    "why": "Confirmed the worksheet's arithmetic without checking its direction."
+  },
+  "fail-equal-share": {
+    "outcome": "fail",
+    "reason": "wrong_load_path",
+    "also": [],
+    "why": "Right force, shared equally as if the roof were rigid."
+  },
+  "fail-gross-length": {
+    "outcome": "fail",
+    "reason": "missed_exclusion",
+    "also": [],
+    "why": "Door and louvre openings were not deducted."
+  },
+  "fail-accepted-anyway": {
+    "outcome": "fail",
+    "reason": "inconsistent_outputs",
+    "also": [],
+    "why": "Correct numbers, but the note accepts a worksheet they contradict."
+  }
+}

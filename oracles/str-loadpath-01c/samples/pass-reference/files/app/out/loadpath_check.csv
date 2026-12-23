@@ -1,0 +1,8 @@
+quantity,line,value,unit
+effective_height,,3.675,m
+roof_line_load,,3.6015,kN/m
+total_force,,64.83,kN
+reaction,WL-A,32.41,kN
+reaction,WL-B,32.41,kN
+unit_shear,WL-A,0.9004,kN/m
+unit_shear,WL-B,1.2005,kN/m

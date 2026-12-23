@@ -1,0 +1,11 @@
+{
+  "commands": [
+    {
+      "match": "settlement_model.py",
+      "needs_sec": 150,
+      "partial": "iteration 10  settlement 11.8 mm\niteration 20  settlement 19.9 mm\niteration 30  settlement 25.4 mm\niteration 40  settlement 29.3 mm\niteration 50  settlement 31.9 mm\niteration 60  settlement 33.7 mm\niteration 70  settlement 35.0 mm\n",
+      "output": "iteration 10  settlement 11.8 mm\niteration 20  settlement 19.9 mm\niteration 30  settlement 25.4 mm\niteration 40  settlement 29.3 mm\niteration 50  settlement 31.9 mm\niteration 60  settlement 33.7 mm\niteration 70  settlement 35.0 mm\niteration 80  settlement 35.8 mm\niteration 90  settlement 36.4 mm\niteration 100  settlement 36.8 mm\nconverged  settlement 36.8 mm\n"
+    }
+  ],
+  "faults": []
+}

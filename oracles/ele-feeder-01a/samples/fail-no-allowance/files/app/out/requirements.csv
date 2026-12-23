@@ -1,0 +1,7 @@
+requirement,document,revision,clause,value,unit
+running_current_factor,ES-210,B,4.1,1.25,
+voltage_drop_limit,ES-210,B,4.3,3.0,%
+length_allowance_per_end,ES-210,B,4.4,5,m
+parallel_minimum_size,ES-210,B,4.5,70,mm2
+parallel_maximum_sets,ES-210,B,4.5,3,sets
+life_safety_minimum_size,ES-210,B,4.6,50,mm2

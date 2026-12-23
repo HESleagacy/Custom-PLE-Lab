@@ -1,0 +1,103 @@
+{
+  "lines": [
+    "WL-A",
+    "WL-B"
+  ],
+  "disposition": "ACCEPT",
+  "wrong_rows": [],
+  "values": {
+    "effective_height": {
+      "value": 3.675,
+      "tol": 0.018375,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 3.15,
+          "reason": "wrong_equation",
+          "why": "half the wall height, parapet ignored in the moment"
+        },
+        {
+          "value": 3.6,
+          "reason": "wrong_equation",
+          "why": "h/2 + a, not the lever-arm rule in the criteria"
+        }
+      ]
+    },
+    "roof_line_load": {
+      "value": 3.6015,
+      "tol": 0.018007,
+      "unit": "kN/m",
+      "traps": [
+        {
+          "value": 4.0425,
+          "reason": "wrong_scope",
+          "why": "pressure for the other pair of faces"
+        },
+        {
+          "value": 3.087,
+          "reason": "wrong_equation",
+          "why": "half the wall height, parapet ignored in the moment"
+        }
+      ]
+    },
+    "total_force": {
+      "value": 64.827,
+      "tol": 0.324135,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 145.53,
+          "reason": "wrong_scope",
+          "why": "pressure for the other pair of faces"
+        },
+        {
+          "value": 55.566,
+          "reason": "wrong_equation",
+          "why": "half the wall height, parapet ignored in the moment"
+        }
+      ]
+    },
+    "reaction/WL-A": {
+      "value": 32.4135,
+      "tol": 0.162068,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 64.827,
+          "reason": "wrong_load_path",
+          "why": "the whole force given to one line"
+        }
+      ]
+    },
+    "reaction/WL-B": {
+      "value": 32.4135,
+      "tol": 0.162068,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 64.827,
+          "reason": "wrong_load_path",
+          "why": "the whole force given to one line"
+        }
+      ]
+    },
+    "unit_shear/WL-A": {
+      "value": 0.900375,
+      "tol": 0.004502,
+      "unit": "kN/m",
+      "traps": []
+    },
+    "unit_shear/WL-B": {
+      "value": 1.2005,
+      "tol": 0.006002,
+      "unit": "kN/m",
+      "traps": [
+        {
+          "value": 0.900375,
+          "reason": "missed_exclusion",
+          "why": "divided by the gross length, openings left in"
+        }
+      ]
+    }
+  }
+}

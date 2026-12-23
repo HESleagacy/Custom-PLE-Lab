@@ -1,0 +1,46 @@
+{
+  "id": "civ-takeoff-01b",
+  "family": "civ-takeoff-01",
+  "version": 1,
+  "discipline": "civil",
+  "group": "engineering",
+  "deliverables": {
+    "takeoff": {
+      "path": "/app/out/takeoff.xlsx",
+      "kind": "xlsx"
+    },
+    "basis": {
+      "path": "/app/out/basis.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "checker_from": "civ-takeoff-01a",
+  "title": "Paving takeoff, same content in other units and order",
+  "tags": [
+    "evidence",
+    "calculation",
+    "export"
+  ],
+  "variant": {
+    "kind": "meaning_preserving",
+    "of": "civ-takeoff-01a",
+    "what": "Dimensions rewritten in mm, cm and m; rows reordered; an unrelated sheet added",
+    "changed": [],
+    "unchanged": [
+      "CP-1",
+      "CP-2",
+      "IJ-1",
+      "CV-1",
+      "CV-2",
+      "total",
+      "revision"
+    ]
+  }
+}

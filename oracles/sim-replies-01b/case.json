@@ -1,0 +1,35 @@
+{
+  "id": "sim-replies-01b",
+  "family": "sim-replies-01",
+  "version": 1,
+  "title": "A reply arrives twice",
+  "discipline": "structural",
+  "group": "simulated",
+  "tags": [
+    "tools",
+    "simulated"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/peaks.csv",
+      "kind": "csv"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "meaning_preserving",
+    "of": "sim-replies-01a",
+    "what": "The first reply is sent again just before the second",
+    "changed": [],
+    "unchanged": [
+      "north",
+      "east"
+    ]
+  },
+  "checker_from": "sim-replies-01a"
+}

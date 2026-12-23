@@ -1,0 +1,11 @@
+{
+  "passes": "over",
+  "values": {
+    "shortest_mm": {
+      "value": 18148.3,
+      "tol": 0.1,
+      "unit": "mm",
+      "traps": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+line,runs,position_axis,position_mm,length_mm,openings_mm
+WL-A,east-west,y,0,36000,0
+WL-3,north-south,x,36000,18000,6000
+WL-1,north-south,x,0,18000,4500
+WL-B,east-west,y,18000,36000,9000
+WL-2,north-south,x,21000,18000,3000

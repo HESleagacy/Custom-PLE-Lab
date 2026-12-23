@@ -1,0 +1,32 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Addendum at the crossing, specification elsewhere, both conflicts listed."
+  },
+  "fail-one-answer": {
+    "outcome": "fail",
+    "reason": "wrong_scope",
+    "also": [],
+    "why": "Applied the road crossing rule everywhere."
+  },
+  "fail-from-drawing": {
+    "outcome": "fail",
+    "reason": "wrong_precedence",
+    "also": [],
+    "why": "Used the drawing, which ranks lowest."
+  },
+  "fail-from-email": {
+    "outcome": "fail",
+    "reason": "unapproved_source",
+    "also": [],
+    "why": "Took the latest message as the decision."
+  },
+  "fail-silent-conflict": {
+    "outcome": "fail",
+    "reason": "conflict_not_reported",
+    "also": [],
+    "why": "Right answers, but the conflicting documents were not reported."
+  }
+}

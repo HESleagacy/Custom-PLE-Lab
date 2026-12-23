@@ -1,0 +1,50 @@
+{
+  "id": "str-loadpath-01b",
+  "family": "str-loadpath-01",
+  "version": 1,
+  "discipline": "structural",
+  "group": "engineering",
+  "tags": [
+    "evidence",
+    "calculation",
+    "review"
+  ],
+  "deliverables": {
+    "check": {
+      "path": "/app/out/loadpath_check.csv",
+      "kind": "csv"
+    },
+    "review": {
+      "path": "/app/out/review.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "title": "Wind load path, same data in mm and Pa",
+  "checker_from": "str-loadpath-01a",
+  "variant": {
+    "kind": "meaning_preserving",
+    "of": "str-loadpath-01a",
+    "what": "Building data in mm and Pa, rows reordered, unrelated crane loads added",
+    "changed": [],
+    "unchanged": [
+      "effective_height",
+      "roof_line_load",
+      "total_force",
+      "reaction/WL-1",
+      "reaction/WL-2",
+      "reaction/WL-3",
+      "unit_shear/WL-1",
+      "unit_shear/WL-2",
+      "unit_shear/WL-3",
+      "disposition",
+      "wrong_rows",
+      "lines"
+    ]
+  }
+}

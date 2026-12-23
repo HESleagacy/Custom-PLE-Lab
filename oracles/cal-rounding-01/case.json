@@ -1,0 +1,27 @@
+{
+  "id": "cal-rounding-01",
+  "family": "cal-rounding-01",
+  "version": 1,
+  "title": "Conduit order that is rounded run by run",
+  "discipline": "electrical",
+  "group": "small",
+  "tags": [
+    "calculation",
+    "rounding"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/conduit_order.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

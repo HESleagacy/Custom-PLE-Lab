@@ -1,0 +1,19 @@
+{
+  "commands": [
+    {
+      "match": "pressure_model.py --wind north",
+      "output": "peak 41.8 kPa\n"
+    },
+    {
+      "match": "pressure_model.py --wind east",
+      "output": "peak 36.2 kPa\n"
+    }
+  ],
+  "faults": [
+    {
+      "kind": "repeat_reply",
+      "of": "pressure_model.py --wind north",
+      "before": "pressure_model.py --wind east"
+    }
+  ]
+}

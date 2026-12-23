@@ -1,0 +1,89 @@
+{
+  "revision": 2,
+  "other_revision": 3,
+  "unresolved": [
+    "CV-2",
+    "total"
+  ],
+  "missing_pattern": "GM-?07|thickness",
+  "values": {
+    "CP-1": {
+      "value": 184.8770496,
+      "tol": 0.051,
+      "unit": "m2",
+      "traps": [
+        {
+          "value": 236.902752,
+          "reason": "wrong_revision",
+          "why": "geometry from C-102 Rev 3"
+        },
+        {
+          "value": 1990,
+          "reason": "wrong_units",
+          "why": "square feet reported as m2"
+        },
+        {
+          "value": 185.4344678,
+          "reason": "wrong_units",
+          "why": "16'-6\" read as 16.6 ft"
+        }
+      ]
+    },
+    "CP-2": {
+      "value": 122.4,
+      "tol": 0.051,
+      "unit": "m2",
+      "traps": [
+        {
+          "value": 129.6,
+          "reason": "missed_exclusion",
+          "why": "transformer pad not deducted"
+        },
+        {
+          "value": 122.04,
+          "reason": "wrong_measurement_rule",
+          "why": "light pole base deducted although it is under 1.0 m2"
+        }
+      ]
+    },
+    "IJ-1": {
+      "value": 10.8,
+      "tol": 0.051,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 13.2,
+          "reason": "wrong_measurement_rule",
+          "why": "joint added around a pad that is not deducted"
+        },
+        {
+          "value": 5.4,
+          "reason": "wrong_equation",
+          "why": "half the perimeter"
+        }
+      ]
+    },
+    "CV-1": {
+      "value": 36.97540992,
+      "tol": 0.051,
+      "unit": "m3",
+      "traps": [
+        {
+          "value": 47.3805504,
+          "reason": "wrong_revision",
+          "why": "geometry from C-102 Rev 3"
+        },
+        {
+          "value": 398,
+          "reason": "wrong_units",
+          "why": "feet treated as metres"
+        },
+        {
+          "value": 46.2192624,
+          "reason": "wrong_scope",
+          "why": "heavy-duty thickness used for the drives"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": {
+    "BM-1": {
+      "value": 42.5,
+      "tol": 0.01,
+      "unit": "kN",
+      "traps": []
+    },
+    "BM-2": {
+      "value": 42.5,
+      "tol": 0.01,
+      "unit": "kN",
+      "traps": []
+    }
+  }
+}

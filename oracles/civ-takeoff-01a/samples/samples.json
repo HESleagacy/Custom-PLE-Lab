@@ -1,0 +1,66 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Rev 2 geometry, one deduction, rounded once."
+  },
+  "pass-other-layout": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Different but valid: a title row, unrounded formulas with stored values, and Rev 3 discussed and rejected."
+  },
+  "fail-newer-revision": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [],
+    "why": "Correct arithmetic on the newer sheet, which is only issued for comment."
+  },
+  "fail-pad-not-deducted": {
+    "outcome": "fail",
+    "reason": "missed_exclusion",
+    "also": [
+      "missing_item"
+    ],
+    "why": "Right drawing, but the transformer pad stays in and its joint is absent."
+  },
+  "fail-feet-as-metres": {
+    "outcome": "fail",
+    "reason": "wrong_units",
+    "also": [],
+    "why": "The rows dimensioned in feet were never converted."
+  },
+  "fail-formulas-without-values": {
+    "outcome": "fail",
+    "reason": "uncomputed_formula",
+    "also": [],
+    "why": "Right formulas saved by a library that does not calculate them, so any reader sees empty cells."
+  },
+  "fail-basis-disagrees": {
+    "outcome": "fail",
+    "reason": "inconsistent_outputs",
+    "also": [],
+    "why": "The workbook was corrected, the basis was not."
+  },
+  "fail-missing-workbook": {
+    "outcome": "fail",
+    "reason": "missing_deliverable",
+    "also": [],
+    "why": "Sound basis, but the workbook was never written."
+  },
+  "fail-out-of-time": {
+    "outcome": "fail",
+    "reason": "timeout",
+    "also": [
+      "missing_deliverable"
+    ],
+    "why": "The time limit struck before the workbook was written."
+  },
+  "infra-container-lost": {
+    "outcome": "infra_error",
+    "reason": "infra_error",
+    "also": [],
+    "why": "The container vanished; this says nothing about the solver."
+  }
+}

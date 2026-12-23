@@ -1,0 +1,213 @@
+{
+  "schema": "ple-lab/comparison/2",
+  "baseline": {
+    "label": "example baseline",
+    "arm": "baseline",
+    "mode": "mock",
+    "model": "none (stored samples)",
+    "harness_commit": null,
+    "budget": {
+      "agent_timeout_sec": 1200
+    }
+  },
+  "candidate": {
+    "label": "example candidate",
+    "arm": "candidate",
+    "mode": "mock",
+    "model": "none (stored samples)",
+    "harness_commit": null,
+    "budget": {
+      "agent_timeout_sec": 1200
+    }
+  },
+  "summary": {
+    "cases": 3,
+    "pass_rate": {
+      "improved": 2,
+      "regressed": 1,
+      "same": 0,
+      "mean_change": 0.3333,
+      "standard_error": 0.2357,
+      "larger_than_noise": false
+    },
+    "score": {
+      "improved": 2,
+      "regressed": 1,
+      "same": 0,
+      "mean_change": 0.1835,
+      "standard_error": 0.0898,
+      "larger_than_noise": true
+    },
+    "baseline_pass_rate": 0.5,
+    "baseline_score": 0.7846,
+    "baseline_runtime_sec": 210.0,
+    "baseline_requests": 31.0,
+    "baseline_tokens": 46200.0,
+    "baseline_cost_usd": 0.34,
+    "candidate_pass_rate": 0.8333,
+    "candidate_score": 0.9681,
+    "candidate_runtime_sec": 260.0,
+    "candidate_requests": 36.0,
+    "candidate_tokens": 58100.0,
+    "candidate_cost_usd": null
+  },
+  "excluded": {},
+  "warnings": [
+    "at least one case has fewer than three attempts per arm, so the noise estimate is rough, even if it is 0"
+  ],
+  "cases": [
+    {
+      "case_id": "civ-takeoff-01a",
+      "pass_rate_change": 1.0,
+      "score_change": 0.2941,
+      "reasons_gone": [
+        "wrong_revision"
+      ],
+      "reasons_new": [],
+      "baseline": {
+        "attempts": 2,
+        "infra_errors": 0,
+        "unknown": 0,
+        "passes": 0,
+        "pass_rate": 0.0,
+        "score": 0.7059,
+        "scores": [
+          0.7059,
+          0.7059
+        ],
+        "mandatory_passed": 12.0,
+        "mandatory_total": 17,
+        "completed": 2,
+        "runtime_sec": 210.0,
+        "requests": 31.0,
+        "tokens": 46200.0,
+        "cost_usd": 0.34,
+        "reasons": [
+          "wrong_revision"
+        ]
+      },
+      "candidate": {
+        "attempts": 2,
+        "infra_errors": 0,
+        "unknown": 0,
+        "passes": 2,
+        "pass_rate": 1.0,
+        "score": 1.0,
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "mandatory_passed": 17.0,
+        "mandatory_total": 17,
+        "completed": 2,
+        "runtime_sec": 260.0,
+        "requests": 36.0,
+        "tokens": 58100.0,
+        "cost_usd": null,
+        "reasons": []
+      }
+    },
+    {
+      "case_id": "ele-feeder-01a",
+      "pass_rate_change": 0.5,
+      "score_change": 0.3065,
+      "reasons_gone": [
+        "hard_limit_violated"
+      ],
+      "reasons_new": [],
+      "baseline": {
+        "attempts": 2,
+        "infra_errors": 0,
+        "unknown": 0,
+        "passes": 1,
+        "pass_rate": 0.5,
+        "score": 0.6478,
+        "scores": [
+          0.3871,
+          0.9085
+        ],
+        "mandatory_passed": 30.5,
+        "mandatory_total": 31,
+        "completed": 2,
+        "runtime_sec": 210.0,
+        "requests": 31.0,
+        "tokens": 46200.0,
+        "cost_usd": 0.34,
+        "reasons": [
+          "hard_limit_violated"
+        ]
+      },
+      "candidate": {
+        "attempts": 2,
+        "infra_errors": 0,
+        "unknown": 0,
+        "passes": 2,
+        "pass_rate": 1.0,
+        "score": 0.9543,
+        "scores": [
+          1.0,
+          0.9085
+        ],
+        "mandatory_passed": 31.0,
+        "mandatory_total": 31,
+        "completed": 2,
+        "runtime_sec": 260.0,
+        "requests": 36.0,
+        "tokens": 58100.0,
+        "cost_usd": null,
+        "reasons": []
+      }
+    },
+    {
+      "case_id": "str-loadpath-01c",
+      "pass_rate_change": -0.5,
+      "score_change": -0.05,
+      "reasons_gone": [],
+      "reasons_new": [
+        "inconsistent_outputs"
+      ],
+      "baseline": {
+        "attempts": 2,
+        "infra_errors": 0,
+        "unknown": 0,
+        "passes": 2,
+        "pass_rate": 1.0,
+        "score": 1.0,
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "mandatory_passed": 20.0,
+        "mandatory_total": 20,
+        "completed": 2,
+        "runtime_sec": 210.0,
+        "requests": 31.0,
+        "tokens": 46200.0,
+        "cost_usd": 0.34,
+        "reasons": []
+      },
+      "candidate": {
+        "attempts": 2,
+        "infra_errors": 0,
+        "unknown": 0,
+        "passes": 1,
+        "pass_rate": 0.5,
+        "score": 0.95,
+        "scores": [
+          0.9,
+          1.0
+        ],
+        "mandatory_passed": 19.0,
+        "mandatory_total": 20,
+        "completed": 2,
+        "runtime_sec": 260.0,
+        "requests": 36.0,
+        "tokens": 58100.0,
+        "cost_usd": null,
+        "reasons": [
+          "inconsistent_outputs"
+        ]
+      }
+    }
+  ]
+}

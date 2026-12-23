@@ -1,0 +1,4 @@
+feeder,service,running_current_a,power_factor,route_length_m,ambient_factor,grouping_factor,life_safety
+F1,Remote intake pump,120,0.85,200,0.91,0.88,no
+F2,Main pump switchboard,190,0.9,35,0.87,0.79,no
+F3,Smoke exhaust fan,42,0.88,48,0.91,1.0,yes

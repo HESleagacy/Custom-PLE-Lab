@@ -1,0 +1,20 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Checked every combination in both directions."
+  },
+  "fail-gravity-factor": {
+    "outcome": "fail",
+    "reason": "wrong_combination",
+    "also": [],
+    "why": "Used the combination with the larger factors, where the dead load hides the uplift."
+  },
+  "fail-unfactored": {
+    "outcome": "fail",
+    "reason": "wrong_combination",
+    "also": [],
+    "why": "Did not factor the loads."
+  }
+}

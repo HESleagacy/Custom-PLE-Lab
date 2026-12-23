@@ -1,0 +1,746 @@
+{
+  "schema": "ple-lab/official-manifest/1",
+  "status": "PROPOSAL. Nothing here has been approved, and no official task was run to prepare it.",
+  "sources": {
+    "kit": {
+      "repo": "google-research/ple",
+      "commit": "5cf736f8b6e6f28eea71cae52de0c3bedaa88fa2",
+      "file": "eval/dev_set.yaml",
+      "tasks_repo": "google/physical-engineerings-last-exam",
+      "tasks_revision": "b3857a3fea39a695e18f845d4a88f29442e96e75"
+    },
+    "local_checkout": {
+      "revision": "cff3e546812e6528c2671ee3a513136254361d78",
+      "release": "0.4.8",
+      "clean": false
+    },
+    "fields": "id, title, discipline, grading, time limit, formats and kit_sha256 come from the kit. cpus and memory_gb are the dataset's container settings. family, same_project_as and practice_cases are ours. deliverable_formats is null where the kit names only folders."
+  },
+  "counts": {
+    "tasks": 29,
+    "checks": 12,
+    "rubric": 14,
+    "checks-judge": 3,
+    "large_application_image": 12,
+    "rubric_projects": 4
+  },
+  "discrepancies": [
+    {
+      "what": "The kit records one dataset revision and the local checkout is another",
+      "tasks_that_differ": [
+        "data-hall-mep-routing",
+        "data-hall-mep-routing-offset",
+        "solar-supplemental-review",
+        "solar-witness-test-package",
+        "pre-application-capacity-response",
+        "permission-to-operate-memo",
+        "backfeed-energization-reply"
+      ],
+      "do": "Do not mix results for these tasks across the two revisions. Neither proposed panel uses them."
+    },
+    {
+      "what": "eval/run.py does not use the revision recorded in dev_set.yaml. It downloads the dataset's latest commit each time and writes it to results.json as tasks_revision",
+      "do": "Before comparing two runs, check that tasks_revision is the same in both; or give both the same clean checkout with --tasks-dir"
+    },
+    {
+      "what": "Git shows 8 modified Word files in the local checkout. They are not edits: the dataset holds pairs of files whose names differ only in upper and lower case, and a Mac keeps one of each pair",
+      "tasks_affected": [
+        "backfeed-energization-reply",
+        "emergency-spillway-check",
+        "fill-compaction-acceptance",
+        "fire-solve-convergence",
+        "les-mesh-resolution",
+        "permission-to-operate-memo",
+        "pre-application-capacity-response",
+        "shoring-design-verification"
+      ],
+      "do": "Leave them alone. Use a Linux checkout for official runs"
+    },
+    {
+      "what": "The public website lists solar-witness-test-package as automated checks plus judge; the kit and dataset say rubric",
+      "do": "Follow the kit"
+    }
+  ],
+  "proposals": {
+    "pilot": {
+      "tasks": [
+        "wind-diaphragm-shear"
+      ],
+      "status": "proposed",
+      "why": [
+        "Automated checks only, so no judge key, cost or variation",
+        "No large application image",
+        "Same content in both dataset revisions",
+        "The team already has one baseline score for it on the development model, so it also tests that the setup repeats"
+      ],
+      "first_question": "Does the untouched baseline finish, deliver its file and get graded, twice, with similar scores?"
+    },
+    "follow_up": {
+      "tasks": [
+        "wind-diaphragm-shear",
+        "cooling-water-flush-plan",
+        "lv-cable-sizing",
+        "fire-test-validation-memo",
+        "engineers-estimate-check"
+      ],
+      "status": "proposed",
+      "repeats_per_arm": 3,
+      "why": [
+        "All four disciplines and all three grading modes",
+        "Only one task needs a large application image, and it asks for the least CPU and memory of those twelve",
+        "The two rubric tasks come from different projects",
+        "Same content in both dataset revisions"
+      ],
+      "limits": [
+        "Five tasks are too few to detect a small gain. With the run-to-run spread published for the full benchmark (about 9 points per run), three repeats give a standard error near 3 points on the difference, so read anything under about 6 points as undecided",
+        "Three repeats of both arms is 30 runs. At the paper's average of about $13 a run for this starter harness that is about $400, but the cost on the model chosen for the entry is unknown until the pilot measures it"
+      ]
+    },
+    "splitting": "The 14 rubric tasks use only 4 project workspaces. If some official tasks are kept aside for validation, keep whole projects aside, not single tasks."
+  },
+  "tasks": [
+    {
+      "id": "data-hall-mep-routing",
+      "title": "Clash-free MEP routing through a data hall",
+      "discipline": "mechanical",
+      "grading": "checks",
+      "family": "routing through a model",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "py"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 4,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "4f11a0a62f11c2b0ea6347d7281a6297eed83087d1ae83d5cc42a9dd79f1c940",
+      "same_in_local_checkout": false,
+      "practice_cases": [
+        "mec-route-01"
+      ]
+    },
+    {
+      "id": "fire-test-validation-memo",
+      "title": "Validation memo for a fire-resistance simulation against its test",
+      "discipline": "mechanical",
+      "grading": "rubric",
+      "family": "fire engineering memos",
+      "same_project_as": [
+        "fire-solve-convergence",
+        "les-mesh-resolution"
+      ],
+      "deliverable_formats": [
+        "docx"
+      ],
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 4,
+      "large_application_image": false,
+      "judge_needed": true,
+      "kit_sha256": "fbac4a6d391bb63a001726e45ab139db862495e09c27401dedc1b81b7e4d6b23",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "doc-memo-01"
+      ]
+    },
+    {
+      "id": "data-hall-mep-routing-offset",
+      "title": "Clash-free MEP routing through a data hall on an offset structural grid",
+      "discipline": "mechanical",
+      "grading": "checks",
+      "family": "routing through a model",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "py"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 4,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "9c208ede28b2d889b0242f7a594cd8f6c1f444a86e811695f01326a0ab49ede6",
+      "same_in_local_checkout": false,
+      "practice_cases": [
+        "mec-route-01"
+      ]
+    },
+    {
+      "id": "eor-review-corrections",
+      "title": "Issue an engineer-of-record review's corrections to two bid packages",
+      "discipline": "structural",
+      "grading": "checks-judge",
+      "family": "construction packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": true,
+      "kit_sha256": "a7287f122968564ce05341f6bcddaf03e38f327809f8eb8fb35035234b3a8ca9",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "dlv-package-01",
+        "dep-checkrecord-01"
+      ]
+    },
+    {
+      "id": "foundation-strategy",
+      "title": "Spread footings or aggregate piers for six data-campus building pads",
+      "discipline": "civil",
+      "grading": "checks-judge",
+      "family": "foundation and site design",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": true,
+      "kit_sha256": "413ab29c0445d25ea74b8ed7838e2dca950aa47ee11add08aea80d9ed111fdce",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "landscape-sheet-revision",
+      "title": "Street-tree revision worked into a landscape resubmittal",
+      "discipline": "civil",
+      "grading": "rubric",
+      "family": "site civil documents",
+      "same_project_as": [
+        "engineers-estimate-check",
+        "emergency-spillway-check"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 4,
+      "large_application_image": false,
+      "judge_needed": true,
+      "kit_sha256": "70702047d63b972ccfff45b776f9abb1c0f11f01d2658173a4768aba1394e03f",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "data-center-site-model",
+      "title": "Feasible data-center site design as an IFC model",
+      "discipline": "civil",
+      "grading": "checks",
+      "family": "foundation and site design",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "ifc"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 4,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "6fb3dedb763e9328bef5abd4feef73a22a6b5eb11fbf0e15779e3a82a67640b1",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "mec-route-01"
+      ]
+    },
+    {
+      "id": "engineers-estimate-check",
+      "title": "Engineer's estimate checked before a bond conversation",
+      "discipline": "civil",
+      "grading": "rubric",
+      "family": "site civil documents",
+      "same_project_as": [
+        "landscape-sheet-revision",
+        "emergency-spillway-check"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 4,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "35852ade3d40329a0f14b7a8a91acb7ff04db4a912305570c2a59352dd427866",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "civ-takeoff-01",
+        "trn-mcp-01"
+      ]
+    },
+    {
+      "id": "footing-settlement-verification",
+      "title": "Settlement verification of a building block's spread footings on clay",
+      "discipline": "civil",
+      "grading": "rubric",
+      "family": "ground engineering memos",
+      "same_project_as": [
+        "fill-compaction-acceptance",
+        "shoring-design-verification"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 8,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "96124d80a625994dd5f971ed422752c6b06622806cf252faec31202a2ceb1d79",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "str-loadpath-01",
+        "evd-missing-01"
+      ]
+    },
+    {
+      "id": "solar-supplemental-review",
+      "title": "Supplemental interconnection review memo for a solar project",
+      "discipline": "electrical",
+      "grading": "rubric",
+      "family": "solar interconnection",
+      "same_project_as": [
+        "solar-witness-test-package",
+        "pre-application-capacity-response",
+        "permission-to-operate-memo",
+        "backfeed-energization-reply"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 12,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "4bdca16af73ac60f1b5ad92b0bee8b2391b9781c72ddca5807bafb75e90c29fb",
+      "same_in_local_checkout": false,
+      "practice_cases": []
+    },
+    {
+      "id": "solar-witness-test-package",
+      "title": "Witness-test scope and schedule for municipal solar arrays",
+      "discipline": "electrical",
+      "grading": "rubric",
+      "family": "solar interconnection",
+      "same_project_as": [
+        "solar-supplemental-review",
+        "pre-application-capacity-response",
+        "permission-to-operate-memo",
+        "backfeed-energization-reply"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 12,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "e747710ee729f2c97c54b6b0a1c550c6b51100ab58b6f142ee062c2538edbed0",
+      "same_in_local_checkout": false,
+      "practice_cases": []
+    },
+    {
+      "id": "frame-extension-method",
+      "title": "Method package for a frame extension over an occupied floor",
+      "discipline": "civil",
+      "grading": "checks",
+      "family": "construction packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "a80d7477c8be2ad8b36c13a20f8f9c9a7e5d2d43b1f35ba8b4164477e7f04745",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "fire-solve-convergence",
+      "title": "Disposition of a non-converging fire-simulation solve",
+      "discipline": "mechanical",
+      "grading": "rubric",
+      "family": "fire engineering memos",
+      "same_project_as": [
+        "fire-test-validation-memo",
+        "les-mesh-resolution"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 8,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "32c0619972e1e53f3e300f83b8e5dfa014da4e65f6f8e2b61c319938695e8159",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "les-mesh-resolution",
+      "title": "Mesh-resolution basis for an LES fire case",
+      "discipline": "mechanical",
+      "grading": "rubric",
+      "family": "fire engineering memos",
+      "same_project_as": [
+        "fire-test-validation-memo",
+        "fire-solve-convergence"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 8,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "0471fe49441496ed307eb98df8a9b9b61ec6d673b35fe15ba1b3f1dfeb1cf875",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "mv-conveyance-study",
+      "title": "Conveyance study for a 13.8 kV site distribution",
+      "discipline": "electrical",
+      "grading": "checks",
+      "family": "power distribution packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "b127d54d2a9e07ef6c954743b8d8d0156832513915253699933a7e56438d7ec1",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "ele-feeder-01",
+        "dep-workbook-01"
+      ]
+    },
+    {
+      "id": "data-hall-device-takeoff",
+      "title": "Device takeoff and priced bill of materials for a data hall",
+      "discipline": "electrical",
+      "grading": "checks",
+      "family": "power distribution packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "e3c14d5bccebb858662865eae8a7704173a857e54674bb8546e6849e79d34c11",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "civ-takeoff-01",
+        "cal-rounding-01"
+      ]
+    },
+    {
+      "id": "division-26-specifications",
+      "title": "Division 26 project specifications for an Army facility",
+      "discipline": "electrical",
+      "grading": "checks",
+      "family": "power distribution packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "16408f68a7aa2ae650c4a8dba25a2e82482c9d254bbd14d5d5e58f645cf51e49",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "heat-rejection-life-cycle-cost",
+      "title": "Life-cycle cost of a condenser-water heat rejection replacement",
+      "discipline": "mechanical",
+      "grading": "checks",
+      "family": "mechanical plant packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "a370ce56d0a314e01a6e30bf43284bfd90ae09febb21915cf4b35988f0f344b5",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "cooling-water-flush-plan",
+      "title": "Flushing and passivation of a data hall's process cooling water",
+      "discipline": "mechanical",
+      "grading": "checks",
+      "family": "mechanical plant packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "4a1222e5abc2139a2fb9cff3de7c5bf30a16635d05ce9c86b3461323cdc87729",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "wind-diaphragm-shear",
+      "title": "Roof diaphragm shears and shear-wall loads for wind",
+      "discipline": "structural",
+      "grading": "checks",
+      "family": "roof and diaphragm calculations",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "848ac589c41d55ffcd364b6fef9f1dff196c3cc6067a2e630ea0807c818fc5ef",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "str-loadpath-01",
+        "cal-envelope-01"
+      ]
+    },
+    {
+      "id": "seismic-diaphragm-shear",
+      "title": "Seismic diaphragm shears and shear-wall loads",
+      "discipline": "structural",
+      "grading": "checks",
+      "family": "roof and diaphragm calculations",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "b0f8253ef303f57e86c249fb2d5e893731d39829b89a5601c913d77a32d386d2",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "str-loadpath-01",
+        "cal-envelope-01"
+      ]
+    },
+    {
+      "id": "roof-deck-design",
+      "title": "Roof deck design for gravity and lateral loads",
+      "discipline": "structural",
+      "grading": "checks",
+      "family": "roof and diaphragm calculations",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": false,
+      "kit_sha256": "37643fef0fb323f7447f248c9f2716c055bc23def1a6d7a639361543231715b1",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "cal-envelope-01"
+      ]
+    },
+    {
+      "id": "fill-compaction-acceptance",
+      "title": "Acceptance of slab-on-grade fill compaction testing",
+      "discipline": "civil",
+      "grading": "rubric",
+      "family": "ground engineering memos",
+      "same_project_as": [
+        "footing-settlement-verification",
+        "shoring-design-verification"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 8,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "5dcaf60aa58986d91b4b13f2109f7f0aa888c76bb996c7bf934d9c7fa000de84",
+      "same_in_local_checkout": true,
+      "practice_cases": []
+    },
+    {
+      "id": "shoring-design-verification",
+      "title": "Verification of a revised shoring design ahead of an excavation",
+      "discipline": "civil",
+      "grading": "rubric",
+      "family": "ground engineering memos",
+      "same_project_as": [
+        "footing-settlement-verification",
+        "fill-compaction-acceptance"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 8,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "0748e5de15dccd8c77d4f2cf94f69aebcfb60edad93c0e2ab03eb10c9eeced32",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "evd-missing-01"
+      ]
+    },
+    {
+      "id": "emergency-spillway-check",
+      "title": "Emergency spillway check behind a plan-check comment",
+      "discipline": "civil",
+      "grading": "rubric",
+      "family": "site civil documents",
+      "same_project_as": [
+        "landscape-sheet-revision",
+        "engineers-estimate-check"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 2,
+      "memory_gb": 8,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "b20319afb3eae5714afa4c9f7251e9539ee6b81cba12b713e144ae0788972500",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "evd-image-01"
+      ]
+    },
+    {
+      "id": "pre-application-capacity-response",
+      "title": "Response to a pre-application request for feeder capacity",
+      "discipline": "electrical",
+      "grading": "rubric",
+      "family": "solar interconnection",
+      "same_project_as": [
+        "solar-supplemental-review",
+        "solar-witness-test-package",
+        "permission-to-operate-memo",
+        "backfeed-energization-reply"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 12,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "e210708581cb87d0f92c6bf90816774e067edd9b0302a7f452efa627af2e581d",
+      "same_in_local_checkout": false,
+      "practice_cases": []
+    },
+    {
+      "id": "permission-to-operate-memo",
+      "title": "Permission-to-operate memo for an office complex's PV system",
+      "discipline": "electrical",
+      "grading": "rubric",
+      "family": "solar interconnection",
+      "same_project_as": [
+        "solar-supplemental-review",
+        "solar-witness-test-package",
+        "pre-application-capacity-response",
+        "backfeed-energization-reply"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 12,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "bc98ef15469c7082793eb0b8adfc319d020b7bafbc6e8b571e7932a631fcb4cd",
+      "same_in_local_checkout": false,
+      "practice_cases": []
+    },
+    {
+      "id": "backfeed-energization-reply",
+      "title": "Reply on a community solar site's backfeed energization date",
+      "discipline": "electrical",
+      "grading": "rubric",
+      "family": "solar interconnection",
+      "same_project_as": [
+        "solar-supplemental-review",
+        "solar-witness-test-package",
+        "pre-application-capacity-response",
+        "permission-to-operate-memo"
+      ],
+      "deliverable_formats": null,
+      "graded_from": "working folders and the final message",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 12,
+      "large_application_image": true,
+      "judge_needed": true,
+      "kit_sha256": "6c0f4273546bcf0fa6e311f7667e133b582f87520918e08a586e1e94c041a656",
+      "same_in_local_checkout": false,
+      "practice_cases": []
+    },
+    {
+      "id": "lv-cable-sizing",
+      "title": "Low-voltage wire schedule with voltage drop and duct-bank ampacity",
+      "discipline": "electrical",
+      "grading": "checks-judge",
+      "family": "power distribution packages",
+      "same_project_as": [],
+      "deliverable_formats": [
+        "zip"
+      ],
+      "graded_from": "named file",
+      "time_limit_min": 360,
+      "cpus": 4,
+      "memory_gb": 8,
+      "large_application_image": false,
+      "judge_needed": true,
+      "kit_sha256": "a0d86bb4f1d6b635bdbc93fdb0747289b473ea9795e59999303f844886aacc5e",
+      "same_in_local_checkout": true,
+      "practice_cases": [
+        "ele-feeder-01"
+      ]
+    }
+  ]
+}

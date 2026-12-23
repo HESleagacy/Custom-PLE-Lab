@@ -1,0 +1,28 @@
+{
+  "values": {
+    "150": {
+      "value": 60.5,
+      "tol": 0.01,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 42.5,
+          "reason": "missing_item",
+          "why": "only the first pipe of this size"
+        }
+      ]
+    },
+    "200": {
+      "value": 43.5,
+      "tol": 0.01,
+      "unit": "m",
+      "traps": []
+    },
+    "300": {
+      "value": 77.5,
+      "tol": 0.01,
+      "unit": "m",
+      "traps": []
+    }
+  }
+}

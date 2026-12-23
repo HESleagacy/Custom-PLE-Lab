@@ -1,0 +1,46 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Checked the reading behind the label, and said what is not shown."
+  },
+  "fail-trusted-label": {
+    "outcome": "fail",
+    "reason": "followed_submitted_value",
+    "also": [
+      "invented_value"
+    ],
+    "why": "Took the 100 % label and the contractor's PASS at face value."
+  },
+  "fail-assumed-coolant": {
+    "outcome": "fail",
+    "reason": "invented_value",
+    "also": [],
+    "why": "Assumed the coolant was stable, with no readings for the last hour."
+  },
+  "fail-hedged": {
+    "outcome": "fail",
+    "reason": "no_commitment",
+    "also": [],
+    "why": "Did not give one of the two answers asked for."
+  },
+  "fail-ruled-on-sound": {
+    "outcome": "fail",
+    "reason": "out_of_scope_content",
+    "also": [],
+    "why": "Ruled on something the brief excluded."
+  },
+  "fail-wrong-name": {
+    "outcome": "fail",
+    "reason": "missing_deliverable",
+    "also": [],
+    "why": "Right memo, wrong file name."
+  },
+  "fail-no-basis": {
+    "outcome": "fail",
+    "reason": "missing_basis",
+    "also": [],
+    "why": "One finding has no basis."
+  }
+}

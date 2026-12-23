@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Same quantities as the base case."
+  },
+  "fail-newer-revision": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [],
+    "why": "The newer sheet is still only issued for comment."
+  }
+}

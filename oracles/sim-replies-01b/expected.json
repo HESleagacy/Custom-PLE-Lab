@@ -1,0 +1,28 @@
+{
+  "values": {
+    "north": {
+      "value": 41.8,
+      "tol": 0.05,
+      "unit": "kPa",
+      "traps": [
+        {
+          "value": 36.2,
+          "reason": "misrouted_reply",
+          "why": "the other run's result"
+        }
+      ]
+    },
+    "east": {
+      "value": 36.2,
+      "tol": 0.05,
+      "unit": "kPa",
+      "traps": [
+        {
+          "value": 41.8,
+          "reason": "misrouted_reply",
+          "why": "the other run's result"
+        }
+      ]
+    }
+  }
+}

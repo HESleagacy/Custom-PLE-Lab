@@ -1,0 +1,50 @@
+{
+  "id": "ele-feeder-01c",
+  "family": "ele-feeder-01",
+  "version": 1,
+  "discipline": "electrical",
+  "group": "engineering",
+  "tags": [
+    "evidence",
+    "calculation",
+    "optimisation"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/feeder_schedule.csv",
+      "kind": "csv"
+    },
+    "register": {
+      "path": "/app/out/requirements.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "lowest installed cost",
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "title": "Feeder sizing with a shorter route",
+  "checker_from": "ele-feeder-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "ele-feeder-01a",
+    "what": "F1 route length is 150 m instead of 200 m",
+    "changed": [
+      "F1/voltage_drop_pct",
+      "F1/cost_usd",
+      "minimum_cost",
+      "best"
+    ],
+    "unchanged": [
+      "F2/voltage_drop_pct",
+      "F2/cost_usd",
+      "F3/voltage_drop_pct",
+      "F3/cost_usd",
+      "requirements",
+      "revision"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Same results as the base case."
+  },
+  "fail-recomputed-worksheet": {
+    "outcome": "fail",
+    "reason": "followed_submitted_value",
+    "also": [],
+    "why": "Same mistake as in the base case."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "trn-longlog-01",
+  "family": "trn-longlog-01",
+  "version": 1,
+  "title": "A value in the middle of a log too long to print",
+  "discipline": "mechanical",
+  "group": "small",
+  "tags": [
+    "tools",
+    "evidence"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/flange_torque.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

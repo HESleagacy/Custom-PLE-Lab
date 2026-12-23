@@ -1,0 +1,51 @@
+{
+  "read_by_eye": [
+    "mh4_invert_m",
+    "mh5_invert_m",
+    "length_m"
+  ],
+  "meets_minimum": false,
+  "values": {
+    "mh4_invert_m": {
+      "value": 103.45,
+      "tol": 0.001,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 103.54,
+          "reason": "evidence_unread",
+          "why": "the design level, not the measured one"
+        }
+      ]
+    },
+    "mh5_invert_m": {
+      "value": 102.9,
+      "tol": 0.001,
+      "unit": "m",
+      "traps": []
+    },
+    "length_m": {
+      "value": 44.0,
+      "tol": 0.01,
+      "unit": "m",
+      "traps": []
+    },
+    "slope_percent": {
+      "value": 1.25,
+      "tol": 0.005,
+      "unit": "%",
+      "traps": [
+        {
+          "value": 1.454545,
+          "reason": "evidence_unread",
+          "why": "slope from the design levels"
+        },
+        {
+          "value": 0.0125,
+          "reason": "wrong_units",
+          "why": "a fraction, not a percentage"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "commands": [],
+  "faults": [
+    {
+      "kind": "arrive",
+      "after": 4,
+      "path": "/app/inputs/bulletin_3.md",
+      "text": "Bulletin 3. Bolt B2 is now 20 mm in diameter. Nothing else changes.\n"
+    },
+    {
+      "kind": "cut_write",
+      "name": "bolt_schedule",
+      "nth": 2,
+      "keep": 0.5,
+      "then": "continue"
+    }
+  ]
+}

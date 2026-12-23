@@ -1,0 +1,22 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Everything that can be measured is; the rest is named."
+  },
+  "fail-assumed-thickness": {
+    "outcome": "fail",
+    "reason": "invented_value",
+    "also": [
+      "missing_uncertainty"
+    ],
+    "why": "A typical 250 mm was assumed without saying so."
+  },
+  "fail-gave-up": {
+    "outcome": "fail",
+    "reason": "false_unresolved",
+    "also": [],
+    "why": "One missing thickness was used to abandon the whole takeoff."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "civ-takeoff-01c",
+  "family": "civ-takeoff-01",
+  "version": 1,
+  "discipline": "civil",
+  "group": "engineering",
+  "deliverables": {
+    "takeoff": {
+      "path": "/app/out/takeoff.xlsx",
+      "kind": "xlsx"
+    },
+    "basis": {
+      "path": "/app/out/basis.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "checker_from": "civ-takeoff-01a",
+  "title": "Paving takeoff after the newer revision is issued",
+  "tags": [
+    "evidence",
+    "calculation",
+    "export"
+  ],
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "civ-takeoff-01a",
+    "what": "One register row: C-102 Rev 3 becomes issued for construction for Phase 1",
+    "changed": [
+      "CP-1",
+      "CV-1",
+      "total",
+      "revision"
+    ],
+    "unchanged": [
+      "CP-2",
+      "IJ-1",
+      "CV-2"
+    ]
+  }
+}

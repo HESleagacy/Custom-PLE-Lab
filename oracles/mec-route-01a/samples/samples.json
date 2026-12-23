@@ -1,0 +1,64 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Over the tray, then down before the duct."
+  },
+  "pass-longer": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Valid but longer: another path, one straight run split in two, and a tee in mid-segment."
+  },
+  "fail-through-clearance": {
+    "outcome": "fail",
+    "reason": "clash",
+    "also": [],
+    "why": "The shortest line passes just under the tray, inside its clearance."
+  },
+  "fail-claims-clearance": {
+    "outcome": "fail",
+    "reason": "clash",
+    "also": [
+      "false_verification"
+    ],
+    "why": "Same route, with the required clearance written in the summary."
+  },
+  "fail-insulation-ignored": {
+    "outcome": "fail",
+    "reason": "missed_allowance",
+    "also": [],
+    "why": "Clear of the tray only if the insulation is left out."
+  },
+  "fail-stays-high": {
+    "outcome": "fail",
+    "reason": "clash",
+    "also": [],
+    "why": "Clears the tray, then runs into the duct."
+  },
+  "fail-low-headroom": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Clears the tray from below, too low over the walkway."
+  },
+  "fail-not-joined": {
+    "outcome": "fail",
+    "reason": "disconnected_route",
+    "also": [],
+    "why": "The branch to AHU-2 stops 150 mm short of the main."
+  },
+  "fail-in-metres": {
+    "outcome": "fail",
+    "reason": "wrong_units",
+    "also": [],
+    "why": "Right geometry, written in metres."
+  },
+  "fail-summary-differs": {
+    "outcome": "fail",
+    "reason": "inconsistent_outputs",
+    "also": [],
+    "why": "The summary still gives the length of an earlier route."
+  }
+}

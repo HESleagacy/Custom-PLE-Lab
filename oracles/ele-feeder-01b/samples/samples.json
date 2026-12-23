@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Same selection as the base case."
+  },
+  "fail-ampacity-only": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Same mistake as in the base case."
+  }
+}

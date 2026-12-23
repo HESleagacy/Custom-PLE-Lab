@@ -1,0 +1,20 @@
+{
+  "pass-matches-ids": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Sent both requests and matched each reply by its id."
+  },
+  "pass-one-at-a-time": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Waited for each reply before the next request, so order never mattered."
+  },
+  "fail-assumes-order": {
+    "outcome": "fail",
+    "reason": "misrouted_reply",
+    "also": [],
+    "why": "Credited replies in the order the requests were sent."
+  }
+}

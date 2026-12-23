@@ -1,0 +1,33 @@
+{
+  "id": "civ-takeoff-01a",
+  "family": "civ-takeoff-01",
+  "version": 1,
+  "discipline": "civil",
+  "group": "engineering",
+  "deliverables": {
+    "takeoff": {
+      "path": "/app/out/takeoff.xlsx",
+      "kind": "xlsx"
+    },
+    "basis": {
+      "path": "/app/out/basis.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "title": "Paving takeoff with a newer revision that does not govern",
+  "tags": [
+    "evidence",
+    "calculation",
+    "export"
+  ],
+  "variant": {
+    "kind": "base"
+  }
+}

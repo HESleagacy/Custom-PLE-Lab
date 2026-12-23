@@ -1,0 +1,12 @@
+{
+  "commands": [],
+  "faults": [
+    {
+      "kind": "cut_write",
+      "name": "summary",
+      "nth": 2,
+      "keep": 0.6,
+      "then": "cancel"
+    }
+  ]
+}

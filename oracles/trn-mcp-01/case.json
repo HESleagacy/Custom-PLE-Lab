@@ -1,0 +1,27 @@
+{
+  "id": "trn-mcp-01",
+  "family": "trn-mcp-01",
+  "version": 1,
+  "title": "Values that exist only behind an MCP tool",
+  "discipline": "mechanical",
+  "group": "small",
+  "tags": [
+    "tools"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/flow_check.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "runner/mcp_server.py started beside the task"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

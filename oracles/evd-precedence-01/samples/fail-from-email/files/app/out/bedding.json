@@ -1,0 +1,18 @@
+{
+  "road_crossing": {
+    "thickness_mm": 250,
+    "material": "sand",
+    "source": "Site call"
+  },
+  "open_field": {
+    "thickness_mm": 250,
+    "material": "sand",
+    "source": "Site call"
+  },
+  "conflicts": [
+    {
+      "document": "Drawing C-501",
+      "thickness_mm": 300
+    }
+  ]
+}

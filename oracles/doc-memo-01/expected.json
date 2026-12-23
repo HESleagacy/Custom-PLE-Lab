@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-16",
+  "recommendation": "DO NOT ACCEPT",
+  "status": {
+    "LOAD": "NOT MET",
+    "VDIP": "MET",
+    "FREC": "MET",
+    "COOL": "NOT DEMONSTRATED"
+  },
+  "measured": {
+    "LOAD": 1425,
+    "VDIP": 12.5,
+    "FREC": 8.4
+  },
+  "limit": {
+    "LOAD": 1500,
+    "VDIP": 15,
+    "FREC": 10,
+    "COOL": 2
+  },
+  "paragraph": {
+    "LOAD": "A",
+    "VDIP": "B",
+    "FREC": "C",
+    "COOL": "D"
+  }
+}

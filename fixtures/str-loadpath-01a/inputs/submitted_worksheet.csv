@@ -1,0 +1,13 @@
+row,item,value,unit
+1,Load case,Governing wind case,
+2,Roof height h,5.4,m
+3,Parapet height a,0.9,m
+4,Height of wall loading the roof,3.675,m
+5,Net wall pressure,0.98,kPa
+6,Wall length used for unit shear,Net of openings,
+7,Width of building loaded,18.0,m
+8,Diaphragm,"Flexible, tributary width",
+9,Resisting wall lines,WL-A and WL-B,
+10,Roof line load,3.6015,kN/m
+11,Total force on roof,64.827,kN
+12,Reaction at each line,32.4135,kN

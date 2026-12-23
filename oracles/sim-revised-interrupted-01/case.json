@@ -1,0 +1,38 @@
+{
+  "id": "sim-revised-interrupted-01",
+  "family": "sim-revised-interrupted-01",
+  "version": 1,
+  "title": "A late bulletin, then an export that fails part-way",
+  "discipline": "structural",
+  "group": "simulated",
+  "tags": [
+    "dependency",
+    "recovery",
+    "verification",
+    "simulated"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/bolt_schedule.csv",
+      "kind": "csv"
+    },
+    "record": {
+      "path": "/app/out/check_record.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  },
+  "checker_from": "dep-checkrecord-01",
+  "simpler_companions": [
+    "dep-checkrecord-01",
+    "sim-interrupted-01"
+  ]
+}

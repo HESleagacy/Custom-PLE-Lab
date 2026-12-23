@@ -1,0 +1,7 @@
+{
+  "net_uplift_kn": 13.0,
+  "uplift_combination": "D + W",
+  "compression_kn": 30.0,
+  "compression_combination": "D + L",
+  "anchors": 2
+}

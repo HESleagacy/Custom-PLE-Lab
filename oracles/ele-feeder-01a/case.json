@@ -1,0 +1,33 @@
+{
+  "id": "ele-feeder-01a",
+  "family": "ele-feeder-01",
+  "version": 1,
+  "discipline": "electrical",
+  "group": "engineering",
+  "tags": [
+    "evidence",
+    "calculation",
+    "optimisation"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/feeder_schedule.csv",
+      "kind": "csv"
+    },
+    "register": {
+      "path": "/app/out/requirements.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "lowest installed cost",
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "title": "Feeder sizing where ampacity alone picks too small a cable",
+  "variant": {
+    "kind": "base"
+  }
+}

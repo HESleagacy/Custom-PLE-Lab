@@ -1,0 +1,20 @@
+SECTION 32 13 13 - CONCRETE PAVING
+Harrow Ridge Pump Station
+
+1.1 DRAWINGS
+  A. Measure from the latest revision of each sheet that is issued for construction for the phase being bid.
+  B. The drawing register controls issue status.
+
+1.4 MEASUREMENT AND PAYMENT
+  A. CP-1, light-duty paving: net area of access drives and turnarounds, m2.
+  B. CP-2, heavy-duty paving: net area of equipment yards, m2.
+  C. IJ-1, isolation joint: perimeter of every pad or blockout that is deducted, m.
+  D. CV-1, concrete in light-duty paving: net area times thickness, m3.
+  E. CV-2, concrete in heavy-duty paving: net area times thickness, m3.
+  F. Deduct pads and blockouts by others that are larger than 1.0 m2 each. Do not deduct smaller ones.
+  G. Make no allowance for waste.
+  H. Round each pay quantity once, to one decimal place. Do not round intermediate values.
+
+2.3 PAVING SCHEDULE
+  Light-duty paving: 200 mm thick.
+  Heavy-duty paving: 250 mm thick.

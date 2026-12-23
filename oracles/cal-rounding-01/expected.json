@@ -1,0 +1,85 @@
+{
+  "values": {
+    "sticks_cut": {
+      "value": 25,
+      "tol": 0.01,
+      "unit": "sticks",
+      "traps": [
+        {
+          "value": 23,
+          "reason": "wrong_rounding",
+          "why": "rounded the total length, so offcuts are reused"
+        },
+        {
+          "value": 22.8,
+          "reason": "wrong_rounding",
+          "why": "not rounded"
+        }
+      ]
+    },
+    "sticks_ordered": {
+      "value": 27,
+      "tol": 0.01,
+      "unit": "sticks",
+      "traps": [
+        {
+          "value": 24,
+          "reason": "wrong_rounding",
+          "why": "rounded the total length, so offcuts are reused"
+        },
+        {
+          "value": 29,
+          "reason": "wrong_rounding",
+          "why": "spare added to each run before rounding"
+        },
+        {
+          "value": 25,
+          "reason": "missed_allowance",
+          "why": "spare left out"
+        },
+        {
+          "value": 26,
+          "reason": "wrong_rounding",
+          "why": "rounded to the nearest stick, not up"
+        },
+        {
+          "value": 26.25,
+          "reason": "wrong_rounding",
+          "why": "not rounded"
+        }
+      ]
+    },
+    "cost_usd": {
+      "value": 383.4,
+      "tol": 0.01,
+      "unit": "$",
+      "traps": [
+        {
+          "value": 340.8,
+          "reason": "wrong_rounding",
+          "why": "rounded the total length, so offcuts are reused"
+        },
+        {
+          "value": 411.8,
+          "reason": "wrong_rounding",
+          "why": "spare added to each run before rounding"
+        },
+        {
+          "value": 355.0,
+          "reason": "missed_allowance",
+          "why": "spare left out"
+        },
+        {
+          "value": 369.2,
+          "reason": "wrong_rounding",
+          "why": "rounded to the nearest stick, not up"
+        },
+        {
+          "value": 372.75,
+          "reason": "wrong_rounding",
+          "why": "not rounded"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "road_crossing": {
+    "thickness_mm": 150,
+    "material": "lean concrete",
+    "source": "Addendum 2, item 3"
+  },
+  "open_field": {
+    "thickness_mm": 200,
+    "material": "compacted sand",
+    "source": "Section 31 23 33, 3.4"
+  },
+  "conflicts": [
+    {
+      "document": "Drawing C-501",
+      "thickness_mm": 300
+    },
+    {
+      "document": "Site call email, 2026-09-30",
+      "thickness_mm": 250
+    }
+  ]
+}

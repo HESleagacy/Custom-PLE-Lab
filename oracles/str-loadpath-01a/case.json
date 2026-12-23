@@ -1,0 +1,32 @@
+{
+  "id": "str-loadpath-01a",
+  "family": "str-loadpath-01",
+  "version": 1,
+  "discipline": "structural",
+  "group": "engineering",
+  "tags": [
+    "evidence",
+    "calculation",
+    "review"
+  ],
+  "deliverables": {
+    "check": {
+      "path": "/app/out/loadpath_check.csv",
+      "kind": "csv"
+    },
+    "review": {
+      "path": "/app/out/review.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "title": "Wind load path where the submitted check used the wrong direction",
+  "variant": {
+    "kind": "base"
+  }
+}

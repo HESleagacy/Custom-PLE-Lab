@@ -1,0 +1,6 @@
+From: Pump vendor
+Subject: RE: Test results
+
+Tested NPSH required, as you asked:
+P-201: 4.9 m at 85 L/s
+P-202: 3.1 m at 60 L/s

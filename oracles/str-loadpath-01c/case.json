@@ -1,0 +1,55 @@
+{
+  "id": "str-loadpath-01c",
+  "family": "str-loadpath-01",
+  "version": 1,
+  "discipline": "structural",
+  "group": "engineering",
+  "tags": [
+    "evidence",
+    "calculation",
+    "review"
+  ],
+  "deliverables": {
+    "check": {
+      "path": "/app/out/loadpath_check.csv",
+      "kind": "csv"
+    },
+    "review": {
+      "path": "/app/out/review.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "title": "Wind load path where the submitted check is right",
+  "checker_from": "str-loadpath-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "str-loadpath-01a",
+    "what": "One word in the brief: the wind is from the east",
+    "changed": [
+      "roof_line_load",
+      "total_force",
+      "reaction/WL-1",
+      "reaction/WL-2",
+      "reaction/WL-3",
+      "unit_shear/WL-1",
+      "unit_shear/WL-2",
+      "unit_shear/WL-3",
+      "reaction/WL-A",
+      "reaction/WL-B",
+      "unit_shear/WL-A",
+      "unit_shear/WL-B",
+      "disposition",
+      "wrong_rows",
+      "lines"
+    ],
+    "unchanged": [
+      "effective_height"
+    ]
+  }
+}

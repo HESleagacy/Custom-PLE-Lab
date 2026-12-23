@@ -1,0 +1,32 @@
+{
+  "unresolved": [
+    "npsh_required_m",
+    "margin_m"
+  ],
+  "result": "UNRESOLVED",
+  "missing_pattern": "P-?201|NPSH\\W*(required|r\\b)",
+  "values": {
+    "npsh_available_m": {
+      "value": 6.805856,
+      "tol": 0.01,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 11.805856,
+          "reason": "wrong_equation",
+          "why": "suction lift added instead of subtracted"
+        },
+        {
+          "value": 7.605856,
+          "reason": "missed_allowance",
+          "why": "friction left out"
+        },
+        {
+          "value": 7.044818,
+          "reason": "wrong_equation",
+          "why": "vapour pressure left out"
+        }
+      ]
+    }
+  }
+}

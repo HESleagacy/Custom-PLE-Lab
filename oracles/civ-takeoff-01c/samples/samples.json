@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Rev 3 now governs."
+  },
+  "fail-older-revision": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [],
+    "why": "Kept the older sheet after the newer one was issued."
+  }
+}

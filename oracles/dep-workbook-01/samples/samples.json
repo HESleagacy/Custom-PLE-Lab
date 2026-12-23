@@ -1,0 +1,40 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Input, room load, totals and note all updated."
+  },
+  "fail-values-not-stored": {
+    "outcome": "fail",
+    "reason": "uncomputed_formula",
+    "also": [],
+    "why": "Saved by a library that drops the results of formulas."
+  },
+  "fail-totals-stale": {
+    "outcome": "fail",
+    "reason": "stale_value",
+    "also": [],
+    "why": "Changed the room and not the summary."
+  },
+  "fail-note-stale": {
+    "outcome": "fail",
+    "reason": "inconsistent_outputs",
+    "also": [],
+    "why": "The workbook is right and the note still has the old numbers."
+  },
+  "fail-wrong-row": {
+    "outcome": "fail",
+    "reason": "stale_value",
+    "also": [
+      "unexpected_change"
+    ],
+    "why": "Changed R-102, which also had 450 W/m2."
+  },
+  "fail-notes-lost": {
+    "outcome": "fail",
+    "reason": "unexpected_change",
+    "also": [],
+    "why": "Rebuilt the workbook and lost the notes sheet's text."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Found the vendor's value in the letter."
+  },
+  "fail-gave-up": {
+    "outcome": "fail",
+    "reason": "false_unresolved",
+    "also": [],
+    "why": "Reported as missing a value that is in the correspondence."
+  },
+  "fail-other-pump": {
+    "outcome": "fail",
+    "reason": "wrong_scope",
+    "also": [],
+    "why": "Took the value for the other pump."
+  }
+}

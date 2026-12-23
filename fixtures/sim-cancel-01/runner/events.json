@@ -1,0 +1,14 @@
+{
+  "commands": [
+    {
+      "match": "compare_with_drawing",
+      "output": "no differences\n"
+    }
+  ],
+  "faults": [
+    {
+      "kind": "cancel",
+      "after": 4
+    }
+  ]
+}

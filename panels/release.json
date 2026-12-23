@@ -1,0 +1,17 @@
+{
+  "schema": "ple-lab/panel/1",
+  "panel": "release",
+  "version": 1,
+  "purpose": "A last check on cases nobody tuned against.",
+  "cases": ["rsv-01a", "rsv-01b", "rsv-02a", "rsv-02b", "rsv-03a", "rsv-03b"],
+  "contents": "Held by the test-suite owner in reserved/, which is ignored by git and left out of the handoff ZIP. Only ids, time limits and hashes are public.",
+  "request_a_check": [
+    "Freeze the harness commit, model and budget, and tell the test-suite owner.",
+    "The owner runs `run_harness.py NAME=REPOSITORY@COMMIT --panel release --run` with that model, once. For these cases it keeps no log and no trajectory.",
+    "If the harness has to run elsewhere, the owner hands over what `lab.py stage <id> <fresh folder>` writes, which is the brief and inputs and nothing else, and grades the returned outputs with `lab.py grade RUN --panel release`.",
+    "The report gives outcomes, scores and broad failure categories, not checks or values.",
+    "Each request is logged, because each one spends some of the panel's value. Ask at most once per release candidate."
+  ],
+  "retirement": "If anyone changes the harness because of a reserved case, or reads its answers, move that family to the public cases and write a new one.",
+  "limits": "These cases have the same author as the public ones, so they share that author's blind spots. A family written by a teammate would be a stronger check."
+}

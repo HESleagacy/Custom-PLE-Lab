@@ -1,0 +1,41 @@
+{
+  "schedule": {
+    "B1": [
+      12,
+      150,
+      12
+    ],
+    "B2": [
+      16,
+      200,
+      8
+    ],
+    "B3": [
+      20,
+      240,
+      6
+    ],
+    "B4": [
+      24,
+      290,
+      4
+    ]
+  },
+  "revised": [
+    "B3"
+  ],
+  "values": {
+    "B3/embedment": {
+      "value": 240,
+      "tol": 0.01,
+      "unit": "mm",
+      "traps": [
+        {
+          "value": 200,
+          "reason": "stale_value",
+          "why": "not corrected"
+        }
+      ]
+    }
+  }
+}

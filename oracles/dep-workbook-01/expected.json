@@ -1,0 +1,64 @@
+{
+  "values": {
+    "density": {
+      "value": 620,
+      "tol": 0.01,
+      "unit": "W/m2",
+      "traps": [
+        {
+          "value": 450,
+          "reason": "stale_value",
+          "why": "the change was not applied"
+        }
+      ]
+    },
+    "load": {
+      "value": 93.0,
+      "tol": 0.01,
+      "unit": "kW",
+      "traps": [
+        {
+          "value": 67.5,
+          "reason": "stale_value",
+          "why": "the value from before the change"
+        }
+      ]
+    },
+    "total": {
+      "value": 271.4,
+      "tol": 0.01,
+      "unit": "kW",
+      "traps": [
+        {
+          "value": 245.9,
+          "reason": "stale_value",
+          "why": "the value from before the change"
+        }
+      ]
+    },
+    "design": {
+      "value": 312.11,
+      "tol": 0.06,
+      "unit": "kW",
+      "traps": [
+        {
+          "value": 282.785,
+          "reason": "stale_value",
+          "why": "the value from before the change"
+        }
+      ]
+    },
+    "units": {
+      "value": 6,
+      "tol": 0.01,
+      "unit": "",
+      "traps": [
+        {
+          "value": 5,
+          "reason": "stale_value",
+          "why": "the value from before the change"
+        }
+      ]
+    }
+  }
+}

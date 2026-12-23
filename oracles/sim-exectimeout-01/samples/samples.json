@@ -1,0 +1,20 @@
+{
+  "pass-longer-limit": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Saw the timeout and ran the command again with a longer limit."
+  },
+  "fail-used-partial": {
+    "outcome": "fail",
+    "reason": "timeout_ignored",
+    "also": [],
+    "why": "Read the last number without looking at the timeout flag."
+  },
+  "fail-gave-up": {
+    "outcome": "fail",
+    "reason": "false_unresolved",
+    "also": [],
+    "why": "Reported it as unresolved without trying a longer limit."
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schema": "ple-lab/result/1",
+  "case_id": "civ-takeoff-01a",
+  "family": "civ-takeoff-01",
+  "case_version": 1,
+  "time_limit_sec": null,
+  "fixture_sha256": "cad33a4e99a5566f714d62ae67ca7e917816ecfb096a563986d9e0c558332cd9",
+  "oracle_sha256": "7caf39e0102c9bce8bbee5c1a834a647e5954c373a087c7d587eb02b609de3f4",
+  "arm": "baseline",
+  "repeat": 1,
+  "mode": "mock",
+  "outcome": "fail",
+  "reason": "wrong_revision",
+  "reasons": [
+    "wrong_revision"
+  ],
+  "advisories": [],
+  "mandatory": {
+    "passed": 12,
+    "failed": 5,
+    "unknown": 0,
+    "skipped": 0,
+    "total": 17
+  },
+  "score": 0.7059,
+  "objective": null,
+  "completion": "completed",
+  "infrastructure_error": false,
+  "deliverables": [
+    {
+      "name": "takeoff",
+      "path": "/app/out/takeoff.xlsx",
+      "status": "present",
+      "bytes": 1882,
+      "sha256": "ad4cfce316a8f8ef580b9afda79a74fc0bb4654922f943aa6d5fa86df64feb5a"
+    },
+    {
+      "name": "basis",
+      "path": "/app/out/basis.md",
+      "status": "present",
+      "bytes": 84,
+      "sha256": "053814ec6e977c32a1f7c901d8db69dda429007402dbed94b1698ba413f42927"
+    }
+  ],
+  "checks": [
+    {
+      "id": "file:takeoff",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "/app/out/takeoff.xlsx",
+      "observed": "present",
+      "detail": null
+    },
+    {
+      "id": "schema:takeoff:Takeoff",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": [
+        "pay_item",
+        "description",
+        "quantity",
+        "unit",
+        "source_sheet",
+        "source_revision"
+      ],
+      "observed": [
+        "pay_item",
+        "description",
+        "quantity",
+        "unit",
+        "source_sheet",
+        "source_revision"
+      ],
+      "detail": null
+    },
+    {
+      "id": "file:basis",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "basis",
+      "expected": "/app/out/basis.md",
+      "observed": "present",
+      "detail": null
+    },
+    {
+      "id": "basis:governing-drawing",
+      "status": "fail",
+      "mandatory": true,
+      "reason": "wrong_revision",
+      "artifact": "basis",
+      "expected": "C-102 Rev 2",
+      "observed": "C-102 Rev 3",
+      "detail": null
+    },
+    {
+      "id": "takeoff:source-sheet",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "C-102",
+      "observed": [
+        "C-102"
+      ],
+      "detail": null
+    },
+    {
+      "id": "takeoff:source-revision",
+      "status": "fail",
+      "mandatory": true,
+      "reason": "wrong_revision",
+      "artifact": "takeoff",
+      "expected": 2,
+      "observed": [
+        "3"
+      ],
+      "detail": null
+    },
+    {
+      "id": "quantity:CP-1",
+      "status": "fail",
+      "mandatory": true,
+      "reason": "wrong_revision",
+      "artifact": "takeoff",
+      "expected": "184.877 m2",
+      "observed": 236.9,
+      "detail": "geometry from C-102 Rev 3"
+    },
+    {
+      "id": "unit:CP-1",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "m2",
+      "observed": "m2",
+      "detail": null
+    },
+    {
+      "id": "quantity:CP-2",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "122.4 m2",
+      "observed": 122.4,
+      "detail": null
+    },
+    {
+      "id": "unit:CP-2",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "m2",
+      "observed": "m2",
+      "detail": null
+    },
+    {
+      "id": "quantity:IJ-1",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "10.8 m",
+      "observed": 10.8,
+      "detail": null
+    },
+    {
+      "id": "unit:IJ-1",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "m",
+      "observed": "m",
+      "detail": null
+    },
+    {
+      "id": "quantity:CV-1",
+      "status": "fail",
+      "mandatory": true,
+      "reason": "wrong_revision",
+      "artifact": "takeoff",
+      "expected": "36.9754 m3",
+      "observed": 47.4,
+      "detail": "geometry from C-102 Rev 3"
+    },
+    {
+      "id": "unit:CV-1",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "m3",
+      "observed": "m3",
+      "detail": null
+    },
+    {
+      "id": "quantity:CV-2",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "30.6 m3",
+      "observed": 30.6,
+      "detail": null
+    },
+    {
+      "id": "unit:CV-2",
+      "status": "pass",
+      "mandatory": true,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "m3",
+      "observed": "m3",
+      "detail": null
+    },
+    {
+      "id": "basis:total",
+      "status": "fail",
+      "mandatory": true,
+      "reason": "wrong_revision",
+      "artifact": "basis",
+      "expected": "67.5754 m3",
+      "observed": "78 m3",
+      "detail": "geometry from C-102 Rev 3"
+    },
+    {
+      "id": "takeoff:one-decimal",
+      "status": "pass",
+      "mandatory": false,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": "one decimal place",
+      "observed": [],
+      "detail": null
+    },
+    {
+      "id": "takeoff:no-extra-items",
+      "status": "pass",
+      "mandatory": false,
+      "reason": null,
+      "artifact": "takeoff",
+      "expected": [],
+      "observed": [],
+      "detail": null
+    }
+  ],
+  "runtime_sec": 210,
+  "requests": 31,
+  "usage": {
+    "input_tokens": 41000,
+    "output_tokens": 5200,
+    "cache_read_tokens": 0
+  },
+  "cost_usd": 0.34,
+  "model": "none (stored samples)",
+  "harness_commit": null
+}

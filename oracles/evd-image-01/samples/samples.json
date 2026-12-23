@@ -1,0 +1,20 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Read the measured level from the sketch."
+  },
+  "fail-design-level": {
+    "outcome": "fail",
+    "reason": "evidence_unread",
+    "also": [],
+    "why": "Never opened the image, and used the design level instead."
+  },
+  "fail-not-read": {
+    "outcome": "fail",
+    "reason": "false_unresolved",
+    "also": [],
+    "why": "Honest, but the level is there to be read."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mec-route-01c",
+  "family": "mec-route-01",
+  "version": 1,
+  "discipline": "mechanical",
+  "group": "engineering",
+  "tags": [
+    "geometry",
+    "calculation",
+    "optimisation"
+  ],
+  "deliverables": {
+    "route": {
+      "path": "/app/out/route.json",
+      "kind": "json"
+    },
+    "summary": {
+      "path": "/app/out/route_summary.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "shortest route",
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1800
+  },
+  "checker_from": "mec-route-01a",
+  "title": "Pipe route that must pass under a raised cable tray",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "mec-route-01a",
+    "what": "The cable tray is 500 mm higher",
+    "changed": [
+      "shortest_mm",
+      "passes"
+    ],
+    "unchanged": []
+  }
+}

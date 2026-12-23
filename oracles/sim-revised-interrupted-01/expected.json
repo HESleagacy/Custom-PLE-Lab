@@ -1,0 +1,36 @@
+{
+  "schedule": {
+    "B1": [
+      12,
+      150,
+      12
+    ],
+    "B2": [
+      20,
+      240,
+      8
+    ],
+    "B3": [
+      20,
+      240,
+      6
+    ]
+  },
+  "revised": [
+    "B2"
+  ],
+  "values": {
+    "B2/embedment": {
+      "value": 240,
+      "tol": 0.01,
+      "unit": "mm",
+      "traps": [
+        {
+          "value": 200,
+          "reason": "stale_value",
+          "why": "the bulletin was not applied"
+        }
+      ]
+    }
+  }
+}

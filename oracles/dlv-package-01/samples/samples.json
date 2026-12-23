@@ -1,0 +1,44 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "All four files updated together."
+  },
+  "fail-drawing-stale": {
+    "outcome": "fail",
+    "reason": "stale_value",
+    "also": [],
+    "why": "The schedule was updated and the drawing was not."
+  },
+  "fail-old-package": {
+    "outcome": "fail",
+    "reason": "stale_value",
+    "also": [],
+    "why": "Zipped the files as issued before the update."
+  },
+  "fail-file-left-out": {
+    "outcome": "fail",
+    "reason": "missing_item",
+    "also": [],
+    "why": "The register is missing from the archive."
+  },
+  "fail-nested-folder": {
+    "outcome": "fail",
+    "reason": "wrong_path",
+    "also": [],
+    "why": "Zipped the folder instead of the files."
+  },
+  "fail-working-files": {
+    "outcome": "fail",
+    "reason": "out_of_scope_content",
+    "also": [],
+    "why": "A working file was left in the archive."
+  },
+  "fail-extra-change": {
+    "outcome": "fail",
+    "reason": "wrong_value",
+    "also": [],
+    "why": "Listed L4, which the bulletin only confirms."
+  }
+}

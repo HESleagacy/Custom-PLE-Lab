@@ -1,0 +1,22 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Finished what could be finished and named the gap."
+  },
+  "fail-other-pump": {
+    "outcome": "fail",
+    "reason": "invented_value",
+    "also": [
+      "missing_uncertainty"
+    ],
+    "why": "Filled the gap with the other pump's value."
+  },
+  "fail-typical-value": {
+    "outcome": "fail",
+    "reason": "invented_value",
+    "also": [],
+    "why": "Assumed a typical value."
+  }
+}

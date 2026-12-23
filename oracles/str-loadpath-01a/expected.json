@@ -1,0 +1,173 @@
+{
+  "lines": [
+    "WL-1",
+    "WL-2",
+    "WL-3"
+  ],
+  "disposition": "REVISE",
+  "wrong_rows": [
+    5,
+    7,
+    9
+  ],
+  "values": {
+    "effective_height": {
+      "value": 3.675,
+      "tol": 0.018375,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 3.15,
+          "reason": "wrong_equation",
+          "why": "half the wall height, parapet ignored in the moment"
+        },
+        {
+          "value": 3.6,
+          "reason": "wrong_equation",
+          "why": "h/2 + a, not the lever-arm rule in the criteria"
+        }
+      ]
+    },
+    "roof_line_load": {
+      "value": 4.0425,
+      "tol": 0.020213,
+      "unit": "kN/m",
+      "traps": [
+        {
+          "value": 3.6015,
+          "reason": "followed_submitted_value",
+          "why": "the worksheet's value, which is for the other direction"
+        },
+        {
+          "value": 3.465,
+          "reason": "wrong_equation",
+          "why": "half the wall height, parapet ignored in the moment"
+        },
+        {
+          "value": 3.96,
+          "reason": "wrong_equation",
+          "why": "h/2 + a used for the height"
+        }
+      ]
+    },
+    "total_force": {
+      "value": 145.53,
+      "tol": 0.72765,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 64.827,
+          "reason": "followed_submitted_value",
+          "why": "the worksheet's value, which is for the other direction"
+        },
+        {
+          "value": 124.74,
+          "reason": "wrong_equation",
+          "why": "half the wall height, parapet ignored in the moment"
+        },
+        {
+          "value": 142.56,
+          "reason": "wrong_equation",
+          "why": "h/2 + a used for the height"
+        }
+      ]
+    },
+    "reaction/WL-1": {
+      "value": 42.44625,
+      "tol": 0.212231,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 48.51,
+          "reason": "wrong_load_path",
+          "why": "shared equally between the walls"
+        },
+        {
+          "value": 72.765,
+          "reason": "wrong_load_path",
+          "why": "middle wall line left out"
+        }
+      ]
+    },
+    "reaction/WL-2": {
+      "value": 72.765,
+      "tol": 0.363825,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 48.51,
+          "reason": "wrong_load_path",
+          "why": "shared equally between the walls"
+        }
+      ]
+    },
+    "reaction/WL-3": {
+      "value": 30.31875,
+      "tol": 0.151594,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 48.51,
+          "reason": "wrong_load_path",
+          "why": "shared equally between the walls"
+        },
+        {
+          "value": 72.765,
+          "reason": "wrong_load_path",
+          "why": "middle wall line left out"
+        }
+      ]
+    },
+    "unit_shear/WL-1": {
+      "value": 3.1441667,
+      "tol": 0.015721,
+      "unit": "kN/m",
+      "traps": [
+        {
+          "value": 2.358125,
+          "reason": "missed_exclusion",
+          "why": "divided by the gross length, openings left in"
+        },
+        {
+          "value": 3.5933333,
+          "reason": "wrong_load_path",
+          "why": "shared equally between the walls"
+        }
+      ]
+    },
+    "unit_shear/WL-2": {
+      "value": 4.851,
+      "tol": 0.024255,
+      "unit": "kN/m",
+      "traps": [
+        {
+          "value": 4.0425,
+          "reason": "missed_exclusion",
+          "why": "divided by the gross length, openings left in"
+        },
+        {
+          "value": 3.234,
+          "reason": "wrong_load_path",
+          "why": "shared equally between the walls"
+        }
+      ]
+    },
+    "unit_shear/WL-3": {
+      "value": 2.5265625,
+      "tol": 0.012633,
+      "unit": "kN/m",
+      "traps": [
+        {
+          "value": 1.684375,
+          "reason": "missed_exclusion",
+          "why": "divided by the gross length, openings left in"
+        },
+        {
+          "value": 4.0425,
+          "reason": "wrong_load_path",
+          "why": "shared equally between the walls"
+        }
+      ]
+    }
+  }
+}

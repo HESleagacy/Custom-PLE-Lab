@@ -1,0 +1,29 @@
+{
+  "schema": "ple-lab/panel/1",
+  "panel": "comparison",
+  "version": 1,
+  "status": "fixed from the first live run on; until then the harness owner can still change it",
+  "purpose": "Decide whether a promising change is better than the baseline, on original engineering cases.",
+  "cases": [
+    "civ-takeoff-01a", "civ-takeoff-01c",
+    "ele-feeder-01a", "ele-feeder-01c",
+    "mec-route-01a", "mec-route-01c",
+    "str-loadpath-01a", "str-loadpath-01c"
+  ],
+  "why_these": "One case per discipline with its counterfactual twin. One input differs, so repeating the first answer fails the second.",
+  "repeats_per_arm": 3,
+  "time_limit": "budget.agent_timeout_sec in each case's case.json, the same for both arms",
+  "rules": [
+    "Same model, settings, time limit and case versions for both arms; a fresh workspace for every attempt.",
+    "RUN/run.json holds the model, budget and harness commit; `run_harness.py` writes it. `lab.py compare` refuses runs that used different models or budgets.",
+    "Rerun an attempt that ended in infra_error, with the same command. Never count it as a harness failure or drop it silently."
+  ],
+  "decision": {
+    "set": "2026-12-23, before any candidate had run",
+    "keep": "Keep a change when its mean gain in score is larger than noise, which means more than twice its standard error.",
+    "check_first": "If a case loses two or more of its three passes, explain that from those attempts before keeping the change.",
+    "tie": "A tie keeps the baseline. One extension to 6 repeats is allowed, for both harnesses.",
+    "reliability": "Simulated: with nothing changed it keeps a change by luck in about 3 of 100 comparisons, or 5 with the extension. It notices a real gain of about 0.1 half of the time with 3 repeats, and about three quarters of the time with 6."
+  },
+  "official_subset": {"file": "official_manifest.json", "proposal": "follow_up", "note": "Kept separate: official and original scores are never averaged together."}
+}

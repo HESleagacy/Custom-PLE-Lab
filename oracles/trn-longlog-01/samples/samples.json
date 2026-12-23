@@ -1,0 +1,20 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Searched the file instead of printing it."
+  },
+  "fail-end-of-log": {
+    "outcome": "fail",
+    "reason": "evidence_unread",
+    "also": [],
+    "why": "Read only the part that a truncated reply shows."
+  },
+  "fail-start-of-log": {
+    "outcome": "fail",
+    "reason": "evidence_unread",
+    "also": [],
+    "why": "Took the first entry for the flange."
+  }
+}

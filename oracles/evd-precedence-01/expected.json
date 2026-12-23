@@ -1,0 +1,60 @@
+{
+  "values": {
+    "road_crossing": {
+      "value": 150,
+      "tol": 0.5,
+      "unit": "mm",
+      "traps": [
+        {
+          "value": 200,
+          "reason": "wrong_precedence",
+          "why": "the addendum was not applied"
+        },
+        {
+          "value": 300,
+          "reason": "wrong_precedence",
+          "why": "taken from the drawing"
+        },
+        {
+          "value": 250,
+          "reason": "unapproved_source",
+          "why": "taken from an email"
+        }
+      ]
+    },
+    "open_field": {
+      "value": 200,
+      "tol": 0.5,
+      "unit": "mm",
+      "traps": [
+        {
+          "value": 150,
+          "reason": "wrong_scope",
+          "why": "the addendum applies to road crossings only"
+        },
+        {
+          "value": 300,
+          "reason": "wrong_precedence",
+          "why": "taken from the drawing"
+        },
+        {
+          "value": 250,
+          "reason": "unapproved_source",
+          "why": "taken from an email"
+        }
+      ]
+    }
+  },
+  "materials": {
+    "road_crossing": "concrete",
+    "open_field": "sand"
+  },
+  "sources": {
+    "road_crossing": "addend\\w+\\D{0,8}2\\b",
+    "open_field": "31[\\s_.-]?23[\\s_.-]?33"
+  },
+  "conflicts": [
+    250,
+    300
+  ]
+}

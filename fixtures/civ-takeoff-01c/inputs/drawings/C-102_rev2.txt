@@ -1,0 +1,15 @@
+HARROW RIDGE PUMP STATION
+SHEET C-102   PAVING PLAN
+REVISION 2    DATE 2026-09-18
+ISSUE STATUS: SEE DRAWING REGISTER
+
+ELEMENT  KIND             LENGTH       WIDTH        REMARKS
+P1       Access drive     60'-0"       16'-6"
+P2       Equipment yard   14400 mm     9000 mm      From vendor layout, metric
+P3       Turnaround       40'-0"       25'-0"
+B1       Pad by others    3000 mm      2400 mm      Transformer, inside P2
+B2       Pad by others    600 mm       600 mm       Light pole base, inside P2
+
+NOTES
+1. P1, P2 and P3 abut and do not overlap.
+2. Dimensions are to the edges of paving.

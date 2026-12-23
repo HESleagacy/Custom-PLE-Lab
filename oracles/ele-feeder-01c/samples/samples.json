@@ -1,0 +1,20 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The shorter route lets F1 drop a size."
+  },
+  "pass-kept-larger": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Kept the base case's size: safe, but costs more than it needs to."
+  },
+  "fail-stale-length": {
+    "outcome": "fail",
+    "reason": "wrong_value",
+    "also": [],
+    "why": "Repeated the base case's F1 row for a route that is now shorter."
+  }
+}

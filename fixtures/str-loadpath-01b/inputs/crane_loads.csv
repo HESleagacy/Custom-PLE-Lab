@@ -1,0 +1,4 @@
+item,value,unit
+Monorail capacity,20,kN
+Monorail lateral load,4,kN
+Used for,"Local beam check only, not the roof diaphragm",

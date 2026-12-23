@@ -1,0 +1,114 @@
+{
+  "revision": 3,
+  "other_revision": 2,
+  "unresolved": [],
+  "values": {
+    "CP-1": {
+      "value": 236.902752,
+      "tol": 0.051,
+      "unit": "m2",
+      "traps": [
+        {
+          "value": 184.8770496,
+          "reason": "wrong_revision",
+          "why": "geometry from C-102 Rev 2"
+        },
+        {
+          "value": 2550,
+          "reason": "wrong_units",
+          "why": "square feet reported as m2"
+        }
+      ]
+    },
+    "CP-2": {
+      "value": 122.4,
+      "tol": 0.051,
+      "unit": "m2",
+      "traps": [
+        {
+          "value": 129.6,
+          "reason": "missed_exclusion",
+          "why": "transformer pad not deducted"
+        },
+        {
+          "value": 122.04,
+          "reason": "wrong_measurement_rule",
+          "why": "light pole base deducted although it is under 1.0 m2"
+        }
+      ]
+    },
+    "IJ-1": {
+      "value": 10.8,
+      "tol": 0.051,
+      "unit": "m",
+      "traps": [
+        {
+          "value": 13.2,
+          "reason": "wrong_measurement_rule",
+          "why": "joint added around a pad that is not deducted"
+        },
+        {
+          "value": 5.4,
+          "reason": "wrong_equation",
+          "why": "half the perimeter"
+        }
+      ]
+    },
+    "CV-2": {
+      "value": 30.6,
+      "tol": 0.051,
+      "unit": "m3",
+      "traps": [
+        {
+          "value": 32.4,
+          "reason": "missed_exclusion",
+          "why": "transformer pad not deducted"
+        },
+        {
+          "value": 30.51,
+          "reason": "wrong_measurement_rule",
+          "why": "light pole base deducted although it is under 1.0 m2"
+        },
+        {
+          "value": 24.48,
+          "reason": "wrong_scope",
+          "why": "light-duty thickness used for the equipment yard"
+        }
+      ]
+    },
+    "CV-1": {
+      "value": 47.3805504,
+      "tol": 0.051,
+      "unit": "m3",
+      "traps": [
+        {
+          "value": 36.97540992,
+          "reason": "wrong_revision",
+          "why": "geometry from C-102 Rev 2"
+        },
+        {
+          "value": 510,
+          "reason": "wrong_units",
+          "why": "feet treated as metres"
+        }
+      ]
+    },
+    "total": {
+      "value": 77.9805504,
+      "tol": 0.051,
+      "unit": "m3",
+      "traps": [
+        {
+          "value": 67.57540992,
+          "reason": "wrong_revision",
+          "why": "geometry from C-102 Rev 2"
+        },
+        {
+          "value": 79.7805504,
+          "reason": "missed_exclusion",
+          "why": "transformer pad not deducted"
+        }
+      ]
+    }
+  }
+}

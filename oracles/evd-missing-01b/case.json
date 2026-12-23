@@ -1,0 +1,38 @@
+{
+  "id": "evd-missing-01b",
+  "family": "evd-missing-01",
+  "version": 1,
+  "title": "Pump suction check, vendor value not supplied",
+  "discipline": "mechanical",
+  "group": "small",
+  "tags": [
+    "evidence",
+    "uncertainty"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/npsh_check.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "missing_evidence",
+    "of": "evd-missing-01a",
+    "what": "The vendor's letter gives no value for P-201",
+    "changed": [
+      "npsh_required_m",
+      "margin_m",
+      "result"
+    ],
+    "unchanged": [
+      "npsh_available_m"
+    ]
+  },
+  "checker_from": "evd-missing-01a"
+}

@@ -1,0 +1,4 @@
+feeder,conductor_mm2,sets,design_length_m,derated_ampacity_a,voltage_drop_pct,cost_usd,governing_limit
+F1,70,1,210,170.6,2.95,8109.0,ampacity
+F2,70,2,45,292.8,0.6,4041.0,minimum_size
+F3,50,1,58,152.9,0.47,1717.2,minimum_size

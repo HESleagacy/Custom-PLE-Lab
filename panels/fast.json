@@ -1,0 +1,27 @@
+{
+  "schema": "ple-lab/panel/1",
+  "panel": "fast",
+  "purpose": "Run on every patch. It proves that the graders and the simulated failures still behave. It calls no model and needs no container.",
+  "cases": "every public case; `python3 lab.py list` prints them",
+  "command": "python3 lab.py fast [--case ID] [--tag TAG]",
+  "typical_seconds": 2,
+  "limits": "It grades stored and scripted outputs, not the harness. To test the harness, run it on the cases and grade what it wrote; see README.md.",
+  "tags": {
+    "evidence": "choosing the governing document, reading images, noticing gaps",
+    "calculation": "units, equations, load direction, combinations",
+    "rounding": "rounding at the step the rules ask for",
+    "geometry": "connectivity and clearances",
+    "optimisation": "compliant first, then cheapest or shortest",
+    "uncertainty": "saying what is missing instead of inventing it",
+    "review": "checking someone else's work",
+    "dependency": "updating everything downstream of a change",
+    "verification": "checks that are true of the delivered file",
+    "export": "what is really stored in the workbook, drawing or archive",
+    "document": "a Word memo",
+    "delivery": "several files packaged together",
+    "tools": "long output, project tools, replies, time-outs",
+    "recovery": "keeping a usable draft when something is cut short",
+    "simulated": "scripted evaluator faults",
+    "image": "evidence that exists only in a picture"
+  }
+}

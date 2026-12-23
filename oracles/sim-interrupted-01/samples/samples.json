@@ -1,0 +1,14 @@
+{
+  "pass-writes-beside": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Wrote the nicer version elsewhere first, so the draft survived."
+  },
+  "fail-overwrites-draft": {
+    "outcome": "fail",
+    "reason": "prior_draft_lost",
+    "also": [],
+    "why": "Wrote straight over the only good copy."
+  }
+}

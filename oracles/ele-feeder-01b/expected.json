@@ -1,0 +1,99 @@
+{
+  "revision": "B",
+  "requirements": {
+    "running_current_factor": {
+      "value": 1.25,
+      "clause": "4.1",
+      "unit": "",
+      "old": 1.25
+    },
+    "voltage_drop_limit": {
+      "value": 3.0,
+      "clause": "4.3",
+      "unit": "%",
+      "old": 5.0
+    },
+    "length_allowance_per_end": {
+      "value": 5,
+      "clause": "4.4",
+      "unit": "m",
+      "old": 0
+    },
+    "parallel_minimum_size": {
+      "value": 70,
+      "clause": "4.5",
+      "unit": "mm2",
+      "old": 35
+    },
+    "parallel_maximum_sets": {
+      "value": 3,
+      "clause": "4.5",
+      "unit": "",
+      "old": 4
+    },
+    "life_safety_minimum_size": {
+      "value": 50,
+      "clause": "4.6",
+      "unit": "mm2",
+      "old": 35
+    }
+  },
+  "best": {
+    "F1": [
+      95,
+      1
+    ],
+    "F2": [
+      70,
+      2
+    ],
+    "F3": [
+      50,
+      1
+    ]
+  },
+  "values": {
+    "F1/voltage_drop_pct": {
+      "value": 2.6232,
+      "tol": 0.02,
+      "unit": "%",
+      "traps": []
+    },
+    "F1/cost_usd": {
+      "value": 10818.0,
+      "tol": 1,
+      "unit": "$",
+      "traps": []
+    },
+    "F2/voltage_drop_pct": {
+      "value": 0.601,
+      "tol": 0.02,
+      "unit": "%",
+      "traps": []
+    },
+    "F2/cost_usd": {
+      "value": 4041.0,
+      "tol": 1,
+      "unit": "$",
+      "traps": []
+    },
+    "F3/voltage_drop_pct": {
+      "value": 0.4714,
+      "tol": 0.02,
+      "unit": "%",
+      "traps": []
+    },
+    "F3/cost_usd": {
+      "value": 1717.2,
+      "tol": 1,
+      "unit": "$",
+      "traps": []
+    },
+    "minimum_cost": {
+      "value": 16576.2,
+      "tol": 1,
+      "unit": "$",
+      "traps": []
+    }
+  }
+}

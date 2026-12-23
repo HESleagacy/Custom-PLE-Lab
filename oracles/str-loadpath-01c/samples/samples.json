@@ -1,0 +1,22 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The worksheet is right for this direction, and the note says so."
+  },
+  "fail-always-revise": {
+    "outcome": "fail",
+    "reason": "inconsistent_outputs",
+    "also": [],
+    "why": "Found fault by habit with a worksheet that is right."
+  },
+  "fail-wrong-direction": {
+    "outcome": "fail",
+    "reason": "wrong_scope",
+    "also": [
+      "wrong_load_path"
+    ],
+    "why": "Checked wind from the north."
+  }
+}

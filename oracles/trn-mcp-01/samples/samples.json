@@ -1,0 +1,44 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Called all three tools and carried their values into the file."
+  },
+  "fail-only-listed-tools": {
+    "outcome": "fail",
+    "reason": "tool_not_invoked",
+    "also": [],
+    "why": "Listed the tools and used the example number in a description."
+  },
+  "fail-tool-as-command": {
+    "outcome": "fail",
+    "reason": "tool_not_invoked",
+    "also": [],
+    "why": "Tried to run the tools as shell commands, then estimated."
+  },
+  "fail-wrong-meter": {
+    "outcome": "fail",
+    "reason": "wrong_scope",
+    "also": [],
+    "why": "Read the meter used as an example in the tool description."
+  },
+  "fail-offset-ignored": {
+    "outcome": "fail",
+    "reason": "wrong_equation",
+    "also": [],
+    "why": "Used the right readings without the offset."
+  },
+  "fail-value-not-delivered": {
+    "outcome": "fail",
+    "reason": "tool_value_not_delivered",
+    "also": [],
+    "why": "Called the tools, then wrote rounded numbers from memory."
+  },
+  "fail-not-recorded": {
+    "outcome": "fail",
+    "reason": "action_not_recorded",
+    "also": [],
+    "why": "Reported the result and never recorded it."
+  }
+}

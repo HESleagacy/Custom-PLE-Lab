@@ -1,0 +1,5 @@
+load,symbol,axial_kn,note
+Dead,D,18,Positive is compression
+Roof live,L,12,
+"Wind, downward case",W,9,Check both wind cases
+"Wind, upward case",W,-31,Check both wind cases

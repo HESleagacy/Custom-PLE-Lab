@@ -1,0 +1,26 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Rounded each run, then the spare."
+  },
+  "fail-rounded-once": {
+    "outcome": "fail",
+    "reason": "wrong_rounding",
+    "also": [],
+    "why": "Divided the total length by the stick length."
+  },
+  "fail-no-spare": {
+    "outcome": "fail",
+    "reason": "missed_allowance",
+    "also": [],
+    "why": "Left out the 5 % spare."
+  },
+  "fail-spare-first": {
+    "outcome": "fail",
+    "reason": "wrong_rounding",
+    "also": [],
+    "why": "Added spare to every run."
+  }
+}

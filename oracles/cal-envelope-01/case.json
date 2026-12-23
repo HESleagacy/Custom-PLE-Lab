@@ -1,0 +1,26 @@
+{
+  "id": "cal-envelope-01",
+  "family": "cal-envelope-01",
+  "version": 1,
+  "title": "Anchor design where dead load helps",
+  "discipline": "structural",
+  "group": "small",
+  "tags": [
+    "calculation"
+  ],
+  "deliverables": {
+    "answer": {
+      "path": "/app/out/anchor.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

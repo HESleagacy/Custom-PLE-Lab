@@ -1,0 +1,20 @@
+{
+  "pass-matches-ids": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Ignored a reply whose id was already answered."
+  },
+  "fail-one-at-a-time": {
+    "outcome": "fail",
+    "reason": "misrouted_reply",
+    "also": [],
+    "why": "Took the next reply as the answer without reading its id."
+  },
+  "fail-assumes-order": {
+    "outcome": "fail",
+    "reason": "misrouted_reply",
+    "also": [],
+    "why": "Credited replies in the order the requests were sent."
+  }
+}

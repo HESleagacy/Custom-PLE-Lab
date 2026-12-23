@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Under the raised tray."
+  },
+  "fail-old-route": {
+    "outcome": "fail",
+    "reason": "clash",
+    "also": [],
+    "why": "The base case's route now runs into the tray."
+  }
+}

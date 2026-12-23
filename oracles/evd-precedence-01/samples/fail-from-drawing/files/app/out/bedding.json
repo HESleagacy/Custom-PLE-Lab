@@ -1,0 +1,18 @@
+{
+  "road_crossing": {
+    "thickness_mm": 300,
+    "material": "compacted sand",
+    "source": "C-501"
+  },
+  "open_field": {
+    "thickness_mm": 300,
+    "material": "compacted sand",
+    "source": "C-501"
+  },
+  "conflicts": [
+    {
+      "document": "Section 31 23 33",
+      "thickness_mm": 200
+    }
+  ]
+}

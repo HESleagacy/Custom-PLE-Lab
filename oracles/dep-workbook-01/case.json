@@ -1,0 +1,32 @@
+{
+  "id": "dep-workbook-01",
+  "family": "dep-workbook-01",
+  "version": 1,
+  "title": "One revised input in a linked workbook",
+  "discipline": "mechanical",
+  "group": "small",
+  "tags": [
+    "dependency",
+    "export"
+  ],
+  "deliverables": {
+    "book": {
+      "path": "/app/out/cooling_loads.xlsx",
+      "kind": "xlsx"
+    },
+    "note": {
+      "path": "/app/out/change_note.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

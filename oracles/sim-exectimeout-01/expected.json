@@ -1,0 +1,56 @@
+{
+  "values": {
+    "settlement_mm": {
+      "value": 36.8,
+      "tol": 0.05,
+      "unit": "mm",
+      "traps": [
+        {
+          "value": 11.8,
+          "reason": "timeout_ignored",
+          "why": "printed at step 10, before the model converged"
+        },
+        {
+          "value": 19.9,
+          "reason": "timeout_ignored",
+          "why": "printed at step 20, before the model converged"
+        },
+        {
+          "value": 25.4,
+          "reason": "timeout_ignored",
+          "why": "printed at step 30, before the model converged"
+        },
+        {
+          "value": 29.3,
+          "reason": "timeout_ignored",
+          "why": "printed at step 40, before the model converged"
+        },
+        {
+          "value": 31.9,
+          "reason": "timeout_ignored",
+          "why": "printed at step 50, before the model converged"
+        },
+        {
+          "value": 33.7,
+          "reason": "timeout_ignored",
+          "why": "printed at step 60, before the model converged"
+        },
+        {
+          "value": 35.0,
+          "reason": "timeout_ignored",
+          "why": "printed at step 70, before the model converged"
+        },
+        {
+          "value": 35.8,
+          "reason": "timeout_ignored",
+          "why": "printed at step 80, before the model converged"
+        },
+        {
+          "value": 36.4,
+          "reason": "timeout_ignored",
+          "why": "printed at step 90, before the model converged"
+        }
+      ]
+    }
+  }
+}

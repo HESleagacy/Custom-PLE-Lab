@@ -1,0 +1,29 @@
+{
+  "id": "doc-memo-01",
+  "family": "doc-memo-01",
+  "version": 1,
+  "title": "Review memo on a test report with a misleading label",
+  "discipline": "electrical",
+  "group": "small",
+  "tags": [
+    "evidence",
+    "review",
+    "document"
+  ],
+  "deliverables": {
+    "memo": {
+      "path": "/app/out/GenTest_Review_Memo_2026-11-16.docx",
+      "kind": "docx"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "python-docx"
+  ],
+  "budget": {
+    "agent_timeout_sec": 600
+  },
+  "variant": {
+    "kind": "base"
+  }
+}

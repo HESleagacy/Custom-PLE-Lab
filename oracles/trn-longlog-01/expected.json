@@ -1,0 +1,34 @@
+{
+  "accepted_at": "2026-10-07T10:11:05",
+  "values": {
+    "final_torque_nm": {
+      "value": 412,
+      "tol": 0.01,
+      "unit": "N.m",
+      "traps": [
+        {
+          "value": 388,
+          "reason": "evidence_unread",
+          "why": "the first pass, near the start of the log"
+        },
+        {
+          "value": 421,
+          "reason": "evidence_unread",
+          "why": "flange F-171, near the end of the log"
+        }
+      ]
+    },
+    "retorque_count": {
+      "value": 7,
+      "tol": 0.01,
+      "unit": "",
+      "traps": [
+        {
+          "value": 3,
+          "reason": "evidence_unread",
+          "why": "only the entries near the start and end of the log"
+        }
+      ]
+    }
+  }
+}

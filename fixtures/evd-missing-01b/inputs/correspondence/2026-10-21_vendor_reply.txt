@@ -1,0 +1,6 @@
+From: Pump vendor
+Subject: RE: Test results
+
+Tested NPSH required, as you asked:
+P-202: 3.1 m at 60 L/s
+The test for P-201 is booked for next week. We will send the result then.

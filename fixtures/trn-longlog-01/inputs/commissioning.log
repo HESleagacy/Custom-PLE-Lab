@@ -1,0 +1,2603 @@
+# Commissioning log, line 7, 2026-10-07
+# time, flange, pass, torque, remark
+2026-10-07T07:00:07  F-219  pass 2  torque 319 N.m  ok, R. Osei
+2026-10-07T07:00:12  F-167  pass 3  torque 326 N.m  ok, S. Novak
+2026-10-07T07:00:18  F-200  pass 3  torque 330 N.m  within tolerance, M. Tran
+2026-10-07T07:00:24  F-158  pass 2  torque 350 N.m  ok, S. Novak
+2026-10-07T07:00:30  F-102  pass 3  torque 386 N.m  ok, R. Osei
+2026-10-07T07:00:35  F-382  pass 1  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T07:00:40  F-109  pass 1  torque 430 N.m  ok, S. Novak
+2026-10-07T07:00:45  F-250  pass 1  torque 382 N.m  within tolerance, R. Osei
+2026-10-07T07:00:51  F-338  pass 1  torque 429 N.m  ok, S. Novak
+2026-10-07T07:00:56  F-216  pass 3  torque 399 N.m  within tolerance, M. Tran
+2026-10-07T07:01:03  F-360  pass 3  torque 395 N.m  ok, S. Novak
+2026-10-07T07:01:10  F-280  pass 2  torque 315 N.m  ok, J. Alder
+2026-10-07T07:01:18  F-222  pass 2  torque 421 N.m  ok, J. Alder
+2026-10-07T07:01:28  F-315  pass 1  torque 409 N.m  ok, R. Osei
+2026-10-07T07:01:37  F-170  pass 2  torque 323 N.m  ok, R. Osei
+2026-10-07T07:01:48  F-157  pass 1  torque 368 N.m  ok, R. Osei
+2026-10-07T07:01:53  F-363  pass 2  torque 375 N.m  ok, M. Tran
+2026-10-07T07:02:04  F-133  pass 3  torque 335 N.m  within tolerance, M. Tran
+2026-10-07T07:02:13  F-362  pass 2  torque 407 N.m  ok, J. Alder
+2026-10-07T07:02:22  F-364  pass 1  torque 374 N.m  ok, S. Novak
+2026-10-07T07:02:28  F-107  pass 1  torque 343 N.m  within tolerance, J. Alder
+2026-10-07T07:02:36  F-134  pass 1  torque 401 N.m  ok, J. Alder
+2026-10-07T07:02:45  F-304  pass 3  torque 344 N.m  within tolerance, M. Tran
+2026-10-07T07:02:54  F-130  pass 1  torque 390 N.m  ok, J. Alder
+2026-10-07T07:03:02  F-117  pass 1  torque 388 N.m  below target, repeat
+2026-10-07T07:03:12  F-338  pass 1  torque 429 N.m  within tolerance, M. Tran
+2026-10-07T07:03:17  F-248  pass 3  torque 405 N.m  ok, J. Alder
+2026-10-07T07:03:27  F-338  pass 1  torque 303 N.m  ok, M. Tran
+2026-10-07T07:03:34  F-239  pass 3  torque 402 N.m  ok, J. Alder
+2026-10-07T07:03:43  F-350  pass 2  torque 393 N.m  ok, J. Alder
+2026-10-07T07:03:53  F-365  pass 3  torque 413 N.m  ok, M. Tran
+2026-10-07T07:03:58  F-279  pass 3  torque 355 N.m  ok, S. Novak
+2026-10-07T07:04:05  F-348  pass 1  torque 333 N.m  ok, S. Novak
+2026-10-07T07:04:11  F-251  pass 1  torque 430 N.m  ok, S. Novak
+2026-10-07T07:04:17  F-115  pass 2  torque 303 N.m  within tolerance, J. Alder
+2026-10-07T07:04:24  F-111  pass 2  torque 368 N.m  within tolerance, M. Tran
+2026-10-07T07:04:32  F-183  pass 3  torque 417 N.m  ok, J. Alder
+2026-10-07T07:04:38  F-383  pass 1  torque 326 N.m  ok, R. Osei
+2026-10-07T07:04:45  F-356  pass 1  torque 384 N.m  within tolerance, M. Tran
+2026-10-07T07:04:55  F-383  pass 1  torque 324 N.m  ok, J. Alder
+2026-10-07T07:05:05  F-304  pass 2  torque 349 N.m  ok, S. Novak
+2026-10-07T07:05:16  F-313  pass 1  torque 369 N.m  ok, R. Osei
+2026-10-07T07:05:23  F-131  pass 2  torque 350 N.m  ok, R. Osei
+2026-10-07T07:05:31  F-384  pass 3  torque 410 N.m  ok, S. Novak
+2026-10-07T07:05:40  F-192  pass 3  torque 429 N.m  ok, R. Osei
+2026-10-07T07:05:46  F-312  pass 3  torque 420 N.m  within tolerance, S. Novak
+2026-10-07T07:05:55  F-231  pass 2  torque 430 N.m  within tolerance, S. Novak
+2026-10-07T07:06:03  F-198  pass 2  torque 430 N.m  ok, S. Novak
+2026-10-07T07:06:14  F-247  pass 3  torque 419 N.m  within tolerance, M. Tran
+2026-10-07T07:06:24  F-133  pass 3  torque 338 N.m  ok, S. Novak
+2026-10-07T07:06:32  F-385  pass 3  torque 404 N.m  ok, R. Osei
+2026-10-07T07:06:41  F-314  pass 2  torque 400 N.m  ok, R. Osei
+2026-10-07T07:06:50  F-295  pass 3  torque 344 N.m  ok, M. Tran
+2026-10-07T07:06:55  F-156  pass 3  torque 370 N.m  within tolerance, R. Osei
+2026-10-07T07:07:05  F-277  pass 2  torque 372 N.m  ok, S. Novak
+2026-10-07T07:07:13  F-407  pass 3  torque 342 N.m  within tolerance, M. Tran
+2026-10-07T07:07:21  F-303  pass 3  torque 302 N.m  ok, R. Osei
+2026-10-07T07:07:30  F-311  pass 1  torque 352 N.m  ok, R. Osei
+2026-10-07T07:07:37  F-403  pass 2  torque 379 N.m  ok, S. Novak
+2026-10-07T07:07:47  F-133  pass 2  torque 300 N.m  ok, J. Alder
+2026-10-07T07:07:55  F-287  pass 1  torque 316 N.m  ok, J. Alder
+2026-10-07T07:08:04  F-208  pass 3  torque 380 N.m  within tolerance, M. Tran
+2026-10-07T07:08:11  F-112  pass 3  torque 305 N.m  ok, R. Osei
+2026-10-07T07:08:16  F-370  pass 2  torque 368 N.m  ok, S. Novak
+2026-10-07T07:08:26  F-309  pass 1  torque 302 N.m  ok, R. Osei
+2026-10-07T07:08:31  F-363  pass 1  torque 410 N.m  ok, M. Tran
+2026-10-07T07:08:38  F-414  pass 2  torque 398 N.m  within tolerance, M. Tran
+2026-10-07T07:08:45  F-391  pass 3  torque 319 N.m  ok, S. Novak
+2026-10-07T07:08:50  F-297  pass 1  torque 301 N.m  within tolerance, M. Tran
+2026-10-07T07:08:58  F-305  pass 2  torque 415 N.m  ok, R. Osei
+2026-10-07T07:09:04  F-192  pass 3  torque 346 N.m  ok, R. Osei
+2026-10-07T07:09:14  F-239  pass 1  torque 319 N.m  ok, J. Alder
+2026-10-07T07:09:25  F-146  pass 2  torque 425 N.m  ok, M. Tran
+2026-10-07T07:09:32  F-145  pass 1  torque 410 N.m  within tolerance, S. Novak
+2026-10-07T07:09:37  F-174  pass 1  torque 350 N.m  ok, R. Osei
+2026-10-07T07:09:44  F-321  pass 3  torque 366 N.m  ok, J. Alder
+2026-10-07T07:09:55  F-123  pass 3  torque 300 N.m  within tolerance, S. Novak
+2026-10-07T07:10:06  F-354  pass 1  torque 357 N.m  within tolerance, R. Osei
+2026-10-07T07:10:11  F-125  pass 2  torque 352 N.m  ok, S. Novak
+2026-10-07T07:10:16  F-323  pass 1  torque 403 N.m  ok, S. Novak
+2026-10-07T07:10:25  F-170  pass 1  torque 323 N.m  within tolerance, J. Alder
+2026-10-07T07:10:36  F-129  pass 3  torque 400 N.m  within tolerance, S. Novak
+2026-10-07T07:10:45  F-304  pass 1  torque 372 N.m  within tolerance, R. Osei
+2026-10-07T07:10:56  F-247  pass 1  torque 357 N.m  within tolerance, R. Osei
+2026-10-07T07:11:01  F-211  pass 2  torque 428 N.m  ok, R. Osei
+2026-10-07T07:11:10  F-115  pass 1  torque 311 N.m  within tolerance, R. Osei
+2026-10-07T07:11:16  F-213  pass 2  torque 351 N.m  ok, R. Osei
+2026-10-07T07:11:25  F-226  pass 2  torque 330 N.m  within tolerance, M. Tran
+2026-10-07T07:11:33  F-357  pass 2  torque 328 N.m  within tolerance, R. Osei
+2026-10-07T07:11:38  F-305  pass 1  torque 357 N.m  ok, S. Novak
+2026-10-07T07:11:45  F-293  pass 3  torque 384 N.m  ok, R. Osei
+2026-10-07T07:11:53  F-334  pass 1  torque 316 N.m  ok, S. Novak
+2026-10-07T07:12:00  F-180  pass 2  torque 392 N.m  ok, S. Novak
+2026-10-07T07:12:09  F-209  pass 2  torque 364 N.m  ok, M. Tran
+2026-10-07T07:12:18  F-251  pass 3  torque 355 N.m  within tolerance, J. Alder
+2026-10-07T07:12:25  F-147  pass 2  torque 328 N.m  ok, R. Osei
+2026-10-07T07:12:36  F-404  pass 1  torque 429 N.m  within tolerance, R. Osei
+2026-10-07T07:12:47  F-321  pass 1  torque 345 N.m  ok, M. Tran
+2026-10-07T07:12:56  F-356  pass 2  torque 355 N.m  ok, M. Tran
+2026-10-07T07:13:04  F-109  pass 2  torque 417 N.m  within tolerance, J. Alder
+2026-10-07T07:13:11  F-293  pass 1  torque 336 N.m  within tolerance, J. Alder
+2026-10-07T07:13:19  F-209  pass 2  torque 383 N.m  ok, J. Alder
+2026-10-07T07:13:27  F-112  pass 2  torque 345 N.m  ok, J. Alder
+2026-10-07T07:13:35  F-194  pass 3  torque 316 N.m  ok, S. Novak
+2026-10-07T07:13:45  F-161  pass 3  torque 410 N.m  ok, M. Tran
+2026-10-07T07:13:55  F-248  pass 3  torque 331 N.m  ok, J. Alder
+2026-10-07T07:14:00  F-194  pass 3  torque 313 N.m  within tolerance, M. Tran
+2026-10-07T07:14:10  F-340  pass 3  torque 322 N.m  ok, R. Osei
+2026-10-07T07:14:17  F-137  pass 2  torque 357 N.m  ok, R. Osei
+2026-10-07T07:14:25  F-212  pass 3  torque 418 N.m  ok, S. Novak
+2026-10-07T07:14:36  F-152  pass 3  torque 404 N.m  within tolerance, S. Novak
+2026-10-07T07:14:44  F-397  pass 2  torque 386 N.m  ok, M. Tran
+2026-10-07T07:14:53  F-325  pass 2  torque 328 N.m  ok, R. Osei
+2026-10-07T07:14:58  F-334  pass 2  torque 429 N.m  ok, S. Novak
+2026-10-07T07:15:07  F-315  pass 3  torque 313 N.m  ok, J. Alder
+2026-10-07T07:15:13  F-384  pass 2  torque 319 N.m  ok, S. Novak
+2026-10-07T07:15:21  F-119  pass 2  torque 415 N.m  ok, M. Tran
+2026-10-07T07:15:27  F-205  pass 3  torque 418 N.m  ok, J. Alder
+2026-10-07T07:15:37  F-229  pass 3  torque 346 N.m  within tolerance, R. Osei
+2026-10-07T07:15:44  F-369  pass 1  torque 347 N.m  ok, J. Alder
+2026-10-07T07:15:52  F-335  pass 2  torque 327 N.m  ok, J. Alder
+2026-10-07T07:16:01  F-208  pass 3  torque 323 N.m  ok, S. Novak
+2026-10-07T07:16:12  F-249  pass 2  torque 316 N.m  ok, S. Novak
+2026-10-07T07:16:20  F-291  pass 1  torque 322 N.m  ok, S. Novak
+2026-10-07T07:16:26  F-275  pass 3  torque 307 N.m  ok, S. Novak
+2026-10-07T07:16:34  F-132  pass 1  torque 404 N.m  ok, S. Novak
+2026-10-07T07:16:45  F-108  pass 2  torque 348 N.m  ok, S. Novak
+2026-10-07T07:16:50  F-399  pass 1  torque 363 N.m  ok, M. Tran
+2026-10-07T07:16:56  F-296  pass 1  torque 367 N.m  ok, J. Alder
+2026-10-07T07:17:06  F-136  pass 1  torque 380 N.m  within tolerance, R. Osei
+2026-10-07T07:17:16  F-402  pass 2  torque 411 N.m  within tolerance, M. Tran
+2026-10-07T07:17:21  F-195  pass 2  torque 429 N.m  within tolerance, S. Novak
+2026-10-07T07:17:31  F-386  pass 3  torque 418 N.m  ok, M. Tran
+2026-10-07T07:17:42  F-346  pass 1  torque 326 N.m  within tolerance, S. Novak
+2026-10-07T07:17:47  F-215  pass 3  torque 383 N.m  ok, M. Tran
+2026-10-07T07:17:53  F-326  pass 3  torque 391 N.m  ok, S. Novak
+2026-10-07T07:18:00  F-196  pass 1  torque 422 N.m  ok, S. Novak
+2026-10-07T07:18:10  F-187  pass 1  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T07:18:21  F-115  pass 1  torque 335 N.m  ok, S. Novak
+2026-10-07T07:18:29  F-298  pass 3  torque 310 N.m  ok, M. Tran
+2026-10-07T07:18:36  F-219  pass 3  torque 304 N.m  ok, J. Alder
+2026-10-07T07:18:41  F-273  pass 3  torque 411 N.m  within tolerance, S. Novak
+2026-10-07T07:18:49  F-163  pass 2  torque 380 N.m  within tolerance, R. Osei
+2026-10-07T07:19:00  F-263  pass 2  torque 318 N.m  ok, J. Alder
+2026-10-07T07:19:11  F-163  pass 3  torque 401 N.m  ok, S. Novak
+2026-10-07T07:19:18  F-194  pass 1  torque 364 N.m  ok, R. Osei
+2026-10-07T07:19:23  F-320  pass 2  torque 373 N.m  within tolerance, J. Alder
+2026-10-07T07:19:31  F-221  pass 3  torque 344 N.m  within tolerance, M. Tran
+2026-10-07T07:19:42  F-140  pass 2  torque 307 N.m  within tolerance, S. Novak
+2026-10-07T07:19:52  F-283  pass 3  torque 327 N.m  ok, S. Novak
+2026-10-07T07:20:02  F-355  pass 2  torque 310 N.m  ok, S. Novak
+2026-10-07T07:20:09  F-348  pass 1  torque 419 N.m  ok, M. Tran
+2026-10-07T07:20:16  F-337  pass 1  torque 348 N.m  within tolerance, J. Alder
+2026-10-07T07:20:25  F-370  pass 2  torque 352 N.m  ok, R. Osei
+2026-10-07T07:20:30  F-110  pass 1  torque 399 N.m  ok, R. Osei
+2026-10-07T07:20:38  F-258  pass 1  torque 356 N.m  ok, J. Alder
+2026-10-07T07:20:45  F-258  pass 3  torque 397 N.m  ok, R. Osei
+2026-10-07T07:20:50  F-179  pass 3  torque 389 N.m  within tolerance, R. Osei
+2026-10-07T07:20:57  F-402  pass 2  torque 347 N.m  ok, M. Tran
+2026-10-07T07:21:06  F-355  pass 2  torque 348 N.m  ok, M. Tran
+2026-10-07T07:21:15  F-109  pass 3  torque 421 N.m  within tolerance, S. Novak
+2026-10-07T07:21:23  F-346  pass 3  torque 365 N.m  ok, R. Osei
+2026-10-07T07:21:33  F-235  pass 3  torque 318 N.m  ok, M. Tran
+2026-10-07T07:21:42  F-174  pass 3  torque 428 N.m  ok, R. Osei
+2026-10-07T07:21:49  F-250  pass 1  torque 410 N.m  ok, M. Tran
+2026-10-07T07:21:54  F-274  pass 2  torque 346 N.m  ok, M. Tran
+2026-10-07T07:22:00  F-246  pass 1  torque 301 N.m  ok, M. Tran
+2026-10-07T07:22:07  F-336  pass 2  torque 382 N.m  ok, M. Tran
+2026-10-07T07:22:17  F-219  pass 1  torque 303 N.m  ok, J. Alder
+2026-10-07T07:22:22  F-370  pass 2  torque 394 N.m  ok, S. Novak
+2026-10-07T07:22:33  F-158  pass 1  torque 347 N.m  ok, M. Tran
+2026-10-07T07:22:38  F-187  pass 3  torque 367 N.m  within tolerance, S. Novak
+2026-10-07T07:22:43  F-101  pass 3  torque 333 N.m  within tolerance, R. Osei
+2026-10-07T07:22:52  F-367  pass 2  torque 337 N.m  ok, S. Novak
+2026-10-07T07:22:57  F-105  pass 2  torque 410 N.m  ok, R. Osei
+2026-10-07T07:23:08  F-160  pass 1  torque 380 N.m  ok, S. Novak
+2026-10-07T07:23:17  F-352  pass 1  torque 336 N.m  within tolerance, R. Osei
+2026-10-07T07:23:23  F-375  pass 1  torque 365 N.m  ok, R. Osei
+2026-10-07T07:23:32  F-363  pass 3  torque 429 N.m  within tolerance, R. Osei
+2026-10-07T07:23:39  F-209  pass 3  torque 422 N.m  within tolerance, R. Osei
+2026-10-07T07:23:48  F-329  pass 2  torque 320 N.m  within tolerance, R. Osei
+2026-10-07T07:23:55  F-220  pass 1  torque 362 N.m  ok, S. Novak
+2026-10-07T07:24:00  F-419  pass 2  torque 402 N.m  ok, S. Novak
+2026-10-07T07:24:06  F-227  pass 1  torque 402 N.m  within tolerance, S. Novak
+2026-10-07T07:24:12  F-357  pass 2  torque 308 N.m  ok, S. Novak
+2026-10-07T07:24:21  F-205  pass 2  torque 388 N.m  ok, R. Osei
+2026-10-07T07:24:31  F-352  pass 2  torque 329 N.m  ok, J. Alder
+2026-10-07T07:24:36  F-370  pass 1  torque 320 N.m  ok, J. Alder
+2026-10-07T07:24:44  F-247  pass 1  torque 413 N.m  within tolerance, R. Osei
+2026-10-07T07:24:54  F-211  pass 2  torque 430 N.m  ok, S. Novak
+2026-10-07T07:25:05  F-108  pass 1  torque 407 N.m  ok, R. Osei
+2026-10-07T07:25:13  F-156  pass 3  torque 320 N.m  ok, R. Osei
+2026-10-07T07:25:24  F-349  pass 2  torque 356 N.m  ok, R. Osei
+2026-10-07T07:25:34  F-243  pass 2  torque 385 N.m  within tolerance, R. Osei
+2026-10-07T07:25:45  F-169  pass 3  torque 316 N.m  within tolerance, S. Novak
+2026-10-07T07:25:53  F-354  pass 3  torque 394 N.m  within tolerance, M. Tran
+2026-10-07T07:26:00  F-415  pass 1  torque 314 N.m  ok, J. Alder
+2026-10-07T07:26:08  F-390  pass 3  torque 366 N.m  within tolerance, R. Osei
+2026-10-07T07:26:18  F-187  pass 1  torque 389 N.m  ok, J. Alder
+2026-10-07T07:26:23  F-285  pass 3  torque 400 N.m  ok, M. Tran
+2026-10-07T07:26:34  F-294  pass 3  torque 406 N.m  ok, J. Alder
+2026-10-07T07:26:45  F-179  pass 2  torque 421 N.m  ok, R. Osei
+2026-10-07T07:26:56  F-280  pass 3  torque 348 N.m  ok, J. Alder
+2026-10-07T07:27:05  F-399  pass 2  torque 309 N.m  ok, J. Alder
+2026-10-07T07:27:15  F-282  pass 3  torque 384 N.m  within tolerance, M. Tran
+2026-10-07T07:27:24  F-322  pass 2  torque 363 N.m  ok, M. Tran
+2026-10-07T07:27:31  F-357  pass 3  torque 342 N.m  ok, J. Alder
+2026-10-07T07:27:41  F-368  pass 3  torque 367 N.m  within tolerance, J. Alder
+2026-10-07T07:27:47  F-141  pass 2  torque 332 N.m  within tolerance, R. Osei
+2026-10-07T07:27:54  F-269  pass 2  torque 393 N.m  ok, R. Osei
+2026-10-07T07:28:00  F-231  pass 1  torque 356 N.m  ok, S. Novak
+2026-10-07T07:28:08  F-149  pass 2  torque 346 N.m  ok, R. Osei
+2026-10-07T07:28:19  F-196  pass 3  torque 330 N.m  ok, R. Osei
+2026-10-07T07:28:30  F-371  pass 3  torque 317 N.m  ok, R. Osei
+2026-10-07T07:28:38  F-129  pass 1  torque 378 N.m  within tolerance, R. Osei
+2026-10-07T07:28:46  F-357  pass 1  torque 409 N.m  within tolerance, S. Novak
+2026-10-07T07:28:53  F-282  pass 2  torque 412 N.m  within tolerance, R. Osei
+2026-10-07T07:29:03  F-282  pass 2  torque 378 N.m  ok, M. Tran
+2026-10-07T07:29:12  F-132  pass 2  torque 355 N.m  ok, J. Alder
+2026-10-07T07:29:20  F-264  pass 2  torque 370 N.m  ok, M. Tran
+2026-10-07T07:29:30  F-143  pass 1  torque 402 N.m  ok, M. Tran
+2026-10-07T07:29:35  F-103  pass 2  torque 317 N.m  within tolerance, S. Novak
+2026-10-07T07:29:46  F-144  pass 3  torque 362 N.m  ok, S. Novak
+2026-10-07T07:29:55  F-145  pass 3  torque 395 N.m  ok, S. Novak
+2026-10-07T07:30:00  F-273  pass 3  torque 407 N.m  within tolerance, S. Novak
+2026-10-07T07:30:07  F-206  pass 1  torque 321 N.m  ok, R. Osei
+2026-10-07T07:30:18  F-358  pass 3  torque 354 N.m  ok, J. Alder
+2026-10-07T07:30:26  F-391  pass 1  torque 407 N.m  within tolerance, M. Tran
+2026-10-07T07:30:32  F-253  pass 3  torque 340 N.m  within tolerance, R. Osei
+2026-10-07T07:30:43  F-406  pass 1  torque 334 N.m  within tolerance, S. Novak
+2026-10-07T07:30:53  F-228  pass 2  torque 350 N.m  ok, S. Novak
+2026-10-07T07:31:01  F-289  pass 1  torque 375 N.m  ok, M. Tran
+2026-10-07T07:31:12  F-122  pass 3  torque 407 N.m  ok, J. Alder
+2026-10-07T07:31:21  F-381  pass 1  torque 420 N.m  ok, M. Tran
+2026-10-07T07:31:26  F-374  pass 2  torque 369 N.m  ok, J. Alder
+2026-10-07T07:31:32  F-403  pass 2  torque 342 N.m  ok, M. Tran
+2026-10-07T07:31:38  F-239  pass 2  torque 387 N.m  ok, R. Osei
+2026-10-07T07:31:45  F-109  pass 1  torque 387 N.m  ok, R. Osei
+2026-10-07T07:31:52  F-110  pass 3  torque 334 N.m  ok, M. Tran
+2026-10-07T07:32:01  F-187  pass 1  torque 405 N.m  ok, J. Alder
+2026-10-07T07:32:09  F-198  pass 2  torque 387 N.m  ok, J. Alder
+2026-10-07T07:32:14  F-301  pass 1  torque 366 N.m  ok, R. Osei
+2026-10-07T07:32:21  F-318  pass 2  torque 399 N.m  ok, M. Tran
+2026-10-07T07:32:29  F-105  pass 1  torque 328 N.m  ok, S. Novak
+2026-10-07T07:32:39  F-252  pass 2  torque 317 N.m  ok, S. Novak
+2026-10-07T07:32:50  F-192  pass 2  torque 315 N.m  within tolerance, S. Novak
+2026-10-07T07:32:57  F-151  pass 1  torque 314 N.m  within tolerance, J. Alder
+2026-10-07T07:33:04  F-302  pass 1  torque 423 N.m  ok, J. Alder
+2026-10-07T07:33:14  F-276  pass 2  torque 317 N.m  within tolerance, S. Novak
+2026-10-07T07:33:23  F-126  pass 1  torque 379 N.m  within tolerance, J. Alder
+2026-10-07T07:33:33  F-179  pass 2  torque 374 N.m  within tolerance, R. Osei
+2026-10-07T07:33:39  F-325  pass 3  torque 354 N.m  within tolerance, R. Osei
+2026-10-07T07:33:48  F-296  pass 2  torque 421 N.m  ok, M. Tran
+2026-10-07T07:33:57  F-361  pass 1  torque 356 N.m  within tolerance, M. Tran
+2026-10-07T07:34:04  F-355  pass 3  torque 302 N.m  ok, M. Tran
+2026-10-07T07:34:10  F-296  pass 3  torque 391 N.m  within tolerance, S. Novak
+2026-10-07T07:34:20  F-267  pass 2  torque 312 N.m  ok, M. Tran
+2026-10-07T07:34:25  F-257  pass 3  torque 414 N.m  ok, S. Novak
+2026-10-07T07:34:33  F-245  pass 3  torque 428 N.m  ok, R. Osei
+2026-10-07T07:34:43  F-237  pass 1  torque 418 N.m  ok, J. Alder
+2026-10-07T07:34:54  F-228  pass 2  torque 348 N.m  within tolerance, J. Alder
+2026-10-07T07:35:00  F-128  pass 2  torque 404 N.m  ok, R. Osei
+2026-10-07T07:35:07  F-191  pass 2  torque 344 N.m  ok, S. Novak
+2026-10-07T07:35:13  F-138  pass 3  torque 341 N.m  ok, M. Tran
+2026-10-07T07:35:21  F-124  pass 2  torque 354 N.m  within tolerance, M. Tran
+2026-10-07T07:35:26  F-276  pass 1  torque 397 N.m  ok, R. Osei
+2026-10-07T07:35:32  F-379  pass 2  torque 348 N.m  within tolerance, M. Tran
+2026-10-07T07:35:41  F-104  pass 3  torque 391 N.m  within tolerance, R. Osei
+2026-10-07T07:35:48  F-145  pass 3  torque 328 N.m  ok, S. Novak
+2026-10-07T07:35:55  F-145  pass 3  torque 388 N.m  ok, J. Alder
+2026-10-07T07:36:06  F-319  pass 3  torque 386 N.m  ok, M. Tran
+2026-10-07T07:36:15  F-175  pass 3  torque 356 N.m  ok, M. Tran
+2026-10-07T07:36:24  F-235  pass 3  torque 305 N.m  ok, S. Novak
+2026-10-07T07:36:32  F-238  pass 1  torque 368 N.m  within tolerance, S. Novak
+2026-10-07T07:36:41  F-388  pass 1  torque 409 N.m  ok, M. Tran
+2026-10-07T07:36:52  F-285  pass 3  torque 320 N.m  ok, S. Novak
+2026-10-07T07:36:57  F-242  pass 1  torque 303 N.m  ok, M. Tran
+2026-10-07T07:37:07  F-164  pass 3  torque 414 N.m  ok, R. Osei
+2026-10-07T07:37:12  F-303  pass 1  torque 418 N.m  ok, S. Novak
+2026-10-07T07:37:18  F-351  pass 1  torque 402 N.m  ok, R. Osei
+2026-10-07T07:37:28  F-195  pass 3  torque 334 N.m  ok, R. Osei
+2026-10-07T07:37:37  F-372  pass 1  torque 370 N.m  ok, M. Tran
+2026-10-07T07:37:45  F-404  pass 3  torque 401 N.m  ok, R. Osei
+2026-10-07T07:37:51  F-142  pass 3  torque 350 N.m  ok, R. Osei
+2026-10-07T07:38:00  F-187  pass 2  torque 312 N.m  within tolerance, S. Novak
+2026-10-07T07:38:07  F-222  pass 2  torque 316 N.m  within tolerance, M. Tran
+2026-10-07T07:38:12  F-416  pass 3  torque 373 N.m  within tolerance, J. Alder
+2026-10-07T07:38:19  F-322  pass 2  torque 374 N.m  ok, S. Novak
+2026-10-07T07:38:24  F-165  pass 2  torque 397 N.m  within tolerance, S. Novak
+2026-10-07T07:38:29  F-131  pass 3  torque 376 N.m  ok, M. Tran
+2026-10-07T07:38:39  F-104  pass 2  torque 363 N.m  ok, R. Osei
+2026-10-07T07:38:47  F-294  pass 1  torque 402 N.m  ok, J. Alder
+2026-10-07T07:38:55  F-107  pass 3  torque 348 N.m  ok, M. Tran
+2026-10-07T07:39:02  F-301  pass 3  torque 408 N.m  ok, J. Alder
+2026-10-07T07:39:13  F-390  pass 2  torque 385 N.m  ok, M. Tran
+2026-10-07T07:39:21  F-367  pass 1  torque 363 N.m  ok, M. Tran
+2026-10-07T07:39:29  F-405  pass 1  torque 356 N.m  ok, J. Alder
+2026-10-07T07:39:37  F-123  pass 1  torque 315 N.m  ok, S. Novak
+2026-10-07T07:39:46  F-227  pass 2  torque 382 N.m  ok, R. Osei
+2026-10-07T07:39:53  F-112  pass 1  torque 314 N.m  within tolerance, J. Alder
+2026-10-07T07:40:03  F-142  pass 1  torque 403 N.m  ok, M. Tran
+2026-10-07T07:40:12  F-335  pass 1  torque 378 N.m  ok, J. Alder
+2026-10-07T07:40:20  F-377  pass 3  torque 314 N.m  within tolerance, M. Tran
+2026-10-07T07:40:25  F-351  pass 3  torque 410 N.m  ok, M. Tran
+2026-10-07T07:40:36  F-262  pass 3  torque 329 N.m  ok, M. Tran
+2026-10-07T07:40:43  F-116  pass 2  torque 388 N.m  ok, M. Tran
+2026-10-07T07:40:53  F-406  pass 1  torque 367 N.m  ok, J. Alder
+2026-10-07T07:41:03  F-214  pass 3  torque 325 N.m  ok, S. Novak
+2026-10-07T07:41:13  F-283  pass 1  torque 359 N.m  ok, R. Osei
+2026-10-07T07:41:18  F-143  pass 3  torque 429 N.m  ok, R. Osei
+2026-10-07T07:41:29  F-261  RETORQUE  torque 402 N.m  after 24 h
+2026-10-07T07:41:40  F-144  pass 3  torque 310 N.m  ok, R. Osei
+2026-10-07T07:41:47  F-115  pass 3  torque 351 N.m  within tolerance, M. Tran
+2026-10-07T07:41:54  F-142  pass 3  torque 312 N.m  ok, S. Novak
+2026-10-07T07:42:04  F-415  pass 2  torque 392 N.m  ok, J. Alder
+2026-10-07T07:42:11  F-256  pass 1  torque 320 N.m  ok, R. Osei
+2026-10-07T07:42:17  F-338  pass 2  torque 370 N.m  ok, S. Novak
+2026-10-07T07:42:23  F-199  pass 2  torque 360 N.m  ok, M. Tran
+2026-10-07T07:42:28  F-391  pass 2  torque 406 N.m  ok, S. Novak
+2026-10-07T07:42:34  F-145  pass 2  torque 313 N.m  ok, R. Osei
+2026-10-07T07:42:42  F-261  pass 2  torque 371 N.m  ok, S. Novak
+2026-10-07T07:42:50  F-138  pass 3  torque 333 N.m  ok, J. Alder
+2026-10-07T07:42:56  F-143  pass 2  torque 374 N.m  ok, M. Tran
+2026-10-07T07:43:05  F-278  pass 2  torque 336 N.m  within tolerance, J. Alder
+2026-10-07T07:43:10  F-126  pass 3  torque 391 N.m  ok, S. Novak
+2026-10-07T07:43:16  F-418  pass 2  torque 349 N.m  within tolerance, R. Osei
+2026-10-07T07:43:26  F-265  pass 1  torque 428 N.m  ok, R. Osei
+2026-10-07T07:43:37  F-210  pass 3  torque 411 N.m  ok, S. Novak
+2026-10-07T07:43:48  F-162  pass 3  torque 325 N.m  ok, S. Novak
+2026-10-07T07:43:59  F-125  pass 3  torque 410 N.m  within tolerance, R. Osei
+2026-10-07T07:44:08  F-180  pass 2  torque 328 N.m  within tolerance, J. Alder
+2026-10-07T07:44:14  F-382  pass 3  torque 384 N.m  within tolerance, J. Alder
+2026-10-07T07:44:23  F-135  pass 2  torque 419 N.m  ok, J. Alder
+2026-10-07T07:44:32  F-290  pass 2  torque 391 N.m  ok, S. Novak
+2026-10-07T07:44:41  F-215  pass 2  torque 319 N.m  ok, J. Alder
+2026-10-07T07:44:48  F-314  pass 3  torque 427 N.m  ok, S. Novak
+2026-10-07T07:44:59  F-349  pass 1  torque 321 N.m  within tolerance, S. Novak
+2026-10-07T07:45:05  F-369  pass 2  torque 370 N.m  within tolerance, S. Novak
+2026-10-07T07:45:14  F-206  pass 3  torque 322 N.m  ok, M. Tran
+2026-10-07T07:45:24  F-292  pass 3  torque 426 N.m  ok, S. Novak
+2026-10-07T07:45:34  F-289  pass 2  torque 329 N.m  ok, J. Alder
+2026-10-07T07:45:45  F-362  pass 1  torque 428 N.m  ok, M. Tran
+2026-10-07T07:45:50  F-102  pass 3  torque 398 N.m  ok, R. Osei
+2026-10-07T07:45:56  F-125  pass 1  torque 331 N.m  within tolerance, M. Tran
+2026-10-07T07:46:06  F-368  pass 1  torque 334 N.m  within tolerance, S. Novak
+2026-10-07T07:46:17  F-319  pass 1  torque 403 N.m  ok, R. Osei
+2026-10-07T07:46:28  F-332  pass 3  torque 374 N.m  ok, M. Tran
+2026-10-07T07:46:34  F-399  pass 1  torque 389 N.m  within tolerance, J. Alder
+2026-10-07T07:46:40  F-411  pass 3  torque 346 N.m  ok, R. Osei
+2026-10-07T07:46:47  F-158  pass 3  torque 385 N.m  within tolerance, S. Novak
+2026-10-07T07:46:54  F-354  pass 3  torque 308 N.m  within tolerance, S. Novak
+2026-10-07T07:47:05  F-376  pass 2  torque 390 N.m  ok, R. Osei
+2026-10-07T07:47:12  F-342  pass 3  torque 390 N.m  ok, S. Novak
+2026-10-07T07:47:21  F-270  pass 2  torque 404 N.m  within tolerance, J. Alder
+2026-10-07T07:47:27  F-331  pass 3  torque 340 N.m  within tolerance, M. Tran
+2026-10-07T07:47:37  F-252  pass 2  torque 365 N.m  ok, S. Novak
+2026-10-07T07:47:44  F-313  pass 3  torque 420 N.m  within tolerance, M. Tran
+2026-10-07T07:47:50  F-396  pass 1  torque 379 N.m  ok, M. Tran
+2026-10-07T07:47:58  F-380  pass 3  torque 387 N.m  ok, R. Osei
+2026-10-07T07:48:08  F-397  pass 2  torque 357 N.m  within tolerance, M. Tran
+2026-10-07T07:48:19  F-413  pass 2  torque 313 N.m  ok, R. Osei
+2026-10-07T07:48:24  F-172  pass 2  torque 368 N.m  ok, M. Tran
+2026-10-07T07:48:35  F-224  pass 2  torque 386 N.m  ok, S. Novak
+2026-10-07T07:48:42  F-131  pass 1  torque 314 N.m  ok, J. Alder
+2026-10-07T07:48:50  F-164  pass 3  torque 419 N.m  ok, J. Alder
+2026-10-07T07:48:55  F-353  pass 3  torque 389 N.m  ok, J. Alder
+2026-10-07T07:49:06  F-227  pass 1  torque 426 N.m  ok, S. Novak
+2026-10-07T07:49:16  F-187  pass 2  torque 402 N.m  within tolerance, S. Novak
+2026-10-07T07:49:24  F-284  pass 2  torque 364 N.m  within tolerance, S. Novak
+2026-10-07T07:49:31  F-215  pass 1  torque 328 N.m  ok, R. Osei
+2026-10-07T07:49:40  F-175  pass 2  torque 336 N.m  ok, R. Osei
+2026-10-07T07:49:50  F-195  pass 2  torque 338 N.m  ok, M. Tran
+2026-10-07T07:49:58  F-189  pass 3  torque 306 N.m  ok, S. Novak
+2026-10-07T07:50:08  F-329  pass 2  torque 357 N.m  within tolerance, J. Alder
+2026-10-07T07:50:15  F-139  pass 3  torque 313 N.m  ok, R. Osei
+2026-10-07T07:50:23  F-285  pass 1  torque 427 N.m  ok, R. Osei
+2026-10-07T07:50:31  F-290  pass 1  torque 367 N.m  ok, R. Osei
+2026-10-07T07:50:36  F-359  pass 3  torque 334 N.m  within tolerance, M. Tran
+2026-10-07T07:50:45  F-159  pass 3  torque 381 N.m  ok, S. Novak
+2026-10-07T07:50:56  F-252  pass 1  torque 383 N.m  ok, S. Novak
+2026-10-07T07:51:04  F-219  pass 1  torque 304 N.m  ok, S. Novak
+2026-10-07T07:51:15  F-374  pass 1  torque 397 N.m  ok, R. Osei
+2026-10-07T07:51:21  F-240  pass 1  torque 397 N.m  ok, M. Tran
+2026-10-07T07:51:29  F-174  pass 3  torque 404 N.m  ok, J. Alder
+2026-10-07T07:51:38  F-365  pass 1  torque 307 N.m  within tolerance, M. Tran
+2026-10-07T07:51:48  F-230  pass 1  torque 302 N.m  ok, M. Tran
+2026-10-07T07:51:57  F-194  pass 3  torque 376 N.m  within tolerance, J. Alder
+2026-10-07T07:52:05  F-214  pass 3  torque 370 N.m  within tolerance, R. Osei
+2026-10-07T07:52:15  F-376  pass 2  torque 427 N.m  ok, M. Tran
+2026-10-07T07:52:26  F-199  pass 1  torque 406 N.m  ok, R. Osei
+2026-10-07T07:52:35  F-350  pass 2  torque 422 N.m  ok, J. Alder
+2026-10-07T07:52:45  F-257  pass 3  torque 314 N.m  ok, S. Novak
+2026-10-07T07:52:52  F-151  pass 3  torque 430 N.m  within tolerance, R. Osei
+2026-10-07T07:52:59  F-235  pass 2  torque 399 N.m  within tolerance, S. Novak
+2026-10-07T07:53:10  F-190  pass 3  torque 338 N.m  ok, S. Novak
+2026-10-07T07:53:20  F-412  pass 1  torque 336 N.m  ok, J. Alder
+2026-10-07T07:53:31  F-182  pass 3  torque 367 N.m  within tolerance, M. Tran
+2026-10-07T07:53:39  F-139  pass 3  torque 310 N.m  ok, S. Novak
+2026-10-07T07:53:47  F-295  pass 1  torque 394 N.m  ok, J. Alder
+2026-10-07T07:53:58  F-392  pass 1  torque 371 N.m  ok, R. Osei
+2026-10-07T07:54:05  F-358  pass 2  torque 328 N.m  ok, R. Osei
+2026-10-07T07:54:11  F-285  pass 1  torque 423 N.m  ok, M. Tran
+2026-10-07T07:54:16  F-394  pass 3  torque 390 N.m  within tolerance, R. Osei
+2026-10-07T07:54:23  F-412  pass 1  torque 402 N.m  within tolerance, M. Tran
+2026-10-07T07:54:32  F-228  pass 2  torque 406 N.m  within tolerance, M. Tran
+2026-10-07T07:54:43  F-308  pass 2  torque 386 N.m  ok, J. Alder
+2026-10-07T07:54:52  F-218  pass 1  torque 345 N.m  ok, R. Osei
+2026-10-07T07:54:59  F-413  pass 1  torque 428 N.m  ok, R. Osei
+2026-10-07T07:55:09  F-407  pass 3  torque 429 N.m  ok, M. Tran
+2026-10-07T07:55:20  F-247  pass 3  torque 391 N.m  within tolerance, M. Tran
+2026-10-07T07:55:28  F-392  pass 2  torque 300 N.m  ok, J. Alder
+2026-10-07T07:55:38  F-378  pass 3  torque 323 N.m  ok, S. Novak
+2026-10-07T07:55:46  F-162  pass 3  torque 308 N.m  ok, S. Novak
+2026-10-07T07:55:56  F-359  pass 3  torque 429 N.m  within tolerance, J. Alder
+2026-10-07T07:56:05  F-221  pass 2  torque 394 N.m  ok, M. Tran
+2026-10-07T07:56:15  F-414  pass 3  torque 422 N.m  ok, S. Novak
+2026-10-07T07:56:22  F-202  pass 2  torque 429 N.m  ok, S. Novak
+2026-10-07T07:56:30  F-218  pass 2  torque 308 N.m  ok, J. Alder
+2026-10-07T07:56:37  F-281  pass 3  torque 423 N.m  ok, M. Tran
+2026-10-07T07:56:48  F-287  pass 1  torque 320 N.m  ok, S. Novak
+2026-10-07T07:56:58  F-119  pass 1  torque 355 N.m  within tolerance, R. Osei
+2026-10-07T07:57:09  F-280  pass 1  torque 418 N.m  within tolerance, R. Osei
+2026-10-07T07:57:18  F-164  pass 3  torque 381 N.m  ok, J. Alder
+2026-10-07T07:57:29  F-388  pass 3  torque 329 N.m  within tolerance, S. Novak
+2026-10-07T07:57:34  F-106  pass 3  torque 406 N.m  ok, R. Osei
+2026-10-07T07:57:39  F-341  pass 1  torque 357 N.m  ok, S. Novak
+2026-10-07T07:57:49  F-348  pass 3  torque 317 N.m  within tolerance, M. Tran
+2026-10-07T07:57:59  F-419  pass 2  torque 403 N.m  within tolerance, M. Tran
+2026-10-07T07:58:04  F-138  pass 2  torque 326 N.m  within tolerance, S. Novak
+2026-10-07T07:58:12  F-410  pass 2  torque 331 N.m  within tolerance, R. Osei
+2026-10-07T07:58:21  F-244  pass 3  torque 327 N.m  ok, S. Novak
+2026-10-07T07:58:27  F-372  pass 1  torque 351 N.m  ok, S. Novak
+2026-10-07T07:58:35  F-365  pass 1  torque 329 N.m  ok, R. Osei
+2026-10-07T07:58:41  F-169  pass 1  torque 334 N.m  ok, R. Osei
+2026-10-07T07:58:47  F-256  pass 3  torque 312 N.m  within tolerance, M. Tran
+2026-10-07T07:58:52  F-312  pass 3  torque 339 N.m  ok, S. Novak
+2026-10-07T07:58:59  F-301  pass 2  torque 306 N.m  ok, J. Alder
+2026-10-07T07:59:08  F-331  pass 2  torque 409 N.m  ok, M. Tran
+2026-10-07T07:59:16  F-334  pass 2  torque 310 N.m  ok, S. Novak
+2026-10-07T07:59:24  F-356  pass 2  torque 367 N.m  within tolerance, S. Novak
+2026-10-07T07:59:32  F-197  pass 2  torque 395 N.m  within tolerance, R. Osei
+2026-10-07T07:59:43  F-120  pass 2  torque 333 N.m  ok, M. Tran
+2026-10-07T07:59:50  F-348  pass 2  torque 428 N.m  ok, M. Tran
+2026-10-07T07:59:55  F-268  pass 2  torque 376 N.m  ok, S. Novak
+2026-10-07T08:00:02  F-311  pass 1  torque 301 N.m  ok, J. Alder
+2026-10-07T08:00:08  F-311  pass 2  torque 412 N.m  ok, M. Tran
+2026-10-07T08:00:18  F-292  pass 1  torque 380 N.m  ok, J. Alder
+2026-10-07T08:00:29  F-294  pass 3  torque 381 N.m  ok, J. Alder
+2026-10-07T08:00:37  F-278  pass 1  torque 377 N.m  within tolerance, R. Osei
+2026-10-07T08:00:48  F-107  pass 1  torque 400 N.m  ok, R. Osei
+2026-10-07T08:00:59  F-389  pass 2  torque 344 N.m  ok, J. Alder
+2026-10-07T08:01:05  F-264  pass 2  torque 378 N.m  ok, M. Tran
+2026-10-07T08:01:16  F-219  pass 1  torque 414 N.m  within tolerance, S. Novak
+2026-10-07T08:01:26  F-105  pass 2  torque 337 N.m  ok, R. Osei
+2026-10-07T08:01:33  F-419  pass 3  torque 340 N.m  ok, M. Tran
+2026-10-07T08:01:39  F-170  pass 1  torque 359 N.m  within tolerance, J. Alder
+2026-10-07T08:01:47  F-202  pass 3  torque 325 N.m  within tolerance, M. Tran
+2026-10-07T08:01:54  F-374  pass 2  torque 326 N.m  ok, J. Alder
+2026-10-07T08:01:59  F-215  pass 1  torque 417 N.m  within tolerance, R. Osei
+2026-10-07T08:02:08  F-143  pass 2  torque 374 N.m  within tolerance, J. Alder
+2026-10-07T08:02:15  F-339  pass 3  torque 325 N.m  ok, S. Novak
+2026-10-07T08:02:20  F-326  pass 3  torque 384 N.m  ok, S. Novak
+2026-10-07T08:02:30  F-180  pass 3  torque 405 N.m  within tolerance, R. Osei
+2026-10-07T08:02:41  F-157  pass 1  torque 380 N.m  within tolerance, J. Alder
+2026-10-07T08:02:50  F-243  pass 3  torque 399 N.m  ok, R. Osei
+2026-10-07T08:02:56  F-405  pass 2  torque 313 N.m  ok, M. Tran
+2026-10-07T08:03:06  F-179  pass 3  torque 362 N.m  ok, R. Osei
+2026-10-07T08:03:16  F-277  pass 1  torque 316 N.m  ok, R. Osei
+2026-10-07T08:03:23  F-407  pass 1  torque 300 N.m  within tolerance, M. Tran
+2026-10-07T08:03:34  F-359  pass 2  torque 308 N.m  ok, R. Osei
+2026-10-07T08:03:39  F-115  pass 2  torque 372 N.m  ok, J. Alder
+2026-10-07T08:03:50  F-364  pass 2  torque 381 N.m  within tolerance, S. Novak
+2026-10-07T08:04:01  F-315  pass 2  torque 368 N.m  within tolerance, S. Novak
+2026-10-07T08:04:08  F-218  pass 3  torque 427 N.m  ok, R. Osei
+2026-10-07T08:04:19  F-374  pass 2  torque 316 N.m  ok, J. Alder
+2026-10-07T08:04:26  F-153  pass 3  torque 414 N.m  ok, J. Alder
+2026-10-07T08:04:35  F-136  pass 3  torque 369 N.m  ok, M. Tran
+2026-10-07T08:04:41  F-184  pass 1  torque 376 N.m  ok, R. Osei
+2026-10-07T08:04:50  F-306  pass 3  torque 362 N.m  within tolerance, M. Tran
+2026-10-07T08:04:55  F-256  pass 3  torque 348 N.m  ok, R. Osei
+2026-10-07T08:05:03  F-118  pass 1  torque 389 N.m  ok, J. Alder
+2026-10-07T08:05:12  F-399  pass 3  torque 344 N.m  ok, M. Tran
+2026-10-07T08:05:23  F-131  pass 3  torque 346 N.m  ok, J. Alder
+2026-10-07T08:05:30  F-328  pass 2  torque 393 N.m  ok, J. Alder
+2026-10-07T08:05:39  F-345  pass 3  torque 387 N.m  ok, M. Tran
+2026-10-07T08:05:44  F-104  pass 2  torque 429 N.m  ok, J. Alder
+2026-10-07T08:05:52  F-374  pass 2  torque 395 N.m  ok, R. Osei
+2026-10-07T08:06:00  F-121  pass 3  torque 372 N.m  ok, R. Osei
+2026-10-07T08:06:09  F-168  pass 2  torque 386 N.m  within tolerance, R. Osei
+2026-10-07T08:06:16  F-282  pass 3  torque 422 N.m  ok, J. Alder
+2026-10-07T08:06:23  F-147  pass 2  torque 373 N.m  within tolerance, M. Tran
+2026-10-07T08:06:30  F-339  pass 2  torque 323 N.m  within tolerance, R. Osei
+2026-10-07T08:06:41  F-158  pass 2  torque 381 N.m  within tolerance, R. Osei
+2026-10-07T08:06:46  F-277  pass 3  torque 355 N.m  within tolerance, S. Novak
+2026-10-07T08:06:56  F-169  pass 1  torque 311 N.m  ok, J. Alder
+2026-10-07T08:07:04  F-128  pass 2  torque 407 N.m  within tolerance, J. Alder
+2026-10-07T08:07:11  F-164  pass 3  torque 365 N.m  ok, M. Tran
+2026-10-07T08:07:19  F-198  pass 2  torque 378 N.m  within tolerance, S. Novak
+2026-10-07T08:07:28  F-142  pass 1  torque 387 N.m  ok, S. Novak
+2026-10-07T08:07:37  F-149  pass 3  torque 388 N.m  ok, S. Novak
+2026-10-07T08:07:46  F-327  pass 1  torque 425 N.m  ok, J. Alder
+2026-10-07T08:07:55  F-165  pass 1  torque 428 N.m  within tolerance, S. Novak
+2026-10-07T08:08:01  F-271  pass 1  torque 429 N.m  within tolerance, M. Tran
+2026-10-07T08:08:12  F-135  pass 2  torque 393 N.m  ok, M. Tran
+2026-10-07T08:08:17  F-352  pass 1  torque 400 N.m  ok, J. Alder
+2026-10-07T08:08:23  F-203  pass 2  torque 401 N.m  ok, M. Tran
+2026-10-07T08:08:29  F-151  pass 1  torque 408 N.m  ok, M. Tran
+2026-10-07T08:08:40  F-296  pass 3  torque 415 N.m  within tolerance, R. Osei
+2026-10-07T08:08:50  F-260  pass 1  torque 386 N.m  ok, S. Novak
+2026-10-07T08:08:57  F-400  pass 3  torque 429 N.m  within tolerance, J. Alder
+2026-10-07T08:09:04  F-305  pass 2  torque 388 N.m  within tolerance, M. Tran
+2026-10-07T08:09:13  F-297  pass 1  torque 371 N.m  within tolerance, R. Osei
+2026-10-07T08:09:20  F-146  pass 3  torque 368 N.m  ok, J. Alder
+2026-10-07T08:09:28  F-343  pass 2  torque 428 N.m  ok, M. Tran
+2026-10-07T08:09:38  F-244  pass 1  torque 333 N.m  ok, R. Osei
+2026-10-07T08:09:48  F-104  pass 3  torque 428 N.m  ok, J. Alder
+2026-10-07T08:09:57  F-390  pass 3  torque 303 N.m  ok, R. Osei
+2026-10-07T08:10:08  F-288  pass 2  torque 383 N.m  ok, R. Osei
+2026-10-07T08:10:15  F-172  pass 3  torque 338 N.m  ok, M. Tran
+2026-10-07T08:10:24  F-174  pass 3  torque 427 N.m  ok, M. Tran
+2026-10-07T08:10:29  F-115  pass 2  torque 347 N.m  ok, J. Alder
+2026-10-07T08:10:34  F-119  pass 2  torque 383 N.m  ok, R. Osei
+2026-10-07T08:10:42  F-278  pass 3  torque 383 N.m  ok, R. Osei
+2026-10-07T08:10:53  F-389  pass 3  torque 317 N.m  ok, S. Novak
+2026-10-07T08:10:59  F-370  pass 3  torque 382 N.m  ok, J. Alder
+2026-10-07T08:11:06  F-108  pass 2  torque 309 N.m  ok, S. Novak
+2026-10-07T08:11:16  F-391  pass 1  torque 311 N.m  ok, M. Tran
+2026-10-07T08:11:24  F-308  pass 3  torque 320 N.m  ok, R. Osei
+2026-10-07T08:11:31  F-154  pass 3  torque 360 N.m  ok, M. Tran
+2026-10-07T08:11:36  F-209  pass 3  torque 366 N.m  within tolerance, S. Novak
+2026-10-07T08:11:43  F-299  pass 1  torque 425 N.m  within tolerance, R. Osei
+2026-10-07T08:11:51  F-241  pass 3  torque 351 N.m  ok, R. Osei
+2026-10-07T08:12:00  F-315  pass 2  torque 332 N.m  ok, S. Novak
+2026-10-07T08:12:07  F-293  pass 3  torque 328 N.m  ok, J. Alder
+2026-10-07T08:12:15  F-251  pass 3  torque 301 N.m  ok, R. Osei
+2026-10-07T08:12:21  F-185  pass 3  torque 426 N.m  within tolerance, J. Alder
+2026-10-07T08:12:29  F-232  pass 1  torque 345 N.m  ok, R. Osei
+2026-10-07T08:12:40  F-181  pass 1  torque 430 N.m  ok, M. Tran
+2026-10-07T08:12:50  F-311  pass 3  torque 327 N.m  within tolerance, M. Tran
+2026-10-07T08:12:55  F-142  pass 3  torque 373 N.m  ok, J. Alder
+2026-10-07T08:13:05  F-352  pass 3  torque 351 N.m  ok, M. Tran
+2026-10-07T08:13:11  F-298  pass 3  torque 360 N.m  ok, J. Alder
+2026-10-07T08:13:17  F-226  pass 3  torque 406 N.m  ok, J. Alder
+2026-10-07T08:13:27  F-120  pass 3  torque 403 N.m  within tolerance, M. Tran
+2026-10-07T08:13:35  F-271  pass 3  torque 354 N.m  within tolerance, J. Alder
+2026-10-07T08:13:40  F-318  pass 3  torque 301 N.m  ok, J. Alder
+2026-10-07T08:13:49  F-176  pass 3  torque 313 N.m  ok, J. Alder
+2026-10-07T08:13:56  F-242  pass 2  torque 405 N.m  within tolerance, J. Alder
+2026-10-07T08:14:05  F-223  pass 1  torque 391 N.m  within tolerance, S. Novak
+2026-10-07T08:14:10  F-139  pass 2  torque 349 N.m  ok, S. Novak
+2026-10-07T08:14:20  F-355  pass 2  torque 316 N.m  ok, R. Osei
+2026-10-07T08:14:25  F-354  pass 2  torque 359 N.m  ok, R. Osei
+2026-10-07T08:14:32  F-164  pass 2  torque 345 N.m  within tolerance, S. Novak
+2026-10-07T08:14:41  F-234  pass 2  torque 393 N.m  ok, R. Osei
+2026-10-07T08:14:47  F-233  pass 3  torque 430 N.m  ok, R. Osei
+2026-10-07T08:14:57  F-103  pass 2  torque 308 N.m  ok, J. Alder
+2026-10-07T08:15:03  F-371  pass 2  torque 332 N.m  ok, M. Tran
+2026-10-07T08:15:14  F-308  pass 3  torque 352 N.m  within tolerance, R. Osei
+2026-10-07T08:15:24  F-232  pass 3  torque 391 N.m  within tolerance, R. Osei
+2026-10-07T08:15:33  F-396  pass 1  torque 409 N.m  ok, M. Tran
+2026-10-07T08:15:41  F-382  pass 2  torque 313 N.m  ok, M. Tran
+2026-10-07T08:15:50  F-395  pass 2  torque 324 N.m  ok, M. Tran
+2026-10-07T08:16:01  F-386  pass 2  torque 384 N.m  ok, M. Tran
+2026-10-07T08:16:06  F-157  pass 2  torque 403 N.m  ok, J. Alder
+2026-10-07T08:16:13  F-408  pass 2  torque 357 N.m  within tolerance, R. Osei
+2026-10-07T08:16:23  F-158  pass 1  torque 421 N.m  within tolerance, R. Osei
+2026-10-07T08:16:31  F-177  pass 2  torque 361 N.m  ok, M. Tran
+2026-10-07T08:16:40  F-195  pass 2  torque 429 N.m  within tolerance, J. Alder
+2026-10-07T08:16:48  F-284  pass 1  torque 350 N.m  ok, M. Tran
+2026-10-07T08:16:54  F-181  pass 1  torque 350 N.m  ok, S. Novak
+2026-10-07T08:17:01  F-269  pass 1  torque 347 N.m  ok, R. Osei
+2026-10-07T08:17:12  F-110  pass 3  torque 407 N.m  ok, J. Alder
+2026-10-07T08:17:17  F-332  pass 3  torque 319 N.m  ok, R. Osei
+2026-10-07T08:17:23  F-320  pass 3  torque 345 N.m  ok, J. Alder
+2026-10-07T08:17:30  F-101  pass 1  torque 304 N.m  ok, J. Alder
+2026-10-07T08:17:40  F-408  pass 1  torque 417 N.m  ok, S. Novak
+2026-10-07T08:17:45  F-402  pass 1  torque 354 N.m  ok, S. Novak
+2026-10-07T08:17:52  F-264  pass 2  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T08:18:02  F-286  pass 2  torque 368 N.m  within tolerance, J. Alder
+2026-10-07T08:18:12  F-112  pass 1  torque 413 N.m  ok, R. Osei
+2026-10-07T08:18:18  F-349  pass 1  torque 315 N.m  within tolerance, J. Alder
+2026-10-07T08:18:26  F-310  pass 3  torque 415 N.m  ok, S. Novak
+2026-10-07T08:18:37  F-392  pass 2  torque 415 N.m  ok, R. Osei
+2026-10-07T08:18:42  F-168  pass 2  torque 373 N.m  within tolerance, J. Alder
+2026-10-07T08:18:49  F-172  pass 2  torque 406 N.m  ok, J. Alder
+2026-10-07T08:18:58  F-290  pass 3  torque 370 N.m  ok, J. Alder
+2026-10-07T08:19:05  F-167  pass 1  torque 349 N.m  ok, S. Novak
+2026-10-07T08:19:11  F-291  pass 2  torque 325 N.m  ok, S. Novak
+2026-10-07T08:19:20  F-108  pass 2  torque 338 N.m  ok, R. Osei
+2026-10-07T08:19:28  F-184  pass 2  torque 391 N.m  ok, S. Novak
+2026-10-07T08:19:34  F-376  pass 3  torque 310 N.m  within tolerance, J. Alder
+2026-10-07T08:19:41  F-242  pass 2  torque 409 N.m  ok, S. Novak
+2026-10-07T08:19:46  F-394  pass 3  torque 352 N.m  ok, J. Alder
+2026-10-07T08:19:53  F-400  pass 1  torque 426 N.m  ok, J. Alder
+2026-10-07T08:20:01  F-147  pass 3  torque 429 N.m  within tolerance, S. Novak
+2026-10-07T08:20:11  F-230  pass 1  torque 398 N.m  ok, R. Osei
+2026-10-07T08:20:21  F-194  pass 2  torque 349 N.m  ok, M. Tran
+2026-10-07T08:20:31  F-343  pass 3  torque 318 N.m  ok, J. Alder
+2026-10-07T08:20:41  F-161  pass 1  torque 399 N.m  within tolerance, M. Tran
+2026-10-07T08:20:51  F-407  pass 1  torque 305 N.m  within tolerance, M. Tran
+2026-10-07T08:20:59  F-136  pass 2  torque 379 N.m  within tolerance, R. Osei
+2026-10-07T08:21:04  F-131  pass 3  torque 395 N.m  ok, M. Tran
+2026-10-07T08:21:15  F-226  pass 2  torque 375 N.m  within tolerance, R. Osei
+2026-10-07T08:21:21  F-147  pass 3  torque 341 N.m  ok, J. Alder
+2026-10-07T08:21:32  F-147  pass 3  torque 308 N.m  ok, J. Alder
+2026-10-07T08:21:41  F-102  pass 3  torque 343 N.m  ok, R. Osei
+2026-10-07T08:21:49  F-108  pass 2  torque 413 N.m  ok, J. Alder
+2026-10-07T08:21:58  F-223  pass 1  torque 369 N.m  ok, J. Alder
+2026-10-07T08:22:04  F-107  pass 3  torque 367 N.m  within tolerance, R. Osei
+2026-10-07T08:22:15  F-290  pass 3  torque 361 N.m  ok, R. Osei
+2026-10-07T08:22:22  F-151  pass 2  torque 322 N.m  ok, S. Novak
+2026-10-07T08:22:29  F-166  pass 3  torque 401 N.m  ok, M. Tran
+2026-10-07T08:22:39  F-332  pass 3  torque 342 N.m  ok, S. Novak
+2026-10-07T08:22:48  F-114  pass 2  torque 320 N.m  ok, M. Tran
+2026-10-07T08:22:57  F-146  pass 1  torque 352 N.m  within tolerance, M. Tran
+2026-10-07T08:23:02  F-141  pass 1  torque 340 N.m  within tolerance, S. Novak
+2026-10-07T08:23:07  F-296  pass 2  torque 361 N.m  within tolerance, J. Alder
+2026-10-07T08:23:13  F-185  pass 3  torque 325 N.m  ok, R. Osei
+2026-10-07T08:23:20  F-380  pass 2  torque 378 N.m  ok, R. Osei
+2026-10-07T08:23:26  F-358  pass 2  torque 394 N.m  within tolerance, M. Tran
+2026-10-07T08:23:32  F-345  pass 2  torque 305 N.m  ok, M. Tran
+2026-10-07T08:23:37  F-199  pass 3  torque 358 N.m  ok, R. Osei
+2026-10-07T08:23:45  F-246  pass 2  torque 350 N.m  ok, S. Novak
+2026-10-07T08:23:52  F-354  pass 1  torque 316 N.m  ok, J. Alder
+2026-10-07T08:24:01  F-325  pass 1  torque 362 N.m  ok, R. Osei
+2026-10-07T08:24:10  F-160  pass 1  torque 374 N.m  ok, S. Novak
+2026-10-07T08:24:16  F-292  pass 3  torque 361 N.m  ok, M. Tran
+2026-10-07T08:24:27  F-207  pass 3  torque 377 N.m  ok, R. Osei
+2026-10-07T08:24:34  F-116  pass 2  torque 375 N.m  ok, R. Osei
+2026-10-07T08:24:41  F-314  pass 2  torque 332 N.m  ok, S. Novak
+2026-10-07T08:24:50  F-179  pass 3  torque 395 N.m  within tolerance, R. Osei
+2026-10-07T08:25:01  F-377  pass 2  torque 399 N.m  ok, J. Alder
+2026-10-07T08:25:11  F-320  pass 1  torque 312 N.m  within tolerance, S. Novak
+2026-10-07T08:25:21  F-363  pass 2  torque 413 N.m  ok, J. Alder
+2026-10-07T08:25:32  F-199  pass 1  torque 326 N.m  within tolerance, S. Novak
+2026-10-07T08:25:38  F-202  pass 2  torque 346 N.m  ok, M. Tran
+2026-10-07T08:25:44  F-275  pass 1  torque 426 N.m  ok, M. Tran
+2026-10-07T08:25:50  F-311  pass 2  torque 362 N.m  ok, R. Osei
+2026-10-07T08:26:01  F-182  pass 2  torque 335 N.m  within tolerance, M. Tran
+2026-10-07T08:26:09  F-318  pass 3  torque 399 N.m  ok, R. Osei
+2026-10-07T08:26:18  F-212  pass 1  torque 335 N.m  ok, S. Novak
+2026-10-07T08:26:28  F-238  pass 3  torque 305 N.m  ok, J. Alder
+2026-10-07T08:26:35  F-301  pass 3  torque 349 N.m  ok, S. Novak
+2026-10-07T08:26:43  F-397  pass 3  torque 422 N.m  ok, M. Tran
+2026-10-07T08:26:48  F-256  pass 3  torque 340 N.m  ok, J. Alder
+2026-10-07T08:26:57  F-242  pass 3  torque 322 N.m  ok, R. Osei
+2026-10-07T08:27:05  F-351  pass 1  torque 308 N.m  ok, S. Novak
+2026-10-07T08:27:10  F-107  pass 3  torque 327 N.m  within tolerance, M. Tran
+2026-10-07T08:27:19  F-375  pass 1  torque 308 N.m  within tolerance, J. Alder
+2026-10-07T08:27:25  F-419  pass 1  torque 341 N.m  within tolerance, S. Novak
+2026-10-07T08:27:30  F-132  pass 3  torque 391 N.m  ok, J. Alder
+2026-10-07T08:27:38  F-301  pass 1  torque 332 N.m  within tolerance, S. Novak
+2026-10-07T08:27:44  F-388  pass 1  torque 327 N.m  within tolerance, R. Osei
+2026-10-07T08:27:49  F-386  pass 3  torque 359 N.m  ok, M. Tran
+2026-10-07T08:27:55  F-161  pass 3  torque 315 N.m  within tolerance, R. Osei
+2026-10-07T08:28:06  F-138  pass 1  torque 339 N.m  ok, S. Novak
+2026-10-07T08:28:12  F-161  pass 3  torque 429 N.m  ok, R. Osei
+2026-10-07T08:28:22  F-155  pass 3  torque 346 N.m  within tolerance, S. Novak
+2026-10-07T08:28:29  F-267  pass 2  torque 417 N.m  ok, S. Novak
+2026-10-07T08:28:40  F-213  pass 1  torque 329 N.m  ok, M. Tran
+2026-10-07T08:28:50  F-223  pass 2  torque 423 N.m  ok, R. Osei
+2026-10-07T08:28:58  F-242  pass 2  torque 426 N.m  within tolerance, S. Novak
+2026-10-07T08:29:08  F-381  pass 2  torque 370 N.m  ok, R. Osei
+2026-10-07T08:29:17  F-104  pass 3  torque 347 N.m  ok, R. Osei
+2026-10-07T08:29:28  F-276  pass 3  torque 352 N.m  ok, R. Osei
+2026-10-07T08:29:36  F-271  pass 3  torque 329 N.m  ok, M. Tran
+2026-10-07T08:29:42  F-285  pass 2  torque 376 N.m  within tolerance, J. Alder
+2026-10-07T08:29:52  F-378  pass 1  torque 329 N.m  within tolerance, S. Novak
+2026-10-07T08:30:00  F-115  pass 3  torque 300 N.m  ok, M. Tran
+2026-10-07T08:30:06  F-222  pass 3  torque 409 N.m  ok, J. Alder
+2026-10-07T08:30:12  F-226  pass 2  torque 345 N.m  ok, J. Alder
+2026-10-07T08:30:18  F-305  pass 2  torque 406 N.m  ok, M. Tran
+2026-10-07T08:30:26  F-122  pass 3  torque 385 N.m  ok, S. Novak
+2026-10-07T08:30:31  F-190  pass 3  torque 425 N.m  within tolerance, J. Alder
+2026-10-07T08:30:36  F-220  pass 3  torque 350 N.m  within tolerance, M. Tran
+2026-10-07T08:30:41  F-232  pass 1  torque 425 N.m  ok, J. Alder
+2026-10-07T08:30:47  F-177  pass 2  torque 377 N.m  ok, M. Tran
+2026-10-07T08:30:55  F-188  pass 2  torque 425 N.m  ok, M. Tran
+2026-10-07T08:31:03  F-152  pass 1  torque 390 N.m  ok, R. Osei
+2026-10-07T08:31:09  F-415  pass 2  torque 343 N.m  within tolerance, J. Alder
+2026-10-07T08:31:20  F-398  pass 2  torque 318 N.m  within tolerance, R. Osei
+2026-10-07T08:31:28  F-129  pass 1  torque 304 N.m  within tolerance, R. Osei
+2026-10-07T08:31:37  F-358  pass 2  torque 364 N.m  ok, R. Osei
+2026-10-07T08:31:48  F-307  pass 3  torque 365 N.m  ok, R. Osei
+2026-10-07T08:31:54  F-105  pass 2  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T08:32:02  F-381  pass 2  torque 430 N.m  ok, J. Alder
+2026-10-07T08:32:07  F-395  pass 3  torque 349 N.m  within tolerance, R. Osei
+2026-10-07T08:32:16  F-384  pass 3  torque 331 N.m  ok, M. Tran
+2026-10-07T08:32:26  F-120  pass 3  torque 356 N.m  within tolerance, M. Tran
+2026-10-07T08:32:34  F-247  pass 3  torque 400 N.m  ok, M. Tran
+2026-10-07T08:32:42  F-141  pass 1  torque 411 N.m  ok, M. Tran
+2026-10-07T08:32:53  F-277  pass 2  torque 314 N.m  ok, J. Alder
+2026-10-07T08:33:04  F-220  pass 2  torque 336 N.m  within tolerance, J. Alder
+2026-10-07T08:33:13  F-347  pass 2  torque 311 N.m  within tolerance, J. Alder
+2026-10-07T08:33:21  F-328  pass 2  torque 315 N.m  ok, R. Osei
+2026-10-07T08:33:26  F-335  pass 2  torque 301 N.m  ok, R. Osei
+2026-10-07T08:33:31  F-315  pass 1  torque 380 N.m  ok, S. Novak
+2026-10-07T08:33:40  F-417  pass 3  torque 409 N.m  within tolerance, J. Alder
+2026-10-07T08:33:48  F-404  pass 2  torque 343 N.m  ok, R. Osei
+2026-10-07T08:33:55  F-416  pass 2  torque 337 N.m  within tolerance, R. Osei
+2026-10-07T08:34:04  F-291  pass 3  torque 357 N.m  within tolerance, S. Novak
+2026-10-07T08:34:10  F-384  pass 2  torque 411 N.m  within tolerance, M. Tran
+2026-10-07T08:34:20  F-261  pass 1  torque 329 N.m  ok, M. Tran
+2026-10-07T08:34:27  F-149  pass 2  torque 315 N.m  ok, M. Tran
+2026-10-07T08:34:33  F-340  pass 2  torque 384 N.m  ok, S. Novak
+2026-10-07T08:34:39  F-227  pass 3  torque 379 N.m  ok, S. Novak
+2026-10-07T08:34:46  F-310  pass 1  torque 371 N.m  ok, R. Osei
+2026-10-07T08:34:52  F-333  pass 1  torque 379 N.m  within tolerance, S. Novak
+2026-10-07T08:35:01  F-253  pass 2  torque 337 N.m  ok, S. Novak
+2026-10-07T08:35:10  F-412  pass 1  torque 358 N.m  ok, R. Osei
+2026-10-07T08:35:21  F-326  pass 2  torque 323 N.m  ok, S. Novak
+2026-10-07T08:35:27  F-238  pass 1  torque 393 N.m  ok, S. Novak
+2026-10-07T08:35:34  F-172  pass 2  torque 395 N.m  ok, R. Osei
+2026-10-07T08:35:43  F-345  pass 2  torque 369 N.m  ok, R. Osei
+2026-10-07T08:35:52  F-219  pass 2  torque 358 N.m  ok, J. Alder
+2026-10-07T08:35:57  F-239  pass 2  torque 326 N.m  within tolerance, M. Tran
+2026-10-07T08:36:08  F-128  pass 1  torque 312 N.m  ok, S. Novak
+2026-10-07T08:36:18  F-180  pass 2  torque 387 N.m  within tolerance, R. Osei
+2026-10-07T08:36:26  F-395  pass 1  torque 393 N.m  within tolerance, M. Tran
+2026-10-07T08:36:33  F-286  pass 1  torque 406 N.m  ok, S. Novak
+2026-10-07T08:36:42  F-288  pass 3  torque 313 N.m  within tolerance, R. Osei
+2026-10-07T08:36:52  F-246  pass 2  torque 415 N.m  ok, S. Novak
+2026-10-07T08:37:00  F-212  pass 1  torque 343 N.m  ok, R. Osei
+2026-10-07T08:37:10  F-107  pass 2  torque 385 N.m  ok, M. Tran
+2026-10-07T08:37:16  F-205  pass 1  torque 390 N.m  within tolerance, S. Novak
+2026-10-07T08:37:24  F-327  pass 2  torque 305 N.m  ok, S. Novak
+2026-10-07T08:37:34  F-322  pass 2  torque 330 N.m  ok, M. Tran
+2026-10-07T08:37:39  F-382  pass 1  torque 372 N.m  ok, R. Osei
+2026-10-07T08:37:47  F-274  pass 1  torque 384 N.m  within tolerance, S. Novak
+2026-10-07T08:37:55  F-198  pass 2  torque 349 N.m  within tolerance, R. Osei
+2026-10-07T08:38:00  F-418  pass 2  torque 343 N.m  ok, J. Alder
+2026-10-07T08:38:08  F-111  pass 2  torque 419 N.m  ok, J. Alder
+2026-10-07T08:38:19  F-135  pass 2  torque 312 N.m  within tolerance, S. Novak
+2026-10-07T08:38:30  F-223  pass 1  torque 396 N.m  ok, J. Alder
+2026-10-07T08:38:41  F-105  pass 3  torque 409 N.m  ok, S. Novak
+2026-10-07T08:38:50  F-331  pass 1  torque 412 N.m  within tolerance, M. Tran
+2026-10-07T08:38:56  F-199  pass 3  torque 346 N.m  ok, M. Tran
+2026-10-07T08:39:01  F-198  pass 3  torque 330 N.m  ok, S. Novak
+2026-10-07T08:39:10  F-128  pass 2  torque 422 N.m  ok, J. Alder
+2026-10-07T08:39:21  F-214  pass 2  torque 409 N.m  ok, J. Alder
+2026-10-07T08:39:32  F-236  pass 2  torque 416 N.m  ok, R. Osei
+2026-10-07T08:39:41  F-121  pass 1  torque 401 N.m  within tolerance, S. Novak
+2026-10-07T08:39:47  F-255  pass 2  torque 304 N.m  ok, J. Alder
+2026-10-07T08:39:57  F-177  pass 1  torque 321 N.m  within tolerance, S. Novak
+2026-10-07T08:40:06  F-363  pass 1  torque 410 N.m  within tolerance, J. Alder
+2026-10-07T08:40:12  F-389  pass 1  torque 340 N.m  within tolerance, J. Alder
+2026-10-07T08:40:17  F-332  pass 2  torque 371 N.m  ok, R. Osei
+2026-10-07T08:40:25  F-127  pass 3  torque 393 N.m  ok, J. Alder
+2026-10-07T08:40:32  F-304  pass 3  torque 339 N.m  ok, R. Osei
+2026-10-07T08:40:38  F-312  pass 3  torque 316 N.m  within tolerance, S. Novak
+2026-10-07T08:40:49  F-351  pass 2  torque 336 N.m  within tolerance, J. Alder
+2026-10-07T08:40:54  F-212  pass 1  torque 424 N.m  within tolerance, J. Alder
+2026-10-07T08:41:00  F-159  pass 2  torque 365 N.m  ok, J. Alder
+2026-10-07T08:41:06  F-328  pass 2  torque 420 N.m  within tolerance, J. Alder
+2026-10-07T08:41:17  F-317  pass 1  torque 354 N.m  ok, M. Tran
+2026-10-07T08:41:28  F-161  pass 2  torque 372 N.m  ok, M. Tran
+2026-10-07T08:41:39  F-330  pass 2  torque 407 N.m  ok, J. Alder
+2026-10-07T08:41:49  F-296  pass 1  torque 313 N.m  ok, S. Novak
+2026-10-07T08:41:59  F-178  pass 1  torque 429 N.m  within tolerance, R. Osei
+2026-10-07T08:42:07  F-107  pass 3  torque 375 N.m  ok, R. Osei
+2026-10-07T08:42:15  F-377  pass 2  torque 396 N.m  ok, J. Alder
+2026-10-07T08:42:26  F-299  pass 1  torque 370 N.m  ok, J. Alder
+2026-10-07T08:42:32  F-124  pass 2  torque 412 N.m  ok, S. Novak
+2026-10-07T08:42:43  F-308  pass 1  torque 338 N.m  within tolerance, R. Osei
+2026-10-07T08:42:52  F-220  pass 2  torque 370 N.m  within tolerance, J. Alder
+2026-10-07T08:43:03  F-404  pass 2  torque 384 N.m  ok, R. Osei
+2026-10-07T08:43:14  F-177  pass 2  torque 353 N.m  ok, S. Novak
+2026-10-07T08:43:21  F-188  pass 1  torque 349 N.m  ok, R. Osei
+2026-10-07T08:43:31  F-224  pass 2  torque 347 N.m  ok, M. Tran
+2026-10-07T08:43:42  F-337  pass 1  torque 392 N.m  ok, S. Novak
+2026-10-07T08:43:49  F-345  pass 3  torque 395 N.m  within tolerance, R. Osei
+2026-10-07T08:43:55  F-241  pass 2  torque 392 N.m  within tolerance, S. Novak
+2026-10-07T08:44:01  F-201  pass 1  torque 359 N.m  within tolerance, S. Novak
+2026-10-07T08:44:08  F-277  pass 1  torque 317 N.m  ok, M. Tran
+2026-10-07T08:44:15  F-103  pass 3  torque 315 N.m  ok, S. Novak
+2026-10-07T08:44:22  F-417  pass 3  torque 353 N.m  within tolerance, M. Tran
+2026-10-07T08:44:33  F-388  pass 2  torque 324 N.m  ok, M. Tran
+2026-10-07T08:44:40  F-415  pass 1  torque 360 N.m  within tolerance, S. Novak
+2026-10-07T08:44:48  F-299  pass 3  torque 370 N.m  within tolerance, S. Novak
+2026-10-07T08:44:59  F-390  pass 3  torque 410 N.m  within tolerance, J. Alder
+2026-10-07T08:45:05  F-134  pass 2  torque 309 N.m  ok, R. Osei
+2026-10-07T08:45:16  F-297  pass 1  torque 310 N.m  within tolerance, R. Osei
+2026-10-07T08:45:27  F-205  pass 2  torque 315 N.m  ok, R. Osei
+2026-10-07T08:45:33  F-383  pass 3  torque 391 N.m  within tolerance, J. Alder
+2026-10-07T08:45:41  F-226  pass 1  torque 304 N.m  ok, M. Tran
+2026-10-07T08:45:51  F-283  pass 3  torque 397 N.m  ok, M. Tran
+2026-10-07T08:45:56  F-178  pass 2  torque 417 N.m  within tolerance, M. Tran
+2026-10-07T08:46:06  F-219  pass 2  torque 359 N.m  ok, S. Novak
+2026-10-07T08:46:13  F-218  pass 2  torque 343 N.m  ok, S. Novak
+2026-10-07T08:46:23  F-300  pass 2  torque 300 N.m  ok, J. Alder
+2026-10-07T08:46:30  F-174  pass 3  torque 308 N.m  within tolerance, S. Novak
+2026-10-07T08:46:41  F-178  pass 3  torque 366 N.m  ok, R. Osei
+2026-10-07T08:46:52  F-227  pass 2  torque 379 N.m  ok, S. Novak
+2026-10-07T08:47:01  F-374  pass 1  torque 410 N.m  within tolerance, S. Novak
+2026-10-07T08:47:09  F-172  pass 1  torque 417 N.m  within tolerance, M. Tran
+2026-10-07T08:47:18  F-412  pass 2  torque 302 N.m  within tolerance, J. Alder
+2026-10-07T08:47:23  F-133  pass 2  torque 424 N.m  ok, S. Novak
+2026-10-07T08:47:34  F-206  pass 1  torque 319 N.m  ok, R. Osei
+2026-10-07T08:47:40  F-364  pass 3  torque 392 N.m  ok, R. Osei
+2026-10-07T08:47:49  F-396  pass 2  torque 359 N.m  within tolerance, R. Osei
+2026-10-07T08:47:59  F-155  pass 1  torque 399 N.m  ok, M. Tran
+2026-10-07T08:48:10  F-153  pass 3  torque 380 N.m  within tolerance, M. Tran
+2026-10-07T08:48:17  F-399  pass 2  torque 409 N.m  ok, M. Tran
+2026-10-07T08:48:27  F-319  pass 3  torque 351 N.m  ok, R. Osei
+2026-10-07T08:48:37  F-141  pass 1  torque 314 N.m  ok, R. Osei
+2026-10-07T08:48:46  F-330  pass 1  torque 317 N.m  ok, S. Novak
+2026-10-07T08:48:52  F-314  pass 1  torque 372 N.m  within tolerance, M. Tran
+2026-10-07T08:49:03  F-221  pass 3  torque 416 N.m  ok, M. Tran
+2026-10-07T08:49:09  F-352  pass 1  torque 334 N.m  ok, M. Tran
+2026-10-07T08:49:20  F-247  pass 3  torque 361 N.m  ok, S. Novak
+2026-10-07T08:49:26  F-392  pass 3  torque 316 N.m  ok, R. Osei
+2026-10-07T08:49:31  F-142  pass 1  torque 357 N.m  within tolerance, J. Alder
+2026-10-07T08:49:42  F-407  pass 2  torque 334 N.m  within tolerance, R. Osei
+2026-10-07T08:49:48  F-125  pass 1  torque 378 N.m  within tolerance, J. Alder
+2026-10-07T08:49:55  F-142  pass 3  torque 342 N.m  ok, S. Novak
+2026-10-07T08:50:06  F-304  pass 3  torque 360 N.m  within tolerance, S. Novak
+2026-10-07T08:50:11  F-216  pass 2  torque 382 N.m  ok, J. Alder
+2026-10-07T08:50:17  F-308  pass 1  torque 424 N.m  ok, J. Alder
+2026-10-07T08:50:22  F-266  pass 1  torque 430 N.m  ok, M. Tran
+2026-10-07T08:50:27  F-340  pass 2  torque 324 N.m  ok, R. Osei
+2026-10-07T08:50:32  F-398  pass 1  torque 403 N.m  ok, S. Novak
+2026-10-07T08:50:37  F-353  pass 1  torque 411 N.m  ok, J. Alder
+2026-10-07T08:50:45  F-286  pass 3  torque 341 N.m  ok, M. Tran
+2026-10-07T08:50:56  F-360  pass 3  torque 395 N.m  ok, M. Tran
+2026-10-07T08:51:03  F-219  pass 2  torque 375 N.m  within tolerance, M. Tran
+2026-10-07T08:51:08  F-364  pass 3  torque 416 N.m  within tolerance, J. Alder
+2026-10-07T08:51:15  F-293  pass 3  torque 359 N.m  ok, J. Alder
+2026-10-07T08:51:24  F-338  pass 1  torque 396 N.m  ok, J. Alder
+2026-10-07T08:51:35  F-410  pass 1  torque 367 N.m  within tolerance, R. Osei
+2026-10-07T08:51:46  F-298  pass 3  torque 391 N.m  ok, R. Osei
+2026-10-07T08:51:57  F-202  pass 3  torque 304 N.m  ok, R. Osei
+2026-10-07T08:52:02  F-359  pass 1  torque 359 N.m  ok, J. Alder
+2026-10-07T08:52:09  F-224  pass 3  torque 362 N.m  ok, R. Osei
+2026-10-07T08:52:18  F-342  pass 1  torque 330 N.m  ok, M. Tran
+2026-10-07T08:52:24  F-289  pass 3  torque 345 N.m  ok, M. Tran
+2026-10-07T08:52:30  F-345  pass 3  torque 324 N.m  within tolerance, S. Novak
+2026-10-07T08:52:36  F-390  pass 1  torque 344 N.m  ok, R. Osei
+2026-10-07T08:52:44  F-166  pass 3  torque 339 N.m  within tolerance, M. Tran
+2026-10-07T08:52:51  F-414  pass 1  torque 417 N.m  ok, R. Osei
+2026-10-07T08:53:02  F-412  pass 3  torque 302 N.m  ok, S. Novak
+2026-10-07T08:53:10  F-229  pass 2  torque 415 N.m  ok, S. Novak
+2026-10-07T08:53:15  F-277  pass 2  torque 414 N.m  within tolerance, R. Osei
+2026-10-07T08:53:21  F-199  pass 2  torque 341 N.m  within tolerance, M. Tran
+2026-10-07T08:53:31  F-405  pass 1  torque 312 N.m  ok, S. Novak
+2026-10-07T08:53:39  F-260  pass 2  torque 322 N.m  ok, R. Osei
+2026-10-07T08:53:49  F-274  pass 1  torque 411 N.m  within tolerance, R. Osei
+2026-10-07T08:53:55  F-217  pass 3  torque 310 N.m  within tolerance, M. Tran
+2026-10-07T08:54:01  F-205  pass 1  torque 368 N.m  ok, J. Alder
+2026-10-07T08:54:12  F-379  pass 2  torque 418 N.m  within tolerance, S. Novak
+2026-10-07T08:54:22  F-327  pass 1  torque 409 N.m  ok, J. Alder
+2026-10-07T08:54:33  F-314  pass 3  torque 395 N.m  ok, M. Tran
+2026-10-07T08:54:38  F-205  pass 1  torque 338 N.m  within tolerance, S. Novak
+2026-10-07T08:54:47  F-404  pass 1  torque 300 N.m  within tolerance, S. Novak
+2026-10-07T08:54:57  F-276  pass 1  torque 332 N.m  ok, M. Tran
+2026-10-07T08:55:03  F-308  pass 2  torque 429 N.m  within tolerance, J. Alder
+2026-10-07T08:55:09  F-136  pass 1  torque 334 N.m  within tolerance, M. Tran
+2026-10-07T08:55:16  F-413  pass 1  torque 306 N.m  ok, M. Tran
+2026-10-07T08:55:24  F-203  pass 2  torque 322 N.m  ok, M. Tran
+2026-10-07T08:55:29  F-209  pass 1  torque 331 N.m  ok, S. Novak
+2026-10-07T08:55:38  F-267  pass 1  torque 317 N.m  within tolerance, S. Novak
+2026-10-07T08:55:46  F-193  pass 1  torque 426 N.m  ok, J. Alder
+2026-10-07T08:55:52  F-217  pass 2  torque 363 N.m  ok, R. Osei
+2026-10-07T08:56:02  F-178  pass 2  torque 364 N.m  ok, J. Alder
+2026-10-07T08:56:07  F-163  pass 1  torque 370 N.m  ok, J. Alder
+2026-10-07T08:56:16  F-220  pass 2  torque 340 N.m  ok, S. Novak
+2026-10-07T08:56:25  F-376  pass 3  torque 339 N.m  ok, J. Alder
+2026-10-07T08:56:34  F-249  pass 2  torque 381 N.m  ok, S. Novak
+2026-10-07T08:56:44  F-108  pass 1  torque 320 N.m  ok, J. Alder
+2026-10-07T08:56:51  F-344  pass 3  torque 314 N.m  ok, R. Osei
+2026-10-07T08:57:02  F-230  pass 2  torque 301 N.m  within tolerance, M. Tran
+2026-10-07T08:57:13  F-323  pass 2  torque 341 N.m  ok, S. Novak
+2026-10-07T08:57:22  F-271  pass 1  torque 308 N.m  ok, R. Osei
+2026-10-07T08:57:33  F-314  pass 2  torque 398 N.m  within tolerance, J. Alder
+2026-10-07T08:57:41  F-204  pass 3  torque 400 N.m  ok, R. Osei
+2026-10-07T08:57:48  F-342  pass 3  torque 367 N.m  ok, M. Tran
+2026-10-07T08:57:53  F-410  pass 3  torque 378 N.m  ok, S. Novak
+2026-10-07T08:58:00  F-112  pass 3  torque 301 N.m  within tolerance, J. Alder
+2026-10-07T08:58:07  F-306  pass 1  torque 363 N.m  within tolerance, S. Novak
+2026-10-07T08:58:16  F-108  pass 3  torque 350 N.m  within tolerance, R. Osei
+2026-10-07T08:58:22  F-366  pass 2  torque 331 N.m  ok, M. Tran
+2026-10-07T08:58:27  F-172  pass 3  torque 421 N.m  ok, J. Alder
+2026-10-07T08:58:34  F-287  pass 3  torque 423 N.m  ok, S. Novak
+2026-10-07T08:58:44  F-174  pass 1  torque 385 N.m  ok, S. Novak
+2026-10-07T08:58:50  F-300  pass 3  torque 362 N.m  within tolerance, M. Tran
+2026-10-07T08:58:57  F-266  pass 1  torque 346 N.m  ok, S. Novak
+2026-10-07T08:59:07  F-385  pass 3  torque 425 N.m  ok, R. Osei
+2026-10-07T08:59:12  F-249  pass 3  torque 399 N.m  ok, R. Osei
+2026-10-07T08:59:17  F-403  pass 2  torque 327 N.m  within tolerance, S. Novak
+2026-10-07T08:59:26  F-206  pass 1  torque 417 N.m  ok, M. Tran
+2026-10-07T08:59:37  F-333  pass 3  torque 310 N.m  ok, R. Osei
+2026-10-07T08:59:42  F-195  pass 3  torque 371 N.m  ok, S. Novak
+2026-10-07T08:59:50  F-372  pass 2  torque 318 N.m  within tolerance, J. Alder
+2026-10-07T08:59:58  F-154  pass 2  torque 306 N.m  ok, M. Tran
+2026-10-07T09:00:06  F-229  pass 3  torque 401 N.m  ok, R. Osei
+2026-10-07T09:00:17  F-142  pass 1  torque 399 N.m  within tolerance, J. Alder
+2026-10-07T09:00:23  F-327  pass 1  torque 358 N.m  within tolerance, J. Alder
+2026-10-07T09:00:33  F-353  pass 1  torque 320 N.m  ok, M. Tran
+2026-10-07T09:00:40  F-114  pass 3  torque 368 N.m  within tolerance, M. Tran
+2026-10-07T09:00:47  F-109  pass 2  torque 328 N.m  ok, S. Novak
+2026-10-07T09:00:58  F-208  pass 1  torque 301 N.m  within tolerance, M. Tran
+2026-10-07T09:01:04  F-122  pass 1  torque 316 N.m  ok, S. Novak
+2026-10-07T09:01:10  F-164  pass 2  torque 328 N.m  ok, S. Novak
+2026-10-07T09:01:17  F-261  pass 3  torque 326 N.m  ok, M. Tran
+2026-10-07T09:01:28  F-236  pass 1  torque 396 N.m  ok, M. Tran
+2026-10-07T09:01:37  F-260  pass 2  torque 318 N.m  within tolerance, M. Tran
+2026-10-07T09:01:43  F-147  RETORQUE  torque 427 N.m  after 24 h
+2026-10-07T09:01:51  F-112  pass 2  torque 376 N.m  ok, M. Tran
+2026-10-07T09:01:56  F-141  pass 2  torque 401 N.m  within tolerance, R. Osei
+2026-10-07T09:02:02  F-342  pass 3  torque 429 N.m  ok, S. Novak
+2026-10-07T09:02:08  F-141  pass 2  torque 398 N.m  ok, J. Alder
+2026-10-07T09:02:17  F-309  pass 3  torque 426 N.m  within tolerance, J. Alder
+2026-10-07T09:02:26  F-358  pass 3  torque 334 N.m  within tolerance, M. Tran
+2026-10-07T09:02:37  F-357  pass 3  torque 312 N.m  ok, J. Alder
+2026-10-07T09:02:42  F-235  pass 2  torque 306 N.m  ok, R. Osei
+2026-10-07T09:02:48  F-390  pass 2  torque 329 N.m  within tolerance, S. Novak
+2026-10-07T09:02:59  F-332  pass 1  torque 342 N.m  ok, R. Osei
+2026-10-07T09:03:06  F-218  pass 3  torque 346 N.m  ok, M. Tran
+2026-10-07T09:03:15  F-390  pass 3  torque 366 N.m  ok, R. Osei
+2026-10-07T09:03:20  F-380  pass 2  torque 410 N.m  ok, J. Alder
+2026-10-07T09:03:31  F-132  pass 1  torque 408 N.m  ok, R. Osei
+2026-10-07T09:03:40  F-104  pass 1  torque 418 N.m  ok, M. Tran
+2026-10-07T09:03:46  F-288  pass 1  torque 400 N.m  ok, J. Alder
+2026-10-07T09:03:54  F-306  pass 2  torque 332 N.m  ok, M. Tran
+2026-10-07T09:04:04  F-272  pass 1  torque 320 N.m  within tolerance, S. Novak
+2026-10-07T09:04:15  F-168  pass 3  torque 427 N.m  within tolerance, J. Alder
+2026-10-07T09:04:20  F-341  pass 1  torque 308 N.m  within tolerance, J. Alder
+2026-10-07T09:04:28  F-281  pass 2  torque 383 N.m  within tolerance, S. Novak
+2026-10-07T09:04:33  F-325  pass 2  torque 365 N.m  within tolerance, R. Osei
+2026-10-07T09:04:42  F-256  pass 3  torque 426 N.m  ok, R. Osei
+2026-10-07T09:04:48  F-120  pass 3  torque 430 N.m  ok, M. Tran
+2026-10-07T09:04:59  F-172  pass 3  torque 360 N.m  ok, M. Tran
+2026-10-07T09:05:06  F-185  pass 3  torque 367 N.m  ok, J. Alder
+2026-10-07T09:05:11  F-362  pass 1  torque 409 N.m  within tolerance, R. Osei
+2026-10-07T09:05:16  F-137  pass 1  torque 378 N.m  within tolerance, S. Novak
+2026-10-07T09:05:24  F-265  pass 1  torque 310 N.m  within tolerance, J. Alder
+2026-10-07T09:05:29  F-340  pass 3  torque 421 N.m  within tolerance, S. Novak
+2026-10-07T09:05:38  F-220  pass 1  torque 417 N.m  ok, M. Tran
+2026-10-07T09:05:47  F-379  pass 1  torque 421 N.m  within tolerance, J. Alder
+2026-10-07T09:05:52  F-364  pass 3  torque 311 N.m  ok, S. Novak
+2026-10-07T09:06:02  F-202  pass 3  torque 339 N.m  ok, R. Osei
+2026-10-07T09:06:11  F-205  pass 3  torque 340 N.m  within tolerance, J. Alder
+2026-10-07T09:06:16  F-347  pass 3  torque 395 N.m  within tolerance, R. Osei
+2026-10-07T09:06:25  F-352  pass 3  torque 325 N.m  ok, R. Osei
+2026-10-07T09:06:35  F-368  pass 3  torque 415 N.m  within tolerance, J. Alder
+2026-10-07T09:06:42  F-401  pass 2  torque 415 N.m  within tolerance, R. Osei
+2026-10-07T09:06:53  F-123  pass 1  torque 328 N.m  ok, M. Tran
+2026-10-07T09:07:00  F-244  pass 3  torque 361 N.m  ok, S. Novak
+2026-10-07T09:07:11  F-234  pass 2  torque 427 N.m  within tolerance, J. Alder
+2026-10-07T09:07:22  F-356  pass 1  torque 412 N.m  ok, R. Osei
+2026-10-07T09:07:30  F-256  pass 3  torque 325 N.m  within tolerance, R. Osei
+2026-10-07T09:07:40  F-119  pass 2  torque 411 N.m  within tolerance, S. Novak
+2026-10-07T09:07:48  F-317  pass 2  torque 348 N.m  ok, M. Tran
+2026-10-07T09:07:54  F-295  pass 3  torque 349 N.m  within tolerance, M. Tran
+2026-10-07T09:08:00  F-362  pass 3  torque 412 N.m  ok, S. Novak
+2026-10-07T09:08:09  F-338  pass 3  torque 330 N.m  within tolerance, S. Novak
+2026-10-07T09:08:16  F-165  pass 2  torque 313 N.m  ok, J. Alder
+2026-10-07T09:08:27  F-257  pass 3  torque 330 N.m  ok, J. Alder
+2026-10-07T09:08:34  F-273  pass 1  torque 381 N.m  ok, M. Tran
+2026-10-07T09:08:43  F-403  pass 2  torque 380 N.m  ok, R. Osei
+2026-10-07T09:08:51  F-322  pass 1  torque 322 N.m  within tolerance, M. Tran
+2026-10-07T09:09:01  F-245  pass 2  torque 337 N.m  within tolerance, S. Novak
+2026-10-07T09:09:09  F-240  pass 1  torque 400 N.m  ok, S. Novak
+2026-10-07T09:09:15  F-363  pass 3  torque 301 N.m  ok, R. Osei
+2026-10-07T09:09:23  F-314  pass 1  torque 355 N.m  ok, S. Novak
+2026-10-07T09:09:33  F-162  pass 2  torque 378 N.m  within tolerance, J. Alder
+2026-10-07T09:09:39  F-324  pass 2  torque 386 N.m  ok, M. Tran
+2026-10-07T09:09:45  F-129  pass 3  torque 321 N.m  within tolerance, R. Osei
+2026-10-07T09:09:52  F-220  pass 1  torque 341 N.m  ok, M. Tran
+2026-10-07T09:10:00  F-210  pass 1  torque 405 N.m  within tolerance, J. Alder
+2026-10-07T09:10:10  F-160  pass 1  torque 367 N.m  ok, J. Alder
+2026-10-07T09:10:20  F-144  pass 3  torque 320 N.m  ok, S. Novak
+2026-10-07T09:10:30  F-326  pass 3  torque 428 N.m  ok, S. Novak
+2026-10-07T09:10:35  F-198  pass 2  torque 365 N.m  ok, M. Tran
+2026-10-07T09:10:41  F-351  pass 1  torque 395 N.m  within tolerance, S. Novak
+2026-10-07T09:10:50  F-325  pass 3  torque 366 N.m  ok, J. Alder
+2026-10-07T09:11:00  F-333  pass 2  torque 319 N.m  ok, M. Tran
+2026-10-07T09:11:09  F-381  pass 3  torque 316 N.m  ok, J. Alder
+2026-10-07T09:11:18  F-408  pass 2  torque 321 N.m  ok, J. Alder
+2026-10-07T09:11:27  F-342  pass 3  torque 390 N.m  ok, J. Alder
+2026-10-07T09:11:35  F-149  pass 1  torque 399 N.m  ok, S. Novak
+2026-10-07T09:11:43  F-221  pass 1  torque 395 N.m  ok, M. Tran
+2026-10-07T09:11:49  F-233  pass 1  torque 335 N.m  ok, R. Osei
+2026-10-07T09:11:54  F-258  pass 1  torque 371 N.m  within tolerance, R. Osei
+2026-10-07T09:12:03  F-234  pass 3  torque 342 N.m  ok, S. Novak
+2026-10-07T09:12:14  F-137  pass 2  torque 303 N.m  within tolerance, J. Alder
+2026-10-07T09:12:19  F-198  pass 2  torque 401 N.m  ok, R. Osei
+2026-10-07T09:12:28  F-308  pass 3  torque 371 N.m  within tolerance, M. Tran
+2026-10-07T09:12:36  F-308  pass 1  torque 419 N.m  ok, J. Alder
+2026-10-07T09:12:46  F-152  pass 2  torque 422 N.m  ok, S. Novak
+2026-10-07T09:12:55  F-284  pass 3  torque 338 N.m  ok, M. Tran
+2026-10-07T09:13:04  F-173  pass 1  torque 404 N.m  ok, S. Novak
+2026-10-07T09:13:14  F-393  pass 2  torque 385 N.m  ok, S. Novak
+2026-10-07T09:13:24  F-208  pass 1  torque 347 N.m  ok, M. Tran
+2026-10-07T09:13:30  F-161  pass 1  torque 388 N.m  ok, J. Alder
+2026-10-07T09:13:41  F-285  pass 2  torque 365 N.m  ok, S. Novak
+2026-10-07T09:13:49  F-329  pass 2  torque 376 N.m  within tolerance, J. Alder
+2026-10-07T09:13:59  F-260  pass 2  torque 390 N.m  ok, S. Novak
+2026-10-07T09:14:08  F-218  pass 1  torque 329 N.m  ok, J. Alder
+2026-10-07T09:14:15  F-389  pass 2  torque 423 N.m  ok, R. Osei
+2026-10-07T09:14:20  F-348  pass 2  torque 384 N.m  ok, M. Tran
+2026-10-07T09:14:31  F-258  pass 2  torque 401 N.m  within tolerance, S. Novak
+2026-10-07T09:14:38  F-401  pass 1  torque 346 N.m  ok, M. Tran
+2026-10-07T09:14:47  F-373  pass 2  torque 387 N.m  ok, R. Osei
+2026-10-07T09:14:57  F-321  pass 3  torque 351 N.m  ok, J. Alder
+2026-10-07T09:15:05  F-248  pass 1  torque 419 N.m  ok, R. Osei
+2026-10-07T09:15:15  F-368  pass 3  torque 306 N.m  ok, J. Alder
+2026-10-07T09:15:22  F-188  pass 1  torque 379 N.m  within tolerance, R. Osei
+2026-10-07T09:15:32  F-358  pass 1  torque 382 N.m  within tolerance, S. Novak
+2026-10-07T09:15:39  F-129  pass 1  torque 368 N.m  ok, J. Alder
+2026-10-07T09:15:49  F-330  pass 1  torque 373 N.m  within tolerance, M. Tran
+2026-10-07T09:16:00  F-419  pass 3  torque 333 N.m  ok, R. Osei
+2026-10-07T09:16:09  F-205  pass 3  torque 363 N.m  within tolerance, M. Tran
+2026-10-07T09:16:14  F-310  pass 1  torque 411 N.m  ok, J. Alder
+2026-10-07T09:16:24  F-133  pass 3  torque 403 N.m  ok, R. Osei
+2026-10-07T09:16:33  F-389  pass 3  torque 401 N.m  within tolerance, J. Alder
+2026-10-07T09:16:43  F-153  pass 2  torque 309 N.m  ok, R. Osei
+2026-10-07T09:16:50  F-382  pass 3  torque 386 N.m  ok, R. Osei
+2026-10-07T09:17:01  F-223  pass 1  torque 325 N.m  ok, J. Alder
+2026-10-07T09:17:08  F-217  pass 3  torque 419 N.m  within tolerance, R. Osei
+2026-10-07T09:17:17  F-259  pass 2  torque 364 N.m  ok, M. Tran
+2026-10-07T09:17:26  F-342  pass 3  torque 322 N.m  ok, R. Osei
+2026-10-07T09:17:36  F-245  pass 2  torque 393 N.m  within tolerance, R. Osei
+2026-10-07T09:17:47  F-253  pass 2  torque 401 N.m  within tolerance, M. Tran
+2026-10-07T09:17:53  F-344  pass 1  torque 326 N.m  ok, R. Osei
+2026-10-07T09:18:00  F-246  pass 2  torque 397 N.m  ok, J. Alder
+2026-10-07T09:18:05  F-141  pass 3  torque 345 N.m  within tolerance, M. Tran
+2026-10-07T09:18:14  F-175  pass 2  torque 397 N.m  ok, J. Alder
+2026-10-07T09:18:25  F-313  pass 1  torque 342 N.m  ok, J. Alder
+2026-10-07T09:18:32  F-220  pass 3  torque 329 N.m  ok, R. Osei
+2026-10-07T09:18:40  F-389  pass 2  torque 342 N.m  ok, S. Novak
+2026-10-07T09:18:49  F-127  pass 2  torque 396 N.m  ok, R. Osei
+2026-10-07T09:19:00  F-396  pass 3  torque 406 N.m  ok, R. Osei
+2026-10-07T09:19:05  F-238  pass 2  torque 349 N.m  ok, J. Alder
+2026-10-07T09:19:12  F-136  pass 3  torque 369 N.m  ok, S. Novak
+2026-10-07T09:19:19  F-127  pass 3  torque 415 N.m  ok, M. Tran
+2026-10-07T09:19:26  F-127  pass 1  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T09:19:33  F-402  pass 3  torque 304 N.m  ok, S. Novak
+2026-10-07T09:19:39  F-103  pass 2  torque 329 N.m  ok, R. Osei
+2026-10-07T09:19:50  F-231  pass 2  torque 425 N.m  within tolerance, R. Osei
+2026-10-07T09:19:56  F-346  pass 3  torque 393 N.m  ok, J. Alder
+2026-10-07T09:20:07  F-158  pass 3  torque 416 N.m  ok, J. Alder
+2026-10-07T09:20:13  F-250  pass 3  torque 334 N.m  within tolerance, R. Osei
+2026-10-07T09:20:24  F-291  pass 1  torque 337 N.m  within tolerance, R. Osei
+2026-10-07T09:20:30  F-251  pass 2  torque 423 N.m  ok, S. Novak
+2026-10-07T09:20:39  F-328  pass 1  torque 332 N.m  ok, S. Novak
+2026-10-07T09:20:50  F-369  pass 1  torque 330 N.m  ok, J. Alder
+2026-10-07T09:20:57  F-165  pass 3  torque 398 N.m  ok, J. Alder
+2026-10-07T09:21:05  F-164  pass 2  torque 428 N.m  within tolerance, M. Tran
+2026-10-07T09:21:10  F-131  pass 3  torque 334 N.m  ok, S. Novak
+2026-10-07T09:21:18  F-245  pass 1  torque 339 N.m  ok, R. Osei
+2026-10-07T09:21:25  F-340  pass 2  torque 412 N.m  ok, S. Novak
+2026-10-07T09:21:35  F-210  pass 3  torque 417 N.m  ok, S. Novak
+2026-10-07T09:21:45  F-321  pass 3  torque 304 N.m  ok, R. Osei
+2026-10-07T09:21:54  F-234  pass 2  torque 429 N.m  within tolerance, J. Alder
+2026-10-07T09:22:01  F-260  pass 2  torque 375 N.m  within tolerance, M. Tran
+2026-10-07T09:22:10  F-237  pass 3  torque 315 N.m  ok, J. Alder
+2026-10-07T09:22:15  F-315  pass 1  torque 372 N.m  ok, M. Tran
+2026-10-07T09:22:26  F-104  pass 1  torque 352 N.m  within tolerance, M. Tran
+2026-10-07T09:22:34  F-285  pass 2  torque 425 N.m  ok, M. Tran
+2026-10-07T09:22:43  F-115  pass 1  torque 384 N.m  ok, R. Osei
+2026-10-07T09:22:49  F-373  pass 1  torque 403 N.m  within tolerance, M. Tran
+2026-10-07T09:23:00  F-113  pass 1  torque 322 N.m  ok, M. Tran
+2026-10-07T09:23:09  F-360  pass 3  torque 429 N.m  within tolerance, S. Novak
+2026-10-07T09:23:15  F-230  pass 2  torque 401 N.m  ok, R. Osei
+2026-10-07T09:23:23  F-175  pass 2  torque 347 N.m  within tolerance, R. Osei
+2026-10-07T09:23:32  F-418  pass 3  torque 327 N.m  ok, M. Tran
+2026-10-07T09:23:42  F-299  pass 1  torque 312 N.m  ok, R. Osei
+2026-10-07T09:23:48  F-258  pass 2  torque 425 N.m  ok, J. Alder
+2026-10-07T09:23:55  F-332  pass 3  torque 386 N.m  ok, M. Tran
+2026-10-07T09:24:05  F-327  pass 3  torque 329 N.m  ok, R. Osei
+2026-10-07T09:24:13  F-251  pass 1  torque 396 N.m  ok, R. Osei
+2026-10-07T09:24:19  F-218  pass 1  torque 414 N.m  within tolerance, R. Osei
+2026-10-07T09:24:29  F-161  pass 1  torque 332 N.m  ok, S. Novak
+2026-10-07T09:24:36  F-395  pass 2  torque 309 N.m  ok, M. Tran
+2026-10-07T09:24:46  F-303  pass 3  torque 404 N.m  ok, R. Osei
+2026-10-07T09:24:52  F-265  pass 1  torque 411 N.m  ok, R. Osei
+2026-10-07T09:25:00  F-260  pass 3  torque 406 N.m  ok, S. Novak
+2026-10-07T09:25:05  F-417  pass 1  torque 334 N.m  ok, M. Tran
+2026-10-07T09:25:16  F-140  pass 3  torque 413 N.m  ok, S. Novak
+2026-10-07T09:25:27  F-257  pass 3  torque 393 N.m  ok, J. Alder
+2026-10-07T09:25:36  F-363  pass 3  torque 330 N.m  ok, M. Tran
+2026-10-07T09:25:47  F-234  pass 2  torque 402 N.m  ok, M. Tran
+2026-10-07T09:25:53  F-316  pass 3  torque 415 N.m  within tolerance, M. Tran
+2026-10-07T09:25:58  F-197  pass 2  torque 323 N.m  ok, J. Alder
+2026-10-07T09:26:04  F-370  pass 1  torque 356 N.m  ok, J. Alder
+2026-10-07T09:26:13  F-382  pass 3  torque 347 N.m  ok, M. Tran
+2026-10-07T09:26:24  F-232  pass 1  torque 387 N.m  ok, R. Osei
+2026-10-07T09:26:35  F-210  pass 1  torque 304 N.m  within tolerance, R. Osei
+2026-10-07T09:26:42  F-156  pass 1  torque 335 N.m  within tolerance, M. Tran
+2026-10-07T09:26:50  F-112  pass 1  torque 401 N.m  ok, S. Novak
+2026-10-07T09:26:55  F-355  pass 2  torque 397 N.m  within tolerance, J. Alder
+2026-10-07T09:27:06  F-234  pass 3  torque 328 N.m  ok, M. Tran
+2026-10-07T09:27:15  F-194  pass 1  torque 365 N.m  within tolerance, R. Osei
+2026-10-07T09:27:24  F-289  pass 2  torque 401 N.m  ok, S. Novak
+2026-10-07T09:27:29  F-282  pass 2  torque 428 N.m  ok, J. Alder
+2026-10-07T09:27:34  F-247  pass 3  torque 394 N.m  ok, J. Alder
+2026-10-07T09:27:45  F-334  pass 1  torque 345 N.m  ok, R. Osei
+2026-10-07T09:27:52  F-145  pass 3  torque 378 N.m  within tolerance, S. Novak
+2026-10-07T09:28:03  F-336  pass 3  torque 410 N.m  within tolerance, M. Tran
+2026-10-07T09:28:14  F-368  pass 1  torque 401 N.m  within tolerance, M. Tran
+2026-10-07T09:28:19  F-128  pass 1  torque 388 N.m  ok, R. Osei
+2026-10-07T09:28:25  F-251  pass 3  torque 358 N.m  within tolerance, J. Alder
+2026-10-07T09:28:35  F-301  pass 1  torque 348 N.m  ok, S. Novak
+2026-10-07T09:28:41  F-394  pass 1  torque 359 N.m  ok, R. Osei
+2026-10-07T09:28:52  F-263  pass 1  torque 354 N.m  ok, M. Tran
+2026-10-07T09:28:57  F-204  pass 3  torque 350 N.m  within tolerance, M. Tran
+2026-10-07T09:29:05  F-162  pass 3  torque 328 N.m  ok, M. Tran
+2026-10-07T09:29:16  F-301  pass 2  torque 319 N.m  ok, R. Osei
+2026-10-07T09:29:26  F-260  pass 1  torque 338 N.m  within tolerance, M. Tran
+2026-10-07T09:29:37  F-386  pass 2  torque 312 N.m  ok, R. Osei
+2026-10-07T09:29:45  F-321  pass 2  torque 328 N.m  within tolerance, S. Novak
+2026-10-07T09:29:52  F-376  pass 1  torque 386 N.m  ok, S. Novak
+2026-10-07T09:29:57  F-410  pass 3  torque 391 N.m  ok, R. Osei
+2026-10-07T09:30:06  F-366  pass 1  torque 385 N.m  ok, M. Tran
+2026-10-07T09:30:14  F-322  pass 1  torque 321 N.m  ok, J. Alder
+2026-10-07T09:30:23  F-226  pass 2  torque 382 N.m  within tolerance, R. Osei
+2026-10-07T09:30:29  F-308  pass 2  torque 352 N.m  within tolerance, R. Osei
+2026-10-07T09:30:37  F-196  pass 3  torque 422 N.m  ok, M. Tran
+2026-10-07T09:30:42  F-365  pass 3  torque 331 N.m  within tolerance, R. Osei
+2026-10-07T09:30:52  F-299  pass 1  torque 400 N.m  ok, M. Tran
+2026-10-07T09:30:58  F-220  pass 2  torque 398 N.m  ok, R. Osei
+2026-10-07T09:31:04  F-344  pass 3  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T09:31:15  F-316  pass 1  torque 420 N.m  within tolerance, M. Tran
+2026-10-07T09:31:23  F-323  pass 3  torque 398 N.m  within tolerance, R. Osei
+2026-10-07T09:31:31  F-346  pass 2  torque 306 N.m  within tolerance, M. Tran
+2026-10-07T09:31:36  F-418  pass 3  torque 359 N.m  ok, S. Novak
+2026-10-07T09:31:46  F-372  pass 2  torque 355 N.m  ok, J. Alder
+2026-10-07T09:31:54  F-284  pass 1  torque 356 N.m  ok, R. Osei
+2026-10-07T09:31:59  F-357  pass 3  torque 316 N.m  ok, J. Alder
+2026-10-07T09:32:05  F-122  pass 2  torque 374 N.m  within tolerance, S. Novak
+2026-10-07T09:32:12  F-285  pass 3  torque 323 N.m  within tolerance, M. Tran
+2026-10-07T09:32:23  F-268  pass 3  torque 342 N.m  within tolerance, J. Alder
+2026-10-07T09:32:28  F-415  pass 1  torque 350 N.m  within tolerance, S. Novak
+2026-10-07T09:32:35  F-226  pass 1  torque 301 N.m  ok, J. Alder
+2026-10-07T09:32:46  F-207  pass 3  torque 396 N.m  ok, J. Alder
+2026-10-07T09:32:51  F-183  pass 1  torque 358 N.m  ok, R. Osei
+2026-10-07T09:32:56  F-371  pass 2  torque 419 N.m  within tolerance, S. Novak
+2026-10-07T09:33:06  F-394  pass 1  torque 357 N.m  within tolerance, S. Novak
+2026-10-07T09:33:16  F-229  pass 1  torque 358 N.m  within tolerance, J. Alder
+2026-10-07T09:33:22  F-254  pass 1  torque 368 N.m  within tolerance, J. Alder
+2026-10-07T09:33:30  F-241  pass 1  torque 344 N.m  within tolerance, R. Osei
+2026-10-07T09:33:41  F-291  pass 1  torque 316 N.m  ok, J. Alder
+2026-10-07T09:33:50  F-283  pass 2  torque 314 N.m  ok, S. Novak
+2026-10-07T09:34:01  F-106  pass 3  torque 353 N.m  ok, R. Osei
+2026-10-07T09:34:11  F-324  pass 2  torque 338 N.m  ok, S. Novak
+2026-10-07T09:34:18  F-332  pass 1  torque 370 N.m  ok, S. Novak
+2026-10-07T09:34:26  F-151  pass 2  torque 377 N.m  within tolerance, R. Osei
+2026-10-07T09:34:34  F-175  pass 3  torque 359 N.m  ok, J. Alder
+2026-10-07T09:34:39  F-203  pass 1  torque 334 N.m  ok, S. Novak
+2026-10-07T09:34:50  F-200  pass 1  torque 406 N.m  within tolerance, M. Tran
+2026-10-07T09:35:00  F-214  pass 3  torque 328 N.m  ok, R. Osei
+2026-10-07T09:35:10  F-338  pass 1  torque 325 N.m  ok, R. Osei
+2026-10-07T09:35:20  F-349  pass 2  torque 315 N.m  within tolerance, S. Novak
+2026-10-07T09:35:25  F-376  pass 2  torque 349 N.m  ok, R. Osei
+2026-10-07T09:35:31  F-330  pass 3  torque 354 N.m  within tolerance, S. Novak
+2026-10-07T09:35:36  F-393  pass 1  torque 410 N.m  within tolerance, J. Alder
+2026-10-07T09:35:46  F-238  pass 3  torque 382 N.m  ok, M. Tran
+2026-10-07T09:35:52  F-114  pass 3  torque 419 N.m  within tolerance, M. Tran
+2026-10-07T09:36:00  F-324  pass 1  torque 416 N.m  ok, J. Alder
+2026-10-07T09:36:07  F-139  pass 3  torque 351 N.m  ok, S. Novak
+2026-10-07T09:36:16  F-226  pass 2  torque 404 N.m  ok, J. Alder
+2026-10-07T09:36:23  F-196  pass 3  torque 334 N.m  ok, S. Novak
+2026-10-07T09:36:33  F-270  pass 2  torque 338 N.m  within tolerance, S. Novak
+2026-10-07T09:36:39  F-385  pass 1  torque 307 N.m  ok, R. Osei
+2026-10-07T09:36:44  F-113  pass 3  torque 373 N.m  ok, R. Osei
+2026-10-07T09:36:54  F-379  pass 2  torque 308 N.m  within tolerance, R. Osei
+2026-10-07T09:37:02  F-372  pass 2  torque 427 N.m  ok, R. Osei
+2026-10-07T09:37:09  F-198  pass 2  torque 369 N.m  ok, S. Novak
+2026-10-07T09:37:16  F-190  pass 2  torque 310 N.m  ok, J. Alder
+2026-10-07T09:37:22  F-287  pass 2  torque 330 N.m  within tolerance, S. Novak
+2026-10-07T09:37:28  F-226  pass 2  torque 368 N.m  within tolerance, J. Alder
+2026-10-07T09:37:38  F-270  pass 3  torque 368 N.m  within tolerance, M. Tran
+2026-10-07T09:37:46  F-198  pass 1  torque 405 N.m  within tolerance, S. Novak
+2026-10-07T09:37:51  F-341  pass 1  torque 303 N.m  ok, J. Alder
+2026-10-07T09:38:01  F-352  pass 3  torque 400 N.m  ok, R. Osei
+2026-10-07T09:38:08  F-187  pass 1  torque 410 N.m  ok, J. Alder
+2026-10-07T09:38:19  F-396  pass 1  torque 424 N.m  within tolerance, S. Novak
+2026-10-07T09:38:30  F-241  pass 3  torque 304 N.m  within tolerance, J. Alder
+2026-10-07T09:38:37  F-110  pass 1  torque 393 N.m  ok, J. Alder
+2026-10-07T09:38:42  F-265  pass 1  torque 395 N.m  within tolerance, M. Tran
+2026-10-07T09:38:47  F-210  pass 2  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T09:38:55  F-130  pass 2  torque 334 N.m  ok, R. Osei
+2026-10-07T09:39:04  F-258  pass 2  torque 397 N.m  within tolerance, S. Novak
+2026-10-07T09:39:15  F-222  pass 3  torque 404 N.m  ok, J. Alder
+2026-10-07T09:39:20  F-185  pass 1  torque 380 N.m  ok, R. Osei
+2026-10-07T09:39:26  F-172  pass 3  torque 421 N.m  ok, R. Osei
+2026-10-07T09:39:37  F-256  pass 1  torque 385 N.m  within tolerance, J. Alder
+2026-10-07T09:39:45  F-308  pass 3  torque 327 N.m  ok, J. Alder
+2026-10-07T09:39:53  F-123  pass 3  torque 411 N.m  ok, R. Osei
+2026-10-07T09:40:04  F-245  pass 2  torque 330 N.m  ok, M. Tran
+2026-10-07T09:40:12  F-312  pass 2  torque 422 N.m  ok, R. Osei
+2026-10-07T09:40:20  F-364  pass 2  torque 415 N.m  ok, S. Novak
+2026-10-07T09:40:30  F-183  pass 3  torque 389 N.m  within tolerance, S. Novak
+2026-10-07T09:40:38  F-241  pass 1  torque 310 N.m  ok, R. Osei
+2026-10-07T09:40:43  F-262  pass 1  torque 430 N.m  ok, J. Alder
+2026-10-07T09:40:54  F-364  pass 1  torque 401 N.m  ok, M. Tran
+2026-10-07T09:41:02  F-396  pass 3  torque 324 N.m  ok, R. Osei
+2026-10-07T09:41:12  F-194  pass 1  torque 378 N.m  within tolerance, J. Alder
+2026-10-07T09:41:21  F-158  pass 1  torque 424 N.m  ok, R. Osei
+2026-10-07T09:41:28  F-199  pass 2  torque 379 N.m  within tolerance, R. Osei
+2026-10-07T09:41:39  F-353  pass 2  torque 337 N.m  ok, R. Osei
+2026-10-07T09:41:47  F-195  pass 3  torque 368 N.m  ok, R. Osei
+2026-10-07T09:41:57  F-415  pass 2  torque 385 N.m  within tolerance, J. Alder
+2026-10-07T09:42:03  F-364  pass 3  torque 397 N.m  within tolerance, R. Osei
+2026-10-07T09:42:11  F-325  pass 1  torque 361 N.m  ok, M. Tran
+2026-10-07T09:42:19  F-376  pass 1  torque 325 N.m  within tolerance, J. Alder
+2026-10-07T09:42:26  F-120  pass 1  torque 331 N.m  ok, M. Tran
+2026-10-07T09:42:31  F-362  pass 1  torque 408 N.m  ok, M. Tran
+2026-10-07T09:42:37  F-125  pass 3  torque 379 N.m  ok, M. Tran
+2026-10-07T09:42:48  F-102  pass 2  torque 350 N.m  ok, J. Alder
+2026-10-07T09:42:57  F-321  pass 2  torque 427 N.m  ok, J. Alder
+2026-10-07T09:43:04  F-252  pass 3  torque 322 N.m  ok, J. Alder
+2026-10-07T09:43:11  F-148  pass 3  torque 416 N.m  within tolerance, M. Tran
+2026-10-07T09:43:17  F-376  pass 3  torque 300 N.m  within tolerance, M. Tran
+2026-10-07T09:43:28  F-133  pass 2  torque 411 N.m  within tolerance, J. Alder
+2026-10-07T09:43:36  F-266  pass 2  torque 380 N.m  ok, S. Novak
+2026-10-07T09:43:45  F-324  pass 1  torque 364 N.m  ok, R. Osei
+2026-10-07T09:43:55  F-367  pass 3  torque 315 N.m  ok, J. Alder
+2026-10-07T09:44:00  F-284  pass 3  torque 424 N.m  ok, J. Alder
+2026-10-07T09:44:09  F-243  pass 3  torque 381 N.m  ok, M. Tran
+2026-10-07T09:44:16  F-337  pass 1  torque 369 N.m  ok, S. Novak
+2026-10-07T09:44:23  F-246  pass 3  torque 416 N.m  within tolerance, M. Tran
+2026-10-07T09:44:31  F-419  pass 2  torque 390 N.m  within tolerance, R. Osei
+2026-10-07T09:44:40  F-135  pass 2  torque 387 N.m  within tolerance, M. Tran
+2026-10-07T09:44:48  F-412  pass 1  torque 370 N.m  ok, J. Alder
+2026-10-07T09:44:55  F-321  pass 1  torque 319 N.m  ok, R. Osei
+2026-10-07T09:45:04  F-283  pass 2  torque 352 N.m  ok, J. Alder
+2026-10-07T09:45:15  F-150  pass 2  torque 385 N.m  within tolerance, R. Osei
+2026-10-07T09:45:23  F-218  pass 1  torque 336 N.m  within tolerance, R. Osei
+2026-10-07T09:45:28  F-174  pass 2  torque 422 N.m  ok, J. Alder
+2026-10-07T09:45:38  F-105  pass 3  torque 400 N.m  within tolerance, R. Osei
+2026-10-07T09:45:43  F-337  pass 1  torque 346 N.m  ok, J. Alder
+2026-10-07T09:45:54  F-386  pass 1  torque 315 N.m  ok, M. Tran
+2026-10-07T09:46:03  F-323  pass 1  torque 383 N.m  ok, S. Novak
+2026-10-07T09:46:08  F-188  pass 1  torque 322 N.m  ok, R. Osei
+2026-10-07T09:46:16  F-405  pass 1  torque 336 N.m  within tolerance, M. Tran
+2026-10-07T09:46:21  F-243  pass 3  torque 381 N.m  ok, R. Osei
+2026-10-07T09:46:29  F-417  pass 2  torque 322 N.m  ok, S. Novak
+2026-10-07T09:46:39  F-103  pass 2  torque 340 N.m  ok, R. Osei
+2026-10-07T09:46:44  F-352  pass 1  torque 415 N.m  within tolerance, R. Osei
+2026-10-07T09:46:53  F-394  RETORQUE  torque 402 N.m  after 24 h
+2026-10-07T09:47:03  F-324  pass 3  torque 357 N.m  ok, M. Tran
+2026-10-07T09:47:10  F-159  pass 1  torque 334 N.m  ok, M. Tran
+2026-10-07T09:47:20  F-396  pass 2  torque 362 N.m  within tolerance, R. Osei
+2026-10-07T09:47:25  F-179  pass 3  torque 386 N.m  ok, R. Osei
+2026-10-07T09:47:31  F-290  pass 1  torque 303 N.m  ok, J. Alder
+2026-10-07T09:47:42  F-143  pass 1  torque 326 N.m  ok, R. Osei
+2026-10-07T09:47:53  F-390  pass 2  torque 356 N.m  ok, J. Alder
+2026-10-07T09:48:00  F-412  pass 2  torque 352 N.m  ok, J. Alder
+2026-10-07T09:48:09  F-367  pass 2  torque 399 N.m  ok, R. Osei
+2026-10-07T09:48:14  F-178  pass 3  torque 394 N.m  ok, R. Osei
+2026-10-07T09:48:22  F-188  pass 2  torque 377 N.m  within tolerance, R. Osei
+2026-10-07T09:48:30  F-397  pass 2  torque 366 N.m  within tolerance, M. Tran
+2026-10-07T09:48:40  F-118  pass 1  torque 428 N.m  ok, J. Alder
+2026-10-07T09:48:48  F-215  pass 3  torque 417 N.m  ok, R. Osei
+2026-10-07T09:48:53  F-295  pass 3  torque 307 N.m  ok, R. Osei
+2026-10-07T09:49:00  F-157  pass 1  torque 318 N.m  ok, M. Tran
+2026-10-07T09:49:11  F-126  pass 2  torque 419 N.m  within tolerance, S. Novak
+2026-10-07T09:49:21  F-163  pass 2  torque 384 N.m  within tolerance, J. Alder
+2026-10-07T09:49:28  F-324  pass 3  torque 337 N.m  ok, R. Osei
+2026-10-07T09:49:38  F-195  pass 3  torque 347 N.m  within tolerance, S. Novak
+2026-10-07T09:49:48  F-262  pass 1  torque 323 N.m  within tolerance, J. Alder
+2026-10-07T09:49:55  F-361  pass 3  torque 377 N.m  ok, J. Alder
+2026-10-07T09:50:01  F-163  pass 3  torque 381 N.m  ok, M. Tran
+2026-10-07T09:50:12  F-189  pass 1  torque 378 N.m  within tolerance, M. Tran
+2026-10-07T09:50:19  F-166  pass 2  torque 302 N.m  within tolerance, R. Osei
+2026-10-07T09:50:29  F-334  pass 3  torque 383 N.m  ok, J. Alder
+2026-10-07T09:50:38  F-207  pass 3  torque 388 N.m  within tolerance, M. Tran
+2026-10-07T09:50:47  F-292  pass 1  torque 376 N.m  ok, R. Osei
+2026-10-07T09:50:54  F-156  pass 1  torque 306 N.m  within tolerance, J. Alder
+2026-10-07T09:51:00  F-338  pass 3  torque 319 N.m  within tolerance, M. Tran
+2026-10-07T09:51:07  F-194  pass 2  torque 389 N.m  within tolerance, S. Novak
+2026-10-07T09:51:13  F-135  pass 2  torque 303 N.m  ok, J. Alder
+2026-10-07T09:51:22  F-321  pass 2  torque 396 N.m  within tolerance, S. Novak
+2026-10-07T09:51:27  F-152  pass 1  torque 399 N.m  ok, J. Alder
+2026-10-07T09:51:33  F-115  pass 2  torque 340 N.m  within tolerance, S. Novak
+2026-10-07T09:51:42  F-313  pass 1  torque 409 N.m  ok, S. Novak
+2026-10-07T09:51:51  F-143  pass 1  torque 348 N.m  within tolerance, S. Novak
+2026-10-07T09:51:57  F-189  pass 1  torque 300 N.m  ok, J. Alder
+2026-10-07T09:52:07  F-116  pass 2  torque 396 N.m  ok, R. Osei
+2026-10-07T09:52:14  F-206  pass 3  torque 420 N.m  within tolerance, M. Tran
+2026-10-07T09:52:20  F-158  pass 3  torque 406 N.m  within tolerance, J. Alder
+2026-10-07T09:52:29  F-279  pass 2  torque 304 N.m  within tolerance, J. Alder
+2026-10-07T09:52:35  F-210  pass 2  torque 429 N.m  within tolerance, J. Alder
+2026-10-07T09:52:42  F-287  pass 2  torque 347 N.m  ok, J. Alder
+2026-10-07T09:52:47  F-169  pass 2  torque 330 N.m  within tolerance, M. Tran
+2026-10-07T09:52:55  F-249  pass 2  torque 326 N.m  ok, S. Novak
+2026-10-07T09:53:04  F-358  pass 1  torque 326 N.m  within tolerance, S. Novak
+2026-10-07T09:53:14  F-259  pass 1  torque 315 N.m  within tolerance, R. Osei
+2026-10-07T09:53:21  F-325  pass 3  torque 405 N.m  ok, M. Tran
+2026-10-07T09:53:31  F-345  pass 2  torque 324 N.m  within tolerance, R. Osei
+2026-10-07T09:53:39  F-140  pass 3  torque 416 N.m  ok, R. Osei
+2026-10-07T09:53:46  F-129  pass 1  torque 391 N.m  ok, M. Tran
+2026-10-07T09:53:56  F-185  pass 3  torque 418 N.m  within tolerance, S. Novak
+2026-10-07T09:54:07  F-314  pass 2  torque 388 N.m  within tolerance, S. Novak
+2026-10-07T09:54:14  F-148  pass 3  torque 321 N.m  ok, J. Alder
+2026-10-07T09:54:21  F-291  pass 1  torque 358 N.m  ok, R. Osei
+2026-10-07T09:54:32  F-155  pass 2  torque 352 N.m  ok, M. Tran
+2026-10-07T09:54:37  F-382  pass 2  torque 429 N.m  ok, R. Osei
+2026-10-07T09:54:45  F-106  pass 2  torque 362 N.m  within tolerance, S. Novak
+2026-10-07T09:54:51  F-113  pass 1  torque 407 N.m  ok, M. Tran
+2026-10-07T09:55:01  F-342  pass 3  torque 361 N.m  ok, J. Alder
+2026-10-07T09:55:10  F-343  pass 3  torque 362 N.m  ok, S. Novak
+2026-10-07T09:55:16  F-276  pass 3  torque 408 N.m  ok, R. Osei
+2026-10-07T09:55:26  F-206  pass 3  torque 358 N.m  ok, J. Alder
+2026-10-07T09:55:33  F-355  pass 2  torque 354 N.m  within tolerance, J. Alder
+2026-10-07T09:55:42  F-239  pass 1  torque 337 N.m  ok, J. Alder
+2026-10-07T09:55:48  F-403  pass 3  torque 334 N.m  ok, M. Tran
+2026-10-07T09:55:56  F-298  pass 1  torque 363 N.m  within tolerance, R. Osei
+2026-10-07T09:56:07  F-169  pass 3  torque 420 N.m  ok, R. Osei
+2026-10-07T09:56:14  F-201  pass 2  torque 342 N.m  ok, M. Tran
+2026-10-07T09:56:20  F-166  pass 3  torque 420 N.m  ok, S. Novak
+2026-10-07T09:56:28  F-370  pass 2  torque 329 N.m  ok, S. Novak
+2026-10-07T09:56:37  F-199  pass 2  torque 370 N.m  ok, R. Osei
+2026-10-07T09:56:48  F-395  pass 2  torque 373 N.m  ok, M. Tran
+2026-10-07T09:56:56  F-411  pass 2  torque 403 N.m  within tolerance, M. Tran
+2026-10-07T09:57:05  F-395  pass 2  torque 386 N.m  ok, J. Alder
+2026-10-07T09:57:11  F-184  pass 2  torque 333 N.m  within tolerance, S. Novak
+2026-10-07T09:57:22  F-116  pass 1  torque 392 N.m  ok, M. Tran
+2026-10-07T09:57:28  F-347  pass 2  torque 339 N.m  ok, S. Novak
+2026-10-07T09:57:37  F-375  pass 3  torque 422 N.m  ok, J. Alder
+2026-10-07T09:57:43  F-330  pass 3  torque 365 N.m  ok, S. Novak
+2026-10-07T09:57:48  F-114  pass 2  torque 415 N.m  ok, R. Osei
+2026-10-07T09:57:53  F-255  pass 1  torque 352 N.m  ok, R. Osei
+2026-10-07T09:58:04  F-194  pass 3  torque 333 N.m  within tolerance, R. Osei
+2026-10-07T09:58:11  F-298  pass 1  torque 389 N.m  ok, S. Novak
+2026-10-07T09:58:19  F-402  pass 2  torque 383 N.m  ok, S. Novak
+2026-10-07T09:58:27  F-365  pass 2  torque 341 N.m  ok, J. Alder
+2026-10-07T09:58:36  F-105  pass 2  torque 394 N.m  ok, J. Alder
+2026-10-07T09:58:43  F-122  pass 1  torque 389 N.m  within tolerance, S. Novak
+2026-10-07T09:58:52  F-245  pass 1  torque 420 N.m  ok, M. Tran
+2026-10-07T09:58:57  F-118  pass 2  torque 356 N.m  ok, J. Alder
+2026-10-07T09:59:05  F-377  pass 3  torque 424 N.m  ok, R. Osei
+2026-10-07T09:59:16  F-355  RETORQUE  torque 425 N.m  after 24 h
+2026-10-07T09:59:24  F-102  pass 2  torque 302 N.m  ok, R. Osei
+2026-10-07T09:59:31  F-372  pass 3  torque 383 N.m  ok, R. Osei
+2026-10-07T09:59:42  F-189  pass 2  torque 397 N.m  ok, M. Tran
+2026-10-07T09:59:48  F-232  pass 1  torque 423 N.m  ok, M. Tran
+2026-10-07T09:59:57  F-103  pass 3  torque 308 N.m  ok, J. Alder
+2026-10-07T10:00:07  F-150  pass 1  torque 316 N.m  ok, J. Alder
+2026-10-07T10:00:15  F-317  pass 2  torque 377 N.m  within tolerance, R. Osei
+2026-10-07T10:00:24  F-134  pass 3  torque 345 N.m  ok, S. Novak
+2026-10-07T10:00:31  F-350  pass 1  torque 335 N.m  ok, M. Tran
+2026-10-07T10:00:36  F-314  pass 2  torque 426 N.m  ok, J. Alder
+2026-10-07T10:00:41  F-214  pass 1  torque 420 N.m  within tolerance, M. Tran
+2026-10-07T10:00:48  F-377  pass 2  torque 306 N.m  ok, M. Tran
+2026-10-07T10:00:54  F-290  pass 1  torque 392 N.m  ok, M. Tran
+2026-10-07T10:00:59  F-374  pass 3  torque 336 N.m  within tolerance, R. Osei
+2026-10-07T10:01:06  F-291  pass 1  torque 410 N.m  ok, S. Novak
+2026-10-07T10:01:15  F-322  pass 1  torque 318 N.m  within tolerance, M. Tran
+2026-10-07T10:01:23  F-150  pass 2  torque 412 N.m  ok, R. Osei
+2026-10-07T10:01:33  F-309  pass 3  torque 400 N.m  ok, M. Tran
+2026-10-07T10:01:39  F-170  pass 1  torque 303 N.m  ok, M. Tran
+2026-10-07T10:01:48  F-400  pass 1  torque 396 N.m  ok, S. Novak
+2026-10-07T10:01:58  F-208  pass 2  torque 365 N.m  within tolerance, J. Alder
+2026-10-07T10:02:06  F-354  pass 3  torque 391 N.m  within tolerance, S. Novak
+2026-10-07T10:02:16  F-215  pass 2  torque 351 N.m  ok, S. Novak
+2026-10-07T10:02:25  F-163  pass 3  torque 329 N.m  within tolerance, J. Alder
+2026-10-07T10:02:31  F-272  pass 3  torque 375 N.m  ok, R. Osei
+2026-10-07T10:02:40  F-184  pass 3  torque 417 N.m  ok, S. Novak
+2026-10-07T10:02:49  F-122  pass 1  torque 413 N.m  ok, S. Novak
+2026-10-07T10:02:55  F-299  pass 2  torque 369 N.m  ok, M. Tran
+2026-10-07T10:03:01  F-136  pass 2  torque 414 N.m  ok, M. Tran
+2026-10-07T10:03:12  F-338  pass 3  torque 425 N.m  ok, S. Novak
+2026-10-07T10:03:23  F-177  pass 2  torque 310 N.m  ok, J. Alder
+2026-10-07T10:03:32  F-123  pass 3  torque 356 N.m  within tolerance, S. Novak
+2026-10-07T10:03:43  F-165  pass 3  torque 387 N.m  ok, S. Novak
+2026-10-07T10:03:53  F-143  pass 3  torque 429 N.m  ok, M. Tran
+2026-10-07T10:04:02  F-163  pass 2  torque 302 N.m  ok, S. Novak
+2026-10-07T10:04:12  F-324  pass 2  torque 383 N.m  ok, S. Novak
+2026-10-07T10:04:19  F-287  pass 2  torque 413 N.m  ok, S. Novak
+2026-10-07T10:04:30  F-296  pass 1  torque 328 N.m  ok, S. Novak
+2026-10-07T10:04:38  F-250  pass 1  torque 335 N.m  ok, R. Osei
+2026-10-07T10:04:45  F-373  pass 1  torque 300 N.m  ok, R. Osei
+2026-10-07T10:04:55  F-268  pass 1  torque 334 N.m  within tolerance, S. Novak
+2026-10-07T10:05:03  F-256  pass 3  torque 375 N.m  ok, M. Tran
+2026-10-07T10:05:12  F-173  pass 3  torque 417 N.m  ok, J. Alder
+2026-10-07T10:05:23  F-293  pass 1  torque 410 N.m  within tolerance, R. Osei
+2026-10-07T10:05:30  F-126  pass 3  torque 385 N.m  ok, R. Osei
+2026-10-07T10:05:40  F-144  pass 3  torque 335 N.m  ok, J. Alder
+2026-10-07T10:05:46  F-304  pass 3  torque 423 N.m  ok, J. Alder
+2026-10-07T10:05:55  F-326  pass 2  torque 357 N.m  within tolerance, M. Tran
+2026-10-07T10:06:00  F-325  pass 3  torque 427 N.m  ok, M. Tran
+2026-10-07T10:06:08  F-122  pass 3  torque 328 N.m  ok, R. Osei
+2026-10-07T10:06:14  F-200  pass 1  torque 327 N.m  within tolerance, S. Novak
+2026-10-07T10:06:19  F-289  pass 1  torque 328 N.m  ok, J. Alder
+2026-10-07T10:06:29  F-411  pass 1  torque 408 N.m  ok, J. Alder
+2026-10-07T10:06:35  F-352  pass 1  torque 315 N.m  ok, J. Alder
+2026-10-07T10:06:46  F-271  pass 3  torque 387 N.m  ok, J. Alder
+2026-10-07T10:06:51  F-120  pass 3  torque 315 N.m  ok, R. Osei
+2026-10-07T10:07:00  F-267  pass 1  torque 330 N.m  ok, J. Alder
+2026-10-07T10:07:09  F-191  pass 2  torque 373 N.m  ok, J. Alder
+2026-10-07T10:07:19  F-281  pass 3  torque 331 N.m  ok, M. Tran
+2026-10-07T10:07:30  F-229  pass 3  torque 382 N.m  within tolerance, R. Osei
+2026-10-07T10:07:37  F-297  pass 3  torque 378 N.m  ok, J. Alder
+2026-10-07T10:07:44  F-219  pass 1  torque 347 N.m  ok, J. Alder
+2026-10-07T10:07:51  F-125  pass 1  torque 409 N.m  within tolerance, R. Osei
+2026-10-07T10:07:56  F-347  pass 2  torque 366 N.m  ok, M. Tran
+2026-10-07T10:08:05  F-364  pass 2  torque 360 N.m  ok, M. Tran
+2026-10-07T10:08:13  F-412  pass 3  torque 320 N.m  ok, S. Novak
+2026-10-07T10:08:24  F-410  pass 1  torque 401 N.m  ok, S. Novak
+2026-10-07T10:08:32  F-343  pass 2  torque 353 N.m  ok, R. Osei
+2026-10-07T10:08:37  F-334  pass 1  torque 357 N.m  within tolerance, R. Osei
+2026-10-07T10:08:46  F-194  pass 3  torque 340 N.m  within tolerance, J. Alder
+2026-10-07T10:08:57  F-411  pass 1  torque 380 N.m  ok, J. Alder
+2026-10-07T10:09:04  F-226  pass 2  torque 372 N.m  ok, S. Novak
+2026-10-07T10:09:09  F-144  pass 3  torque 306 N.m  within tolerance, R. Osei
+2026-10-07T10:09:17  F-241  pass 1  torque 364 N.m  ok, J. Alder
+2026-10-07T10:09:25  F-198  pass 1  torque 343 N.m  ok, S. Novak
+2026-10-07T10:09:30  F-396  pass 1  torque 403 N.m  within tolerance, R. Osei
+2026-10-07T10:09:35  F-330  pass 3  torque 310 N.m  ok, R. Osei
+2026-10-07T10:09:46  F-300  pass 2  torque 419 N.m  ok, R. Osei
+2026-10-07T10:09:54  F-212  pass 1  torque 349 N.m  ok, M. Tran
+2026-10-07T10:10:00  F-188  pass 2  torque 421 N.m  ok, M. Tran
+2026-10-07T10:10:11  F-402  pass 1  torque 380 N.m  ok, J. Alder
+2026-10-07T10:10:19  F-305  pass 1  torque 399 N.m  ok, R. Osei
+2026-10-07T10:10:25  F-123  pass 3  torque 341 N.m  ok, S. Novak
+2026-10-07T10:10:34  F-131  pass 1  torque 365 N.m  within tolerance, M. Tran
+2026-10-07T10:10:39  F-255  pass 2  torque 366 N.m  ok, S. Novak
+2026-10-07T10:10:50  F-127  pass 2  torque 391 N.m  ok, R. Osei
+2026-10-07T10:10:58  F-357  pass 2  torque 371 N.m  ok, S. Novak
+2026-10-07T10:11:05  F-117  FINAL   torque 412 N.m  accepted by R. Osei
+2026-10-07T10:11:10  F-401  pass 2  torque 426 N.m  ok, S. Novak
+2026-10-07T10:11:16  F-326  pass 3  torque 391 N.m  ok, S. Novak
+2026-10-07T10:11:26  F-264  pass 2  torque 332 N.m  ok, R. Osei
+2026-10-07T10:11:36  F-268  pass 1  torque 319 N.m  ok, R. Osei
+2026-10-07T10:11:44  F-172  pass 2  torque 309 N.m  ok, S. Novak
+2026-10-07T10:11:55  F-285  pass 3  torque 317 N.m  ok, M. Tran
+2026-10-07T10:12:06  F-192  pass 2  torque 340 N.m  ok, J. Alder
+2026-10-07T10:12:14  F-238  pass 1  torque 388 N.m  ok, S. Novak
+2026-10-07T10:12:19  F-346  pass 3  torque 316 N.m  ok, M. Tran
+2026-10-07T10:12:24  F-237  pass 3  torque 331 N.m  ok, R. Osei
+2026-10-07T10:12:30  F-120  pass 3  torque 350 N.m  within tolerance, S. Novak
+2026-10-07T10:12:35  F-111  pass 1  torque 388 N.m  ok, M. Tran
+2026-10-07T10:12:43  F-299  pass 2  torque 310 N.m  ok, M. Tran
+2026-10-07T10:12:53  F-299  pass 3  torque 402 N.m  ok, S. Novak
+2026-10-07T10:13:03  F-302  pass 3  torque 401 N.m  ok, S. Novak
+2026-10-07T10:13:10  F-299  pass 3  torque 314 N.m  ok, J. Alder
+2026-10-07T10:13:20  F-180  pass 3  torque 361 N.m  within tolerance, J. Alder
+2026-10-07T10:13:27  F-366  pass 1  torque 417 N.m  within tolerance, J. Alder
+2026-10-07T10:13:38  F-135  pass 2  torque 325 N.m  ok, M. Tran
+2026-10-07T10:13:45  F-210  pass 1  torque 317 N.m  ok, J. Alder
+2026-10-07T10:13:56  F-396  pass 3  torque 324 N.m  ok, J. Alder
+2026-10-07T10:14:04  F-213  pass 3  torque 357 N.m  within tolerance, R. Osei
+2026-10-07T10:14:09  F-374  pass 3  torque 333 N.m  within tolerance, M. Tran
+2026-10-07T10:14:16  F-246  pass 1  torque 401 N.m  ok, J. Alder
+2026-10-07T10:14:25  F-208  pass 1  torque 339 N.m  ok, M. Tran
+2026-10-07T10:14:30  F-221  pass 2  torque 366 N.m  within tolerance, J. Alder
+2026-10-07T10:14:41  F-371  pass 1  torque 399 N.m  ok, S. Novak
+2026-10-07T10:14:52  F-159  pass 2  torque 325 N.m  ok, M. Tran
+2026-10-07T10:15:01  F-295  pass 1  torque 379 N.m  within tolerance, J. Alder
+2026-10-07T10:15:06  F-419  pass 2  torque 360 N.m  ok, R. Osei
+2026-10-07T10:15:12  F-162  pass 1  torque 390 N.m  ok, R. Osei
+2026-10-07T10:15:23  F-152  pass 1  torque 395 N.m  within tolerance, M. Tran
+2026-10-07T10:15:32  F-390  pass 1  torque 430 N.m  ok, M. Tran
+2026-10-07T10:15:40  F-382  pass 1  torque 423 N.m  ok, J. Alder
+2026-10-07T10:15:50  F-386  pass 3  torque 338 N.m  within tolerance, M. Tran
+2026-10-07T10:15:56  F-389  pass 3  torque 338 N.m  ok, R. Osei
+2026-10-07T10:16:07  F-182  pass 3  torque 381 N.m  ok, J. Alder
+2026-10-07T10:16:18  F-307  pass 3  torque 354 N.m  within tolerance, S. Novak
+2026-10-07T10:16:28  F-336  pass 2  torque 377 N.m  ok, M. Tran
+2026-10-07T10:16:35  F-222  pass 2  torque 336 N.m  ok, S. Novak
+2026-10-07T10:16:46  F-336  pass 3  torque 423 N.m  within tolerance, M. Tran
+2026-10-07T10:16:51  F-349  pass 2  torque 387 N.m  ok, M. Tran
+2026-10-07T10:16:59  F-419  pass 1  torque 327 N.m  ok, R. Osei
+2026-10-07T10:17:07  F-289  pass 2  torque 338 N.m  within tolerance, J. Alder
+2026-10-07T10:17:14  F-211  pass 2  torque 358 N.m  within tolerance, R. Osei
+2026-10-07T10:17:23  F-279  pass 1  torque 335 N.m  within tolerance, M. Tran
+2026-10-07T10:17:32  F-399  pass 2  torque 327 N.m  within tolerance, R. Osei
+2026-10-07T10:17:40  F-366  pass 2  torque 402 N.m  ok, M. Tran
+2026-10-07T10:17:46  F-164  pass 3  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T10:17:53  F-401  pass 2  torque 326 N.m  ok, R. Osei
+2026-10-07T10:18:00  F-188  pass 3  torque 379 N.m  ok, J. Alder
+2026-10-07T10:18:09  F-207  pass 1  torque 388 N.m  ok, M. Tran
+2026-10-07T10:18:14  F-310  pass 1  torque 418 N.m  ok, J. Alder
+2026-10-07T10:18:24  F-279  pass 1  torque 341 N.m  ok, S. Novak
+2026-10-07T10:18:30  F-187  pass 3  torque 392 N.m  ok, J. Alder
+2026-10-07T10:18:35  F-182  pass 1  torque 380 N.m  ok, M. Tran
+2026-10-07T10:18:41  F-295  pass 3  torque 363 N.m  ok, J. Alder
+2026-10-07T10:18:46  F-374  pass 3  torque 359 N.m  within tolerance, M. Tran
+2026-10-07T10:18:51  F-322  pass 3  torque 382 N.m  within tolerance, J. Alder
+2026-10-07T10:19:00  F-282  pass 3  torque 344 N.m  ok, M. Tran
+2026-10-07T10:19:07  F-217  pass 1  torque 383 N.m  ok, R. Osei
+2026-10-07T10:19:12  F-312  pass 3  torque 385 N.m  within tolerance, J. Alder
+2026-10-07T10:19:21  F-248  pass 1  torque 356 N.m  ok, S. Novak
+2026-10-07T10:19:32  F-280  pass 2  torque 414 N.m  ok, J. Alder
+2026-10-07T10:19:38  F-109  pass 1  torque 361 N.m  ok, M. Tran
+2026-10-07T10:19:48  F-184  pass 1  torque 312 N.m  ok, S. Novak
+2026-10-07T10:19:56  F-227  pass 2  torque 315 N.m  within tolerance, M. Tran
+2026-10-07T10:20:06  F-114  pass 1  torque 423 N.m  ok, M. Tran
+2026-10-07T10:20:16  F-240  pass 3  torque 357 N.m  ok, S. Novak
+2026-10-07T10:20:22  F-214  pass 3  torque 388 N.m  ok, M. Tran
+2026-10-07T10:20:27  F-185  pass 1  torque 386 N.m  ok, S. Novak
+2026-10-07T10:20:35  F-189  pass 1  torque 410 N.m  within tolerance, S. Novak
+2026-10-07T10:20:40  F-329  pass 1  torque 318 N.m  ok, S. Novak
+2026-10-07T10:20:46  F-138  pass 2  torque 303 N.m  ok, S. Novak
+2026-10-07T10:20:55  F-113  pass 2  torque 323 N.m  ok, R. Osei
+2026-10-07T10:21:04  F-262  pass 2  torque 363 N.m  within tolerance, M. Tran
+2026-10-07T10:21:09  F-267  pass 3  torque 329 N.m  within tolerance, J. Alder
+2026-10-07T10:21:17  F-283  pass 2  torque 319 N.m  within tolerance, R. Osei
+2026-10-07T10:21:25  F-383  RETORQUE  torque 427 N.m  after 24 h
+2026-10-07T10:21:35  F-373  pass 1  torque 353 N.m  within tolerance, J. Alder
+2026-10-07T10:21:44  F-218  pass 1  torque 330 N.m  within tolerance, R. Osei
+2026-10-07T10:21:52  F-254  pass 3  torque 315 N.m  ok, M. Tran
+2026-10-07T10:21:59  F-300  pass 2  torque 352 N.m  within tolerance, J. Alder
+2026-10-07T10:22:10  F-162  pass 3  torque 365 N.m  ok, J. Alder
+2026-10-07T10:22:21  F-286  pass 2  torque 393 N.m  within tolerance, R. Osei
+2026-10-07T10:22:31  F-147  pass 3  torque 306 N.m  within tolerance, R. Osei
+2026-10-07T10:22:39  F-384  pass 3  torque 393 N.m  ok, M. Tran
+2026-10-07T10:22:46  F-336  pass 3  torque 394 N.m  ok, M. Tran
+2026-10-07T10:22:55  F-156  pass 1  torque 386 N.m  ok, S. Novak
+2026-10-07T10:23:00  F-170  pass 3  torque 377 N.m  ok, R. Osei
+2026-10-07T10:23:09  F-137  pass 3  torque 368 N.m  ok, R. Osei
+2026-10-07T10:23:16  F-240  pass 1  torque 326 N.m  within tolerance, S. Novak
+2026-10-07T10:23:22  F-301  pass 3  torque 426 N.m  within tolerance, M. Tran
+2026-10-07T10:23:30  F-292  pass 2  torque 403 N.m  within tolerance, S. Novak
+2026-10-07T10:23:35  F-145  pass 3  torque 381 N.m  ok, J. Alder
+2026-10-07T10:23:43  F-134  pass 1  torque 379 N.m  within tolerance, S. Novak
+2026-10-07T10:23:50  F-413  pass 2  torque 390 N.m  ok, M. Tran
+2026-10-07T10:24:00  F-301  pass 1  torque 419 N.m  within tolerance, R. Osei
+2026-10-07T10:24:11  F-259  pass 3  torque 302 N.m  ok, J. Alder
+2026-10-07T10:24:18  F-309  pass 3  torque 360 N.m  ok, R. Osei
+2026-10-07T10:24:29  F-401  pass 3  torque 360 N.m  ok, S. Novak
+2026-10-07T10:24:37  F-317  pass 2  torque 359 N.m  ok, S. Novak
+2026-10-07T10:24:47  F-330  pass 1  torque 375 N.m  within tolerance, R. Osei
+2026-10-07T10:24:57  F-285  pass 3  torque 375 N.m  within tolerance, J. Alder
+2026-10-07T10:25:06  F-384  pass 1  torque 362 N.m  ok, J. Alder
+2026-10-07T10:25:12  F-208  pass 3  torque 357 N.m  within tolerance, R. Osei
+2026-10-07T10:25:19  F-349  pass 2  torque 300 N.m  within tolerance, M. Tran
+2026-10-07T10:25:24  F-408  pass 3  torque 313 N.m  within tolerance, J. Alder
+2026-10-07T10:25:33  F-230  pass 1  torque 341 N.m  ok, M. Tran
+2026-10-07T10:25:39  F-165  pass 1  torque 422 N.m  within tolerance, J. Alder
+2026-10-07T10:25:47  F-362  pass 3  torque 420 N.m  within tolerance, J. Alder
+2026-10-07T10:25:56  F-242  pass 3  torque 322 N.m  within tolerance, R. Osei
+2026-10-07T10:26:04  F-159  pass 3  torque 410 N.m  ok, J. Alder
+2026-10-07T10:26:11  F-130  pass 3  torque 423 N.m  within tolerance, R. Osei
+2026-10-07T10:26:19  F-256  pass 2  torque 382 N.m  within tolerance, J. Alder
+2026-10-07T10:26:27  F-270  pass 1  torque 391 N.m  ok, S. Novak
+2026-10-07T10:26:32  F-264  pass 3  torque 334 N.m  within tolerance, M. Tran
+2026-10-07T10:26:37  F-165  pass 2  torque 370 N.m  ok, M. Tran
+2026-10-07T10:26:47  F-136  pass 1  torque 372 N.m  ok, M. Tran
+2026-10-07T10:26:53  F-241  pass 2  torque 312 N.m  ok, J. Alder
+2026-10-07T10:26:59  F-310  pass 3  torque 429 N.m  ok, M. Tran
+2026-10-07T10:27:05  F-287  pass 1  torque 348 N.m  within tolerance, M. Tran
+2026-10-07T10:27:12  F-278  pass 3  torque 375 N.m  ok, M. Tran
+2026-10-07T10:27:21  F-218  pass 3  torque 301 N.m  ok, R. Osei
+2026-10-07T10:27:28  F-230  pass 1  torque 384 N.m  ok, R. Osei
+2026-10-07T10:27:36  F-351  pass 2  torque 400 N.m  within tolerance, S. Novak
+2026-10-07T10:27:45  F-203  pass 1  torque 387 N.m  within tolerance, S. Novak
+2026-10-07T10:27:51  F-118  pass 2  torque 324 N.m  within tolerance, S. Novak
+2026-10-07T10:27:56  F-197  pass 3  torque 303 N.m  within tolerance, R. Osei
+2026-10-07T10:28:06  F-225  pass 2  torque 364 N.m  within tolerance, M. Tran
+2026-10-07T10:28:12  F-351  pass 2  torque 353 N.m  ok, J. Alder
+2026-10-07T10:28:22  F-128  pass 1  torque 308 N.m  ok, M. Tran
+2026-10-07T10:28:33  F-332  pass 2  torque 427 N.m  within tolerance, S. Novak
+2026-10-07T10:28:43  F-417  pass 3  torque 341 N.m  ok, M. Tran
+2026-10-07T10:28:54  F-194  pass 3  torque 307 N.m  ok, J. Alder
+2026-10-07T10:29:01  F-170  pass 3  torque 347 N.m  within tolerance, S. Novak
+2026-10-07T10:29:09  F-123  pass 1  torque 382 N.m  ok, J. Alder
+2026-10-07T10:29:16  F-349  pass 2  torque 340 N.m  within tolerance, J. Alder
+2026-10-07T10:29:23  F-233  pass 2  torque 324 N.m  ok, R. Osei
+2026-10-07T10:29:30  F-120  pass 2  torque 321 N.m  ok, S. Novak
+2026-10-07T10:29:36  F-396  pass 2  torque 329 N.m  ok, S. Novak
+2026-10-07T10:29:43  F-174  pass 1  torque 322 N.m  ok, M. Tran
+2026-10-07T10:29:51  F-367  pass 2  torque 350 N.m  ok, M. Tran
+2026-10-07T10:29:57  F-221  pass 2  torque 319 N.m  within tolerance, R. Osei
+2026-10-07T10:30:07  F-182  pass 3  torque 421 N.m  within tolerance, J. Alder
+2026-10-07T10:30:17  F-107  pass 1  torque 423 N.m  within tolerance, M. Tran
+2026-10-07T10:30:25  F-142  pass 3  torque 418 N.m  within tolerance, S. Novak
+2026-10-07T10:30:36  F-407  pass 1  torque 353 N.m  ok, J. Alder
+2026-10-07T10:30:41  F-187  pass 1  torque 328 N.m  ok, S. Novak
+2026-10-07T10:30:46  F-309  pass 2  torque 385 N.m  ok, S. Novak
+2026-10-07T10:30:53  F-222  pass 1  torque 389 N.m  ok, R. Osei
+2026-10-07T10:31:02  F-356  pass 2  torque 389 N.m  within tolerance, M. Tran
+2026-10-07T10:31:07  F-199  pass 1  torque 371 N.m  ok, R. Osei
+2026-10-07T10:31:13  F-213  pass 2  torque 307 N.m  within tolerance, M. Tran
+2026-10-07T10:31:23  F-275  pass 3  torque 345 N.m  within tolerance, R. Osei
+2026-10-07T10:31:30  F-406  pass 1  torque 360 N.m  within tolerance, M. Tran
+2026-10-07T10:31:40  F-188  pass 3  torque 371 N.m  ok, R. Osei
+2026-10-07T10:31:46  F-318  pass 2  torque 382 N.m  ok, S. Novak
+2026-10-07T10:31:57  F-394  pass 1  torque 421 N.m  ok, J. Alder
+2026-10-07T10:32:02  F-401  pass 1  torque 327 N.m  ok, M. Tran
+2026-10-07T10:32:12  F-383  pass 1  torque 374 N.m  ok, R. Osei
+2026-10-07T10:32:18  F-107  pass 3  torque 426 N.m  ok, M. Tran
+2026-10-07T10:32:24  F-180  pass 2  torque 403 N.m  ok, S. Novak
+2026-10-07T10:32:32  F-372  pass 1  torque 416 N.m  ok, M. Tran
+2026-10-07T10:32:42  F-387  pass 1  torque 335 N.m  ok, J. Alder
+2026-10-07T10:32:49  F-239  pass 3  torque 319 N.m  within tolerance, S. Novak
+2026-10-07T10:33:00  F-246  pass 2  torque 343 N.m  ok, M. Tran
+2026-10-07T10:33:07  F-397  pass 2  torque 333 N.m  ok, J. Alder
+2026-10-07T10:33:16  F-362  pass 2  torque 312 N.m  ok, J. Alder
+2026-10-07T10:33:23  F-256  pass 1  torque 425 N.m  ok, S. Novak
+2026-10-07T10:33:33  F-126  pass 2  torque 372 N.m  within tolerance, S. Novak
+2026-10-07T10:33:38  F-279  pass 1  torque 318 N.m  within tolerance, J. Alder
+2026-10-07T10:33:48  F-132  pass 3  torque 385 N.m  within tolerance, M. Tran
+2026-10-07T10:33:59  F-298  pass 3  torque 329 N.m  within tolerance, M. Tran
+2026-10-07T10:34:10  F-355  pass 3  torque 335 N.m  ok, J. Alder
+2026-10-07T10:34:19  F-308  pass 3  torque 366 N.m  ok, J. Alder
+2026-10-07T10:34:26  F-399  pass 1  torque 336 N.m  ok, M. Tran
+2026-10-07T10:34:37  F-198  pass 1  torque 334 N.m  ok, M. Tran
+2026-10-07T10:34:47  F-178  pass 1  torque 410 N.m  ok, S. Novak
+2026-10-07T10:34:53  F-138  pass 3  torque 373 N.m  ok, J. Alder
+2026-10-07T10:34:58  F-405  pass 1  torque 419 N.m  within tolerance, J. Alder
+2026-10-07T10:35:04  F-125  pass 2  torque 409 N.m  ok, S. Novak
+2026-10-07T10:35:09  F-259  pass 1  torque 302 N.m  ok, M. Tran
+2026-10-07T10:35:18  F-106  pass 1  torque 303 N.m  ok, S. Novak
+2026-10-07T10:35:26  F-197  pass 1  torque 345 N.m  within tolerance, S. Novak
+2026-10-07T10:35:34  F-382  pass 2  torque 421 N.m  within tolerance, M. Tran
+2026-10-07T10:35:41  F-110  pass 3  torque 361 N.m  ok, M. Tran
+2026-10-07T10:35:47  F-399  pass 3  torque 378 N.m  within tolerance, R. Osei
+2026-10-07T10:35:56  F-194  pass 3  torque 327 N.m  within tolerance, J. Alder
+2026-10-07T10:36:02  F-144  pass 2  torque 315 N.m  ok, R. Osei
+2026-10-07T10:36:12  F-341  pass 3  torque 308 N.m  ok, R. Osei
+2026-10-07T10:36:19  F-330  pass 3  torque 398 N.m  within tolerance, J. Alder
+2026-10-07T10:36:25  F-359  pass 1  torque 424 N.m  within tolerance, R. Osei
+2026-10-07T10:36:30  F-236  pass 2  torque 409 N.m  ok, J. Alder
+2026-10-07T10:36:36  F-170  pass 1  torque 400 N.m  within tolerance, R. Osei
+2026-10-07T10:36:46  F-125  pass 2  torque 359 N.m  within tolerance, R. Osei
+2026-10-07T10:36:56  F-142  pass 3  torque 327 N.m  ok, J. Alder
+2026-10-07T10:37:04  F-374  pass 1  torque 362 N.m  ok, J. Alder
+2026-10-07T10:37:13  F-246  pass 1  torque 369 N.m  ok, S. Novak
+2026-10-07T10:37:19  F-191  pass 3  torque 369 N.m  ok, M. Tran
+2026-10-07T10:37:27  F-303  pass 1  torque 316 N.m  ok, S. Novak
+2026-10-07T10:37:33  F-251  pass 3  torque 375 N.m  within tolerance, R. Osei
+2026-10-07T10:37:40  F-131  pass 3  torque 371 N.m  within tolerance, S. Novak
+2026-10-07T10:37:47  F-358  pass 1  torque 388 N.m  within tolerance, R. Osei
+2026-10-07T10:37:56  F-118  pass 1  torque 426 N.m  ok, J. Alder
+2026-10-07T10:38:03  F-176  pass 3  torque 353 N.m  ok, M. Tran
+2026-10-07T10:38:09  F-261  pass 2  torque 308 N.m  within tolerance, R. Osei
+2026-10-07T10:38:20  F-129  pass 1  torque 323 N.m  within tolerance, S. Novak
+2026-10-07T10:38:28  F-309  pass 1  torque 306 N.m  ok, R. Osei
+2026-10-07T10:38:33  F-115  pass 2  torque 358 N.m  within tolerance, J. Alder
+2026-10-07T10:38:43  F-411  pass 2  torque 334 N.m  ok, M. Tran
+2026-10-07T10:38:53  F-146  pass 3  torque 340 N.m  ok, R. Osei
+2026-10-07T10:39:03  F-282  pass 2  torque 300 N.m  ok, M. Tran
+2026-10-07T10:39:14  F-177  pass 1  torque 418 N.m  ok, M. Tran
+2026-10-07T10:39:22  F-179  pass 3  torque 414 N.m  ok, S. Novak
+2026-10-07T10:39:29  F-194  pass 1  torque 359 N.m  ok, S. Novak
+2026-10-07T10:39:35  F-292  pass 3  torque 402 N.m  within tolerance, M. Tran
+2026-10-07T10:39:43  F-145  pass 1  torque 337 N.m  ok, M. Tran
+2026-10-07T10:39:48  F-258  pass 2  torque 320 N.m  ok, S. Novak
+2026-10-07T10:39:56  F-270  pass 2  torque 403 N.m  within tolerance, J. Alder
+2026-10-07T10:40:05  F-195  pass 1  torque 307 N.m  ok, J. Alder
+2026-10-07T10:40:12  F-240  pass 3  torque 416 N.m  ok, R. Osei
+2026-10-07T10:40:17  F-114  pass 1  torque 320 N.m  within tolerance, J. Alder
+2026-10-07T10:40:28  F-398  pass 2  torque 416 N.m  within tolerance, S. Novak
+2026-10-07T10:40:34  F-190  pass 1  torque 395 N.m  ok, S. Novak
+2026-10-07T10:40:40  F-209  pass 3  torque 384 N.m  within tolerance, J. Alder
+2026-10-07T10:40:45  F-335  pass 2  torque 391 N.m  ok, S. Novak
+2026-10-07T10:40:50  F-159  pass 1  torque 372 N.m  ok, S. Novak
+2026-10-07T10:40:58  F-372  pass 1  torque 338 N.m  ok, S. Novak
+2026-10-07T10:41:06  F-149  pass 1  torque 426 N.m  ok, R. Osei
+2026-10-07T10:41:16  F-182  pass 1  torque 349 N.m  ok, S. Novak
+2026-10-07T10:41:25  F-309  pass 1  torque 404 N.m  ok, S. Novak
+2026-10-07T10:41:30  F-261  pass 2  torque 385 N.m  ok, M. Tran
+2026-10-07T10:41:35  F-175  pass 2  torque 394 N.m  ok, M. Tran
+2026-10-07T10:41:46  F-217  pass 3  torque 402 N.m  within tolerance, R. Osei
+2026-10-07T10:41:53  F-129  pass 3  torque 370 N.m  ok, R. Osei
+2026-10-07T10:42:01  F-380  pass 2  torque 425 N.m  ok, J. Alder
+2026-10-07T10:42:08  F-398  pass 2  torque 407 N.m  ok, R. Osei
+2026-10-07T10:42:19  F-238  pass 2  torque 397 N.m  within tolerance, R. Osei
+2026-10-07T10:42:29  F-350  pass 3  torque 304 N.m  ok, R. Osei
+2026-10-07T10:42:36  F-188  pass 1  torque 405 N.m  within tolerance, J. Alder
+2026-10-07T10:42:46  F-281  pass 1  torque 316 N.m  within tolerance, J. Alder
+2026-10-07T10:42:55  F-233  pass 1  torque 415 N.m  within tolerance, R. Osei
+2026-10-07T10:43:03  F-375  pass 2  torque 332 N.m  ok, R. Osei
+2026-10-07T10:43:09  F-184  pass 1  torque 331 N.m  within tolerance, S. Novak
+2026-10-07T10:43:19  F-254  pass 1  torque 370 N.m  ok, J. Alder
+2026-10-07T10:43:28  F-324  pass 2  torque 325 N.m  ok, S. Novak
+2026-10-07T10:43:37  F-134  pass 3  torque 378 N.m  ok, J. Alder
+2026-10-07T10:43:47  F-411  pass 3  torque 344 N.m  ok, M. Tran
+2026-10-07T10:43:52  F-114  pass 3  torque 383 N.m  within tolerance, M. Tran
+2026-10-07T10:44:00  F-181  pass 3  torque 380 N.m  ok, M. Tran
+2026-10-07T10:44:07  F-109  pass 1  torque 409 N.m  ok, S. Novak
+2026-10-07T10:44:13  F-263  pass 2  torque 381 N.m  ok, J. Alder
+2026-10-07T10:44:24  F-398  pass 3  torque 343 N.m  ok, R. Osei
+2026-10-07T10:44:34  F-307  pass 3  torque 418 N.m  within tolerance, S. Novak
+2026-10-07T10:44:40  F-409  pass 3  torque 412 N.m  within tolerance, J. Alder
+2026-10-07T10:44:50  F-344  pass 3  torque 309 N.m  within tolerance, M. Tran
+2026-10-07T10:44:57  F-333  pass 2  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T10:45:08  F-129  pass 3  torque 411 N.m  ok, M. Tran
+2026-10-07T10:45:17  F-357  pass 3  torque 319 N.m  within tolerance, M. Tran
+2026-10-07T10:45:24  F-125  pass 2  torque 307 N.m  within tolerance, R. Osei
+2026-10-07T10:45:33  F-175  pass 2  torque 353 N.m  ok, M. Tran
+2026-10-07T10:45:38  F-311  pass 2  torque 342 N.m  within tolerance, J. Alder
+2026-10-07T10:45:46  F-264  pass 1  torque 300 N.m  ok, M. Tran
+2026-10-07T10:45:57  F-345  pass 2  torque 425 N.m  ok, M. Tran
+2026-10-07T10:46:07  F-389  pass 2  torque 398 N.m  ok, J. Alder
+2026-10-07T10:46:13  F-407  pass 2  torque 308 N.m  within tolerance, M. Tran
+2026-10-07T10:46:22  F-175  pass 1  torque 421 N.m  within tolerance, M. Tran
+2026-10-07T10:46:32  F-145  pass 1  torque 368 N.m  ok, M. Tran
+2026-10-07T10:46:37  F-231  pass 3  torque 391 N.m  ok, M. Tran
+2026-10-07T10:46:47  F-407  pass 1  torque 416 N.m  within tolerance, J. Alder
+2026-10-07T10:46:53  F-228  pass 3  torque 332 N.m  ok, R. Osei
+2026-10-07T10:47:00  F-193  pass 1  torque 374 N.m  ok, M. Tran
+2026-10-07T10:47:11  F-335  pass 1  torque 341 N.m  ok, R. Osei
+2026-10-07T10:47:17  F-351  pass 2  torque 400 N.m  ok, M. Tran
+2026-10-07T10:47:23  F-319  pass 2  torque 309 N.m  within tolerance, M. Tran
+2026-10-07T10:47:34  F-239  pass 2  torque 348 N.m  within tolerance, R. Osei
+2026-10-07T10:47:39  F-343  pass 2  torque 314 N.m  within tolerance, S. Novak
+2026-10-07T10:47:45  F-238  pass 1  torque 430 N.m  ok, J. Alder
+2026-10-07T10:47:54  F-104  pass 2  torque 348 N.m  ok, J. Alder
+2026-10-07T10:48:03  F-399  RETORQUE  torque 386 N.m  after 24 h
+2026-10-07T10:48:13  F-378  pass 3  torque 428 N.m  ok, M. Tran
+2026-10-07T10:48:23  F-360  pass 3  torque 351 N.m  ok, M. Tran
+2026-10-07T10:48:31  F-263  pass 2  torque 410 N.m  ok, J. Alder
+2026-10-07T10:48:37  F-215  pass 1  torque 407 N.m  ok, J. Alder
+2026-10-07T10:48:45  F-280  pass 1  torque 309 N.m  ok, J. Alder
+2026-10-07T10:48:54  F-352  pass 1  torque 376 N.m  within tolerance, R. Osei
+2026-10-07T10:49:05  F-285  pass 2  torque 424 N.m  ok, R. Osei
+2026-10-07T10:49:15  F-389  pass 3  torque 301 N.m  ok, J. Alder
+2026-10-07T10:49:23  F-406  pass 2  torque 392 N.m  within tolerance, S. Novak
+2026-10-07T10:49:30  F-308  pass 1  torque 364 N.m  ok, S. Novak
+2026-10-07T10:49:38  F-329  pass 1  torque 327 N.m  ok, S. Novak
+2026-10-07T10:49:49  F-131  pass 2  torque 335 N.m  ok, S. Novak
+2026-10-07T10:49:59  F-184  pass 1  torque 353 N.m  ok, M. Tran
+2026-10-07T10:50:07  F-209  pass 3  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T10:50:14  F-176  pass 1  torque 335 N.m  ok, R. Osei
+2026-10-07T10:50:19  F-235  pass 3  torque 345 N.m  within tolerance, R. Osei
+2026-10-07T10:50:27  F-209  pass 2  torque 355 N.m  within tolerance, J. Alder
+2026-10-07T10:50:38  F-172  pass 1  torque 334 N.m  within tolerance, M. Tran
+2026-10-07T10:50:43  F-379  pass 3  torque 371 N.m  ok, J. Alder
+2026-10-07T10:50:53  F-224  pass 1  torque 323 N.m  ok, J. Alder
+2026-10-07T10:51:03  F-129  pass 2  torque 303 N.m  ok, J. Alder
+2026-10-07T10:51:12  F-118  pass 1  torque 300 N.m  within tolerance, M. Tran
+2026-10-07T10:51:22  F-342  pass 1  torque 361 N.m  within tolerance, S. Novak
+2026-10-07T10:51:32  F-367  pass 1  torque 379 N.m  ok, J. Alder
+2026-10-07T10:51:38  F-208  pass 1  torque 343 N.m  ok, S. Novak
+2026-10-07T10:51:44  F-150  pass 1  torque 353 N.m  within tolerance, R. Osei
+2026-10-07T10:51:51  F-409  pass 1  torque 362 N.m  ok, M. Tran
+2026-10-07T10:52:00  F-212  pass 1  torque 358 N.m  ok, M. Tran
+2026-10-07T10:52:06  F-399  pass 3  torque 417 N.m  ok, J. Alder
+2026-10-07T10:52:17  F-207  pass 2  torque 377 N.m  within tolerance, R. Osei
+2026-10-07T10:52:23  F-110  pass 1  torque 313 N.m  ok, R. Osei
+2026-10-07T10:52:33  F-167  pass 2  torque 374 N.m  within tolerance, R. Osei
+2026-10-07T10:52:38  F-152  pass 1  torque 406 N.m  ok, J. Alder
+2026-10-07T10:52:46  F-341  pass 1  torque 394 N.m  within tolerance, S. Novak
+2026-10-07T10:52:52  F-165  pass 1  torque 393 N.m  ok, S. Novak
+2026-10-07T10:53:03  F-235  pass 1  torque 395 N.m  ok, M. Tran
+2026-10-07T10:53:11  F-187  pass 1  torque 422 N.m  ok, R. Osei
+2026-10-07T10:53:16  F-353  pass 1  torque 312 N.m  ok, S. Novak
+2026-10-07T10:53:21  F-410  pass 2  torque 403 N.m  ok, S. Novak
+2026-10-07T10:53:29  F-299  pass 3  torque 347 N.m  ok, R. Osei
+2026-10-07T10:53:39  F-332  pass 3  torque 323 N.m  ok, M. Tran
+2026-10-07T10:53:45  F-277  pass 1  torque 419 N.m  ok, R. Osei
+2026-10-07T10:53:50  F-167  pass 1  torque 339 N.m  within tolerance, S. Novak
+2026-10-07T10:54:01  F-347  pass 3  torque 333 N.m  ok, R. Osei
+2026-10-07T10:54:12  F-345  pass 2  torque 374 N.m  within tolerance, S. Novak
+2026-10-07T10:54:20  F-393  pass 1  torque 388 N.m  within tolerance, J. Alder
+2026-10-07T10:54:31  F-307  pass 3  torque 338 N.m  ok, J. Alder
+2026-10-07T10:54:41  F-103  pass 3  torque 337 N.m  ok, J. Alder
+2026-10-07T10:54:47  F-218  pass 2  torque 414 N.m  within tolerance, R. Osei
+2026-10-07T10:54:56  F-312  pass 3  torque 430 N.m  within tolerance, S. Novak
+2026-10-07T10:55:07  F-365  pass 1  torque 398 N.m  ok, S. Novak
+2026-10-07T10:55:18  F-126  pass 1  torque 358 N.m  within tolerance, J. Alder
+2026-10-07T10:55:29  F-336  pass 1  torque 360 N.m  within tolerance, S. Novak
+2026-10-07T10:55:37  F-133  pass 2  torque 331 N.m  ok, J. Alder
+2026-10-07T10:55:42  F-112  pass 2  torque 336 N.m  ok, S. Novak
+2026-10-07T10:55:48  F-380  pass 2  torque 426 N.m  within tolerance, S. Novak
+2026-10-07T10:55:53  F-259  pass 1  torque 379 N.m  within tolerance, J. Alder
+2026-10-07T10:55:58  F-224  pass 3  torque 412 N.m  ok, J. Alder
+2026-10-07T10:56:07  F-192  pass 1  torque 308 N.m  within tolerance, M. Tran
+2026-10-07T10:56:15  F-108  pass 1  torque 334 N.m  within tolerance, J. Alder
+2026-10-07T10:56:24  F-415  pass 2  torque 310 N.m  ok, J. Alder
+2026-10-07T10:56:33  F-253  pass 1  torque 380 N.m  ok, S. Novak
+2026-10-07T10:56:38  F-279  pass 3  torque 348 N.m  within tolerance, S. Novak
+2026-10-07T10:56:44  F-415  pass 3  torque 416 N.m  ok, R. Osei
+2026-10-07T10:56:52  F-405  pass 2  torque 385 N.m  ok, R. Osei
+2026-10-07T10:57:03  F-235  pass 1  torque 422 N.m  ok, J. Alder
+2026-10-07T10:57:12  F-352  pass 3  torque 326 N.m  within tolerance, R. Osei
+2026-10-07T10:57:22  F-339  pass 1  torque 406 N.m  ok, M. Tran
+2026-10-07T10:57:33  F-313  pass 1  torque 421 N.m  ok, R. Osei
+2026-10-07T10:57:41  F-398  pass 1  torque 371 N.m  ok, S. Novak
+2026-10-07T10:57:47  F-290  pass 3  torque 387 N.m  ok, R. Osei
+2026-10-07T10:57:54  F-177  pass 2  torque 402 N.m  ok, S. Novak
+2026-10-07T10:58:03  F-177  pass 3  torque 408 N.m  within tolerance, S. Novak
+2026-10-07T10:58:11  F-261  pass 1  torque 387 N.m  ok, R. Osei
+2026-10-07T10:58:18  F-172  pass 1  torque 404 N.m  within tolerance, M. Tran
+2026-10-07T10:58:24  F-416  pass 2  torque 332 N.m  ok, S. Novak
+2026-10-07T10:58:33  F-409  pass 3  torque 387 N.m  ok, R. Osei
+2026-10-07T10:58:42  F-251  pass 1  torque 306 N.m  within tolerance, S. Novak
+2026-10-07T10:58:50  F-236  pass 1  torque 375 N.m  ok, R. Osei
+2026-10-07T10:58:56  F-244  pass 2  torque 390 N.m  ok, M. Tran
+2026-10-07T10:59:01  F-339  pass 3  torque 337 N.m  ok, M. Tran
+2026-10-07T10:59:10  F-274  pass 2  torque 365 N.m  ok, S. Novak
+2026-10-07T10:59:18  F-241  pass 3  torque 368 N.m  ok, S. Novak
+2026-10-07T10:59:29  F-332  pass 2  torque 341 N.m  ok, R. Osei
+2026-10-07T10:59:35  F-332  pass 1  torque 381 N.m  ok, J. Alder
+2026-10-07T10:59:42  F-318  pass 1  torque 382 N.m  ok, S. Novak
+2026-10-07T10:59:47  F-181  pass 1  torque 355 N.m  ok, R. Osei
+2026-10-07T10:59:55  F-263  pass 3  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T11:00:04  F-238  pass 2  torque 394 N.m  ok, M. Tran
+2026-10-07T11:00:12  F-417  pass 2  torque 330 N.m  within tolerance, R. Osei
+2026-10-07T11:00:17  F-261  pass 1  torque 305 N.m  within tolerance, J. Alder
+2026-10-07T11:00:23  F-128  pass 1  torque 359 N.m  ok, S. Novak
+2026-10-07T11:00:34  F-342  pass 2  torque 407 N.m  ok, M. Tran
+2026-10-07T11:00:39  F-259  pass 1  torque 398 N.m  ok, M. Tran
+2026-10-07T11:00:46  F-111  pass 3  torque 315 N.m  within tolerance, M. Tran
+2026-10-07T11:00:52  F-181  pass 3  torque 320 N.m  within tolerance, J. Alder
+2026-10-07T11:00:59  F-121  pass 3  torque 385 N.m  ok, S. Novak
+2026-10-07T11:01:05  F-228  pass 2  torque 393 N.m  ok, J. Alder
+2026-10-07T11:01:11  F-396  pass 2  torque 401 N.m  ok, R. Osei
+2026-10-07T11:01:20  F-192  pass 1  torque 304 N.m  within tolerance, S. Novak
+2026-10-07T11:01:25  F-151  pass 2  torque 304 N.m  ok, S. Novak
+2026-10-07T11:01:34  F-299  pass 3  torque 422 N.m  within tolerance, S. Novak
+2026-10-07T11:01:42  F-418  pass 2  torque 363 N.m  ok, R. Osei
+2026-10-07T11:01:50  F-105  pass 3  torque 398 N.m  ok, R. Osei
+2026-10-07T11:01:57  F-325  pass 2  torque 374 N.m  ok, M. Tran
+2026-10-07T11:02:02  F-221  pass 3  torque 324 N.m  within tolerance, R. Osei
+2026-10-07T11:02:07  F-288  pass 1  torque 363 N.m  ok, M. Tran
+2026-10-07T11:02:16  F-139  pass 2  torque 307 N.m  within tolerance, J. Alder
+2026-10-07T11:02:27  F-346  pass 1  torque 329 N.m  within tolerance, M. Tran
+2026-10-07T11:02:37  F-184  pass 1  torque 332 N.m  within tolerance, R. Osei
+2026-10-07T11:02:46  F-217  pass 3  torque 354 N.m  ok, J. Alder
+2026-10-07T11:02:55  F-337  pass 3  torque 358 N.m  ok, S. Novak
+2026-10-07T11:03:00  F-358  pass 1  torque 391 N.m  within tolerance, M. Tran
+2026-10-07T11:03:09  F-184  pass 2  torque 364 N.m  within tolerance, M. Tran
+2026-10-07T11:03:15  F-387  pass 2  torque 412 N.m  within tolerance, J. Alder
+2026-10-07T11:03:24  F-350  pass 3  torque 408 N.m  within tolerance, M. Tran
+2026-10-07T11:03:33  F-264  pass 2  torque 387 N.m  ok, R. Osei
+2026-10-07T11:03:38  F-152  pass 3  torque 423 N.m  within tolerance, R. Osei
+2026-10-07T11:03:45  F-180  pass 1  torque 388 N.m  ok, R. Osei
+2026-10-07T11:03:50  F-212  pass 1  torque 351 N.m  ok, S. Novak
+2026-10-07T11:03:59  F-111  pass 1  torque 314 N.m  within tolerance, S. Novak
+2026-10-07T11:04:06  F-191  pass 1  torque 320 N.m  ok, S. Novak
+2026-10-07T11:04:13  F-187  pass 1  torque 348 N.m  within tolerance, S. Novak
+2026-10-07T11:04:24  F-264  pass 2  torque 412 N.m  ok, M. Tran
+2026-10-07T11:04:30  F-190  pass 1  torque 424 N.m  ok, R. Osei
+2026-10-07T11:04:41  F-115  pass 2  torque 338 N.m  ok, S. Novak
+2026-10-07T11:04:47  F-106  pass 1  torque 393 N.m  ok, M. Tran
+2026-10-07T11:04:54  F-251  pass 2  torque 426 N.m  ok, S. Novak
+2026-10-07T11:05:05  F-296  pass 2  torque 313 N.m  ok, J. Alder
+2026-10-07T11:05:11  F-285  pass 3  torque 423 N.m  ok, R. Osei
+2026-10-07T11:05:18  F-180  pass 3  torque 349 N.m  ok, M. Tran
+2026-10-07T11:05:29  F-142  pass 2  torque 367 N.m  ok, M. Tran
+2026-10-07T11:05:35  F-201  pass 2  torque 336 N.m  ok, S. Novak
+2026-10-07T11:05:40  F-329  pass 2  torque 345 N.m  within tolerance, R. Osei
+2026-10-07T11:05:50  F-221  pass 3  torque 421 N.m  within tolerance, M. Tran
+2026-10-07T11:06:00  F-332  pass 1  torque 398 N.m  ok, M. Tran
+2026-10-07T11:06:10  F-333  pass 2  torque 361 N.m  ok, M. Tran
+2026-10-07T11:06:16  F-190  pass 3  torque 345 N.m  ok, J. Alder
+2026-10-07T11:06:24  F-313  pass 1  torque 337 N.m  ok, S. Novak
+2026-10-07T11:06:30  F-237  pass 2  torque 332 N.m  ok, M. Tran
+2026-10-07T11:06:39  F-295  pass 2  torque 317 N.m  ok, S. Novak
+2026-10-07T11:06:45  F-288  pass 2  torque 366 N.m  ok, R. Osei
+2026-10-07T11:06:56  F-366  pass 2  torque 408 N.m  ok, M. Tran
+2026-10-07T11:07:05  F-390  pass 2  torque 342 N.m  ok, R. Osei
+2026-10-07T11:07:16  F-353  pass 2  torque 400 N.m  within tolerance, S. Novak
+2026-10-07T11:07:26  F-419  pass 2  torque 326 N.m  within tolerance, R. Osei
+2026-10-07T11:07:33  F-161  pass 1  torque 318 N.m  ok, J. Alder
+2026-10-07T11:07:40  F-140  pass 2  torque 394 N.m  ok, M. Tran
+2026-10-07T11:07:47  F-267  pass 2  torque 427 N.m  ok, S. Novak
+2026-10-07T11:07:52  F-176  pass 1  torque 327 N.m  within tolerance, J. Alder
+2026-10-07T11:08:03  F-337  pass 3  torque 368 N.m  within tolerance, M. Tran
+2026-10-07T11:08:14  F-343  pass 2  torque 320 N.m  ok, S. Novak
+2026-10-07T11:08:19  F-389  pass 3  torque 387 N.m  ok, S. Novak
+2026-10-07T11:08:29  F-293  pass 2  torque 407 N.m  ok, J. Alder
+2026-10-07T11:08:37  F-331  pass 3  torque 340 N.m  ok, J. Alder
+2026-10-07T11:08:46  F-383  pass 1  torque 329 N.m  within tolerance, M. Tran
+2026-10-07T11:08:55  F-351  pass 3  torque 397 N.m  ok, J. Alder
+2026-10-07T11:09:03  F-159  pass 1  torque 320 N.m  ok, S. Novak
+2026-10-07T11:09:08  F-132  pass 2  torque 319 N.m  ok, M. Tran
+2026-10-07T11:09:15  F-165  pass 1  torque 428 N.m  within tolerance, J. Alder
+2026-10-07T11:09:20  F-381  pass 3  torque 412 N.m  within tolerance, R. Osei
+2026-10-07T11:09:27  F-149  pass 3  torque 336 N.m  ok, M. Tran
+2026-10-07T11:09:33  F-270  pass 2  torque 369 N.m  ok, S. Novak
+2026-10-07T11:09:39  F-227  pass 1  torque 414 N.m  ok, S. Novak
+2026-10-07T11:09:46  F-320  pass 1  torque 409 N.m  ok, M. Tran
+2026-10-07T11:09:52  F-259  pass 1  torque 346 N.m  ok, M. Tran
+2026-10-07T11:09:59  F-299  pass 1  torque 362 N.m  within tolerance, S. Novak
+2026-10-07T11:10:09  F-316  pass 2  torque 332 N.m  ok, R. Osei
+2026-10-07T11:10:19  F-335  pass 1  torque 343 N.m  ok, J. Alder
+2026-10-07T11:10:25  F-210  pass 1  torque 322 N.m  within tolerance, J. Alder
+2026-10-07T11:10:33  F-355  pass 1  torque 382 N.m  ok, S. Novak
+2026-10-07T11:10:44  F-274  pass 3  torque 350 N.m  within tolerance, J. Alder
+2026-10-07T11:10:55  F-346  pass 3  torque 415 N.m  ok, M. Tran
+2026-10-07T11:11:01  F-264  pass 2  torque 313 N.m  ok, S. Novak
+2026-10-07T11:11:07  F-345  pass 1  torque 300 N.m  ok, M. Tran
+2026-10-07T11:11:12  F-308  pass 2  torque 311 N.m  within tolerance, S. Novak
+2026-10-07T11:11:17  F-379  pass 2  torque 355 N.m  ok, R. Osei
+2026-10-07T11:11:24  F-102  pass 3  torque 335 N.m  within tolerance, R. Osei
+2026-10-07T11:11:32  F-208  pass 3  torque 358 N.m  ok, J. Alder
+2026-10-07T11:11:37  F-168  pass 3  torque 411 N.m  within tolerance, M. Tran
+2026-10-07T11:11:47  F-127  pass 1  torque 385 N.m  within tolerance, M. Tran
+2026-10-07T11:11:55  F-202  pass 1  torque 321 N.m  ok, S. Novak
+2026-10-07T11:12:04  F-338  pass 1  torque 313 N.m  ok, S. Novak
+2026-10-07T11:12:12  F-141  pass 1  torque 302 N.m  within tolerance, S. Novak
+2026-10-07T11:12:20  F-208  pass 3  torque 369 N.m  ok, J. Alder
+2026-10-07T11:12:30  F-253  pass 1  torque 408 N.m  ok, S. Novak
+2026-10-07T11:12:35  F-179  pass 2  torque 420 N.m  ok, S. Novak
+2026-10-07T11:12:44  F-104  pass 3  torque 362 N.m  within tolerance, J. Alder
+2026-10-07T11:12:51  F-112  pass 2  torque 329 N.m  ok, R. Osei
+2026-10-07T11:12:57  F-296  pass 2  torque 379 N.m  within tolerance, S. Novak
+2026-10-07T11:13:04  F-190  pass 2  torque 380 N.m  ok, R. Osei
+2026-10-07T11:13:09  F-114  pass 1  torque 394 N.m  ok, J. Alder
+2026-10-07T11:13:15  F-356  pass 1  torque 323 N.m  ok, S. Novak
+2026-10-07T11:13:21  F-179  pass 2  torque 375 N.m  ok, S. Novak
+2026-10-07T11:13:29  F-375  pass 1  torque 360 N.m  ok, M. Tran
+2026-10-07T11:13:37  F-113  pass 1  torque 405 N.m  ok, M. Tran
+2026-10-07T11:13:48  F-410  pass 1  torque 304 N.m  ok, S. Novak
+2026-10-07T11:13:53  F-118  pass 1  torque 355 N.m  within tolerance, M. Tran
+2026-10-07T11:14:03  F-349  pass 2  torque 305 N.m  ok, S. Novak
+2026-10-07T11:14:14  F-299  pass 3  torque 420 N.m  within tolerance, R. Osei
+2026-10-07T11:14:19  F-102  pass 3  torque 371 N.m  ok, S. Novak
+2026-10-07T11:14:26  F-212  pass 2  torque 376 N.m  ok, S. Novak
+2026-10-07T11:14:37  F-116  pass 3  torque 350 N.m  within tolerance, R. Osei
+2026-10-07T11:14:45  F-271  pass 3  torque 419 N.m  within tolerance, R. Osei
+2026-10-07T11:14:55  F-225  pass 1  torque 413 N.m  ok, R. Osei
+2026-10-07T11:15:02  F-405  pass 2  torque 312 N.m  ok, R. Osei
+2026-10-07T11:15:08  F-250  pass 3  torque 394 N.m  within tolerance, S. Novak
+2026-10-07T11:15:15  F-299  pass 2  torque 409 N.m  ok, J. Alder
+2026-10-07T11:15:21  F-239  pass 3  torque 367 N.m  ok, J. Alder
+2026-10-07T11:15:29  F-234  pass 1  torque 356 N.m  within tolerance, S. Novak
+2026-10-07T11:15:35  F-110  pass 3  torque 429 N.m  ok, M. Tran
+2026-10-07T11:15:44  F-146  pass 2  torque 366 N.m  within tolerance, R. Osei
+2026-10-07T11:15:52  F-101  pass 3  torque 393 N.m  ok, M. Tran
+2026-10-07T11:16:00  F-267  pass 3  torque 367 N.m  within tolerance, J. Alder
+2026-10-07T11:16:06  F-342  pass 3  torque 428 N.m  within tolerance, J. Alder
+2026-10-07T11:16:14  F-255  pass 3  torque 376 N.m  ok, R. Osei
+2026-10-07T11:16:19  F-141  pass 3  torque 303 N.m  within tolerance, J. Alder
+2026-10-07T11:16:29  F-142  pass 1  torque 399 N.m  ok, J. Alder
+2026-10-07T11:16:40  F-225  pass 2  torque 302 N.m  ok, J. Alder
+2026-10-07T11:16:47  F-282  pass 3  torque 333 N.m  ok, J. Alder
+2026-10-07T11:16:52  F-193  pass 1  torque 316 N.m  ok, S. Novak
+2026-10-07T11:17:00  F-234  pass 3  torque 353 N.m  within tolerance, M. Tran
+2026-10-07T11:17:07  F-251  pass 2  torque 326 N.m  within tolerance, J. Alder
+2026-10-07T11:17:18  F-280  pass 3  torque 315 N.m  within tolerance, R. Osei
+2026-10-07T11:17:24  F-274  pass 3  torque 333 N.m  ok, J. Alder
+2026-10-07T11:17:34  F-321  pass 3  torque 364 N.m  ok, M. Tran
+2026-10-07T11:17:45  F-138  pass 2  torque 382 N.m  ok, M. Tran
+2026-10-07T11:17:56  F-194  pass 2  torque 413 N.m  within tolerance, S. Novak
+2026-10-07T11:18:05  F-371  pass 3  torque 325 N.m  within tolerance, S. Novak
+2026-10-07T11:18:15  F-363  pass 1  torque 345 N.m  ok, S. Novak
+2026-10-07T11:18:26  F-207  pass 2  torque 373 N.m  within tolerance, M. Tran
+2026-10-07T11:18:31  F-375  pass 2  torque 421 N.m  ok, M. Tran
+2026-10-07T11:18:39  F-334  pass 2  torque 369 N.m  ok, M. Tran
+2026-10-07T11:18:49  F-400  pass 2  torque 400 N.m  ok, J. Alder
+2026-10-07T11:18:54  F-190  pass 2  torque 381 N.m  within tolerance, J. Alder
+2026-10-07T11:19:03  F-243  pass 3  torque 378 N.m  ok, M. Tran
+2026-10-07T11:19:11  F-417  pass 2  torque 382 N.m  within tolerance, S. Novak
+2026-10-07T11:19:16  F-131  pass 2  torque 390 N.m  ok, M. Tran
+2026-10-07T11:19:27  F-206  pass 3  torque 331 N.m  ok, S. Novak
+2026-10-07T11:19:34  F-371  pass 3  torque 403 N.m  within tolerance, M. Tran
+2026-10-07T11:19:42  F-300  pass 3  torque 385 N.m  within tolerance, S. Novak
+2026-10-07T11:19:50  F-219  pass 3  torque 414 N.m  within tolerance, M. Tran
+2026-10-07T11:19:58  F-134  pass 2  torque 358 N.m  within tolerance, S. Novak
+2026-10-07T11:20:05  F-369  pass 2  torque 376 N.m  within tolerance, J. Alder
+2026-10-07T11:20:12  F-339  pass 1  torque 378 N.m  ok, M. Tran
+2026-10-07T11:20:23  F-115  pass 1  torque 376 N.m  ok, J. Alder
+2026-10-07T11:20:32  F-380  pass 1  torque 371 N.m  ok, J. Alder
+2026-10-07T11:20:41  F-123  pass 2  torque 322 N.m  ok, J. Alder
+2026-10-07T11:20:49  F-111  pass 2  torque 397 N.m  within tolerance, R. Osei
+2026-10-07T11:20:58  F-104  pass 1  torque 314 N.m  ok, J. Alder
+2026-10-07T11:21:08  F-345  pass 2  torque 369 N.m  within tolerance, S. Novak
+2026-10-07T11:21:19  F-353  pass 1  torque 378 N.m  ok, M. Tran
+2026-10-07T11:21:30  F-112  pass 3  torque 305 N.m  within tolerance, J. Alder
+2026-10-07T11:21:40  F-200  pass 2  torque 352 N.m  ok, J. Alder
+2026-10-07T11:21:50  F-358  pass 1  torque 317 N.m  within tolerance, M. Tran
+2026-10-07T11:21:57  F-212  pass 2  torque 347 N.m  ok, S. Novak
+2026-10-07T11:22:03  F-185  pass 3  torque 426 N.m  within tolerance, J. Alder
+2026-10-07T11:22:13  F-291  pass 3  torque 308 N.m  ok, M. Tran
+2026-10-07T11:22:22  F-320  pass 3  torque 320 N.m  ok, S. Novak
+2026-10-07T11:22:32  F-273  pass 2  torque 376 N.m  within tolerance, J. Alder
+2026-10-07T11:22:42  F-316  pass 2  torque 422 N.m  within tolerance, J. Alder
+2026-10-07T11:22:52  F-259  pass 2  torque 370 N.m  ok, R. Osei
+2026-10-07T11:23:03  F-225  pass 1  torque 362 N.m  ok, S. Novak
+2026-10-07T11:23:12  F-322  pass 1  torque 311 N.m  ok, J. Alder
+2026-10-07T11:23:21  F-356  pass 3  torque 352 N.m  ok, R. Osei
+2026-10-07T11:23:32  F-237  pass 1  torque 301 N.m  within tolerance, S. Novak
+2026-10-07T11:23:38  F-356  pass 3  torque 320 N.m  ok, M. Tran
+2026-10-07T11:23:48  F-219  pass 3  torque 341 N.m  ok, S. Novak
+2026-10-07T11:23:56  F-361  pass 2  torque 317 N.m  ok, R. Osei
+2026-10-07T11:24:02  F-418  pass 1  torque 418 N.m  ok, S. Novak
+2026-10-07T11:24:08  F-129  pass 3  torque 413 N.m  ok, J. Alder
+2026-10-07T11:24:16  F-112  pass 3  torque 412 N.m  ok, M. Tran
+2026-10-07T11:24:25  F-107  pass 1  torque 406 N.m  within tolerance, R. Osei
+2026-10-07T11:24:34  F-237  pass 2  torque 404 N.m  ok, S. Novak
+2026-10-07T11:24:39  F-238  pass 3  torque 328 N.m  ok, M. Tran
+2026-10-07T11:24:44  F-131  pass 2  torque 335 N.m  ok, S. Novak
+2026-10-07T11:24:50  F-182  pass 1  torque 426 N.m  ok, J. Alder
+2026-10-07T11:24:59  F-386  pass 3  torque 341 N.m  within tolerance, M. Tran
+2026-10-07T11:25:06  F-247  pass 3  torque 405 N.m  within tolerance, S. Novak
+2026-10-07T11:25:14  F-300  pass 3  torque 338 N.m  ok, S. Novak
+2026-10-07T11:25:20  F-147  pass 3  torque 302 N.m  ok, S. Novak
+2026-10-07T11:25:28  F-213  pass 1  torque 367 N.m  within tolerance, M. Tran
+2026-10-07T11:25:35  F-209  pass 3  torque 314 N.m  ok, S. Novak
+2026-10-07T11:25:44  F-261  pass 3  torque 410 N.m  ok, J. Alder
+2026-10-07T11:25:49  F-378  pass 3  torque 322 N.m  ok, J. Alder
+2026-10-07T11:25:58  F-136  pass 3  torque 413 N.m  ok, S. Novak
+2026-10-07T11:26:06  F-303  pass 3  torque 356 N.m  ok, J. Alder
+2026-10-07T11:26:13  F-150  pass 1  torque 371 N.m  ok, S. Novak
+2026-10-07T11:26:21  F-208  pass 2  torque 421 N.m  ok, M. Tran
+2026-10-07T11:26:27  F-277  pass 1  torque 316 N.m  ok, J. Alder
+2026-10-07T11:26:36  F-179  pass 2  torque 415 N.m  within tolerance, R. Osei
+2026-10-07T11:26:44  F-394  pass 2  torque 428 N.m  ok, J. Alder
+2026-10-07T11:26:55  F-319  pass 2  torque 398 N.m  ok, M. Tran
+2026-10-07T11:27:01  F-138  pass 3  torque 308 N.m  ok, R. Osei
+2026-10-07T11:27:08  F-321  pass 2  torque 384 N.m  ok, R. Osei
+2026-10-07T11:27:15  F-275  pass 1  torque 365 N.m  ok, M. Tran
+2026-10-07T11:27:23  F-365  pass 1  torque 425 N.m  ok, M. Tran
+2026-10-07T11:27:34  F-141  pass 2  torque 313 N.m  ok, S. Novak
+2026-10-07T11:27:43  F-196  pass 3  torque 308 N.m  within tolerance, J. Alder
+2026-10-07T11:27:50  F-282  pass 1  torque 331 N.m  within tolerance, S. Novak
+2026-10-07T11:27:59  F-186  pass 1  torque 417 N.m  ok, S. Novak
+2026-10-07T11:28:09  F-311  pass 2  torque 384 N.m  ok, J. Alder
+2026-10-07T11:28:20  F-249  pass 1  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T11:28:26  F-170  pass 1  torque 380 N.m  within tolerance, M. Tran
+2026-10-07T11:28:32  F-162  pass 3  torque 345 N.m  ok, S. Novak
+2026-10-07T11:28:41  F-309  pass 1  torque 424 N.m  within tolerance, M. Tran
+2026-10-07T11:28:51  F-364  pass 3  torque 424 N.m  ok, M. Tran
+2026-10-07T11:29:01  F-341  pass 2  torque 404 N.m  ok, S. Novak
+2026-10-07T11:29:09  F-209  pass 2  torque 401 N.m  ok, J. Alder
+2026-10-07T11:29:20  F-334  pass 2  torque 393 N.m  ok, R. Osei
+2026-10-07T11:29:25  F-112  pass 1  torque 355 N.m  within tolerance, S. Novak
+2026-10-07T11:29:31  F-216  pass 1  torque 314 N.m  within tolerance, R. Osei
+2026-10-07T11:29:41  F-292  pass 3  torque 389 N.m  ok, M. Tran
+2026-10-07T11:29:46  F-367  pass 2  torque 395 N.m  ok, J. Alder
+2026-10-07T11:29:54  F-316  pass 3  torque 316 N.m  within tolerance, S. Novak
+2026-10-07T11:30:04  F-179  pass 3  torque 402 N.m  within tolerance, S. Novak
+2026-10-07T11:30:13  F-353  pass 3  torque 426 N.m  within tolerance, R. Osei
+2026-10-07T11:30:20  F-372  pass 2  torque 399 N.m  ok, R. Osei
+2026-10-07T11:30:31  F-124  pass 1  torque 366 N.m  within tolerance, J. Alder
+2026-10-07T11:30:42  F-209  pass 2  torque 420 N.m  ok, J. Alder
+2026-10-07T11:30:49  F-150  pass 2  torque 334 N.m  ok, R. Osei
+2026-10-07T11:30:57  F-339  pass 1  torque 313 N.m  within tolerance, S. Novak
+2026-10-07T11:31:08  F-242  pass 1  torque 360 N.m  within tolerance, M. Tran
+2026-10-07T11:31:18  F-248  pass 2  torque 345 N.m  ok, M. Tran
+2026-10-07T11:31:26  F-279  pass 2  torque 328 N.m  ok, S. Novak
+2026-10-07T11:31:36  F-294  pass 2  torque 351 N.m  ok, J. Alder
+2026-10-07T11:31:45  F-158  pass 1  torque 305 N.m  ok, S. Novak
+2026-10-07T11:31:54  F-338  pass 2  torque 322 N.m  within tolerance, M. Tran
+2026-10-07T11:32:04  F-165  pass 1  torque 319 N.m  within tolerance, M. Tran
+2026-10-07T11:32:15  F-234  pass 3  torque 303 N.m  within tolerance, R. Osei
+2026-10-07T11:32:21  F-332  pass 3  torque 358 N.m  ok, J. Alder
+2026-10-07T11:32:26  F-247  pass 3  torque 426 N.m  ok, M. Tran
+2026-10-07T11:32:36  F-383  pass 2  torque 367 N.m  ok, S. Novak
+2026-10-07T11:32:43  F-391  pass 1  torque 423 N.m  within tolerance, R. Osei
+2026-10-07T11:32:48  F-250  pass 1  torque 384 N.m  within tolerance, J. Alder
+2026-10-07T11:32:53  F-389  pass 2  torque 322 N.m  ok, J. Alder
+2026-10-07T11:32:59  F-182  pass 2  torque 324 N.m  within tolerance, R. Osei
+2026-10-07T11:33:10  F-385  pass 2  torque 320 N.m  ok, R. Osei
+2026-10-07T11:33:17  F-414  pass 3  torque 387 N.m  within tolerance, S. Novak
+2026-10-07T11:33:27  F-276  pass 3  torque 300 N.m  within tolerance, M. Tran
+2026-10-07T11:33:37  F-388  pass 3  torque 367 N.m  ok, M. Tran
+2026-10-07T11:33:43  F-333  pass 3  torque 309 N.m  ok, R. Osei
+2026-10-07T11:33:54  F-308  pass 1  torque 393 N.m  within tolerance, M. Tran
+2026-10-07T11:34:02  F-162  pass 3  torque 380 N.m  ok, M. Tran
+2026-10-07T11:34:11  F-348  pass 2  torque 418 N.m  ok, S. Novak
+2026-10-07T11:34:17  F-384  pass 1  torque 330 N.m  ok, M. Tran
+2026-10-07T11:34:27  F-167  pass 1  torque 331 N.m  ok, J. Alder
+2026-10-07T11:34:36  F-152  pass 2  torque 310 N.m  within tolerance, R. Osei
+2026-10-07T11:34:45  F-111  pass 2  torque 394 N.m  ok, J. Alder
+2026-10-07T11:34:55  F-169  pass 1  torque 424 N.m  ok, S. Novak
+2026-10-07T11:35:04  F-365  pass 2  torque 309 N.m  ok, J. Alder
+2026-10-07T11:35:12  F-417  pass 1  torque 355 N.m  ok, R. Osei
+2026-10-07T11:35:20  F-369  pass 1  torque 371 N.m  within tolerance, S. Novak
+2026-10-07T11:35:28  F-254  pass 2  torque 371 N.m  ok, J. Alder
+2026-10-07T11:35:34  F-182  pass 2  torque 353 N.m  ok, J. Alder
+2026-10-07T11:35:42  F-408  pass 1  torque 347 N.m  ok, J. Alder
+2026-10-07T11:35:48  F-300  pass 3  torque 428 N.m  ok, S. Novak
+2026-10-07T11:35:57  F-386  pass 2  torque 358 N.m  within tolerance, R. Osei
+2026-10-07T11:36:04  F-278  pass 1  torque 352 N.m  within tolerance, S. Novak
+2026-10-07T11:36:13  F-222  pass 2  torque 347 N.m  within tolerance, R. Osei
+2026-10-07T11:36:23  F-181  pass 2  torque 355 N.m  ok, J. Alder
+2026-10-07T11:36:28  F-147  pass 2  torque 368 N.m  within tolerance, S. Novak
+2026-10-07T11:36:38  F-401  pass 3  torque 360 N.m  ok, M. Tran
+2026-10-07T11:36:47  F-199  pass 3  torque 390 N.m  within tolerance, M. Tran
+2026-10-07T11:36:58  F-352  pass 1  torque 366 N.m  ok, J. Alder
+2026-10-07T11:37:09  F-368  pass 2  torque 342 N.m  ok, S. Novak
+2026-10-07T11:37:19  F-122  pass 1  torque 358 N.m  ok, J. Alder
+2026-10-07T11:37:24  F-272  pass 1  torque 424 N.m  within tolerance, R. Osei
+2026-10-07T11:37:32  F-163  pass 2  torque 390 N.m  ok, R. Osei
+2026-10-07T11:37:41  F-401  pass 1  torque 313 N.m  within tolerance, M. Tran
+2026-10-07T11:37:49  F-177  pass 1  torque 399 N.m  ok, S. Novak
+2026-10-07T11:37:56  F-174  pass 3  torque 345 N.m  ok, R. Osei
+2026-10-07T11:38:03  F-101  pass 2  torque 336 N.m  within tolerance, R. Osei
+2026-10-07T11:38:11  F-218  pass 1  torque 306 N.m  ok, M. Tran
+2026-10-07T11:38:19  F-199  pass 2  torque 394 N.m  ok, S. Novak
+2026-10-07T11:38:28  F-352  pass 1  torque 356 N.m  within tolerance, J. Alder
+2026-10-07T11:38:34  F-291  pass 3  torque 383 N.m  ok, M. Tran
+2026-10-07T11:38:39  F-227  pass 1  torque 404 N.m  ok, M. Tran
+2026-10-07T11:38:45  F-336  pass 1  torque 407 N.m  within tolerance, M. Tran
+2026-10-07T11:38:54  F-111  pass 3  torque 300 N.m  ok, R. Osei
+2026-10-07T11:39:00  F-232  pass 1  torque 388 N.m  within tolerance, M. Tran
+2026-10-07T11:39:05  F-324  pass 3  torque 424 N.m  ok, J. Alder
+2026-10-07T11:39:14  F-241  pass 1  torque 306 N.m  within tolerance, J. Alder
+2026-10-07T11:39:20  F-413  pass 1  torque 410 N.m  ok, S. Novak
+2026-10-07T11:39:25  F-411  pass 2  torque 371 N.m  within tolerance, R. Osei
+2026-10-07T11:39:34  F-266  pass 3  torque 316 N.m  ok, R. Osei
+2026-10-07T11:39:43  F-322  pass 2  torque 419 N.m  ok, J. Alder
+2026-10-07T11:39:51  F-392  pass 1  torque 399 N.m  within tolerance, S. Novak
+2026-10-07T11:40:02  F-218  pass 2  torque 415 N.m  within tolerance, R. Osei
+2026-10-07T11:40:08  F-354  pass 1  torque 400 N.m  ok, R. Osei
+2026-10-07T11:40:19  F-224  pass 3  torque 342 N.m  ok, R. Osei
+2026-10-07T11:40:27  F-303  pass 2  torque 345 N.m  ok, S. Novak
+2026-10-07T11:40:33  F-387  pass 3  torque 349 N.m  within tolerance, M. Tran
+2026-10-07T11:40:42  F-382  pass 2  torque 325 N.m  ok, M. Tran
+2026-10-07T11:40:53  F-229  pass 1  torque 311 N.m  ok, R. Osei
+2026-10-07T11:40:58  F-297  pass 3  torque 366 N.m  ok, S. Novak
+2026-10-07T11:41:08  F-365  pass 3  torque 387 N.m  ok, J. Alder
+2026-10-07T11:41:17  F-123  pass 3  torque 317 N.m  ok, R. Osei
+2026-10-07T11:41:23  F-295  pass 3  torque 408 N.m  ok, S. Novak
+2026-10-07T11:41:28  F-163  pass 2  torque 392 N.m  ok, S. Novak
+2026-10-07T11:41:36  F-275  pass 2  torque 312 N.m  within tolerance, R. Osei
+2026-10-07T11:41:47  F-307  pass 1  torque 344 N.m  ok, R. Osei
+2026-10-07T11:41:54  F-201  pass 2  torque 419 N.m  ok, M. Tran
+2026-10-07T11:42:04  F-322  pass 2  torque 386 N.m  within tolerance, M. Tran
+2026-10-07T11:42:15  F-356  pass 1  torque 317 N.m  within tolerance, M. Tran
+2026-10-07T11:42:26  F-394  pass 3  torque 358 N.m  ok, J. Alder
+2026-10-07T11:42:36  F-346  pass 3  torque 418 N.m  ok, R. Osei
+2026-10-07T11:42:45  F-120  pass 1  torque 375 N.m  ok, M. Tran
+2026-10-07T11:42:54  F-230  pass 3  torque 347 N.m  ok, J. Alder
+2026-10-07T11:43:04  F-332  pass 1  torque 393 N.m  within tolerance, S. Novak
+2026-10-07T11:43:13  F-240  pass 3  torque 318 N.m  ok, J. Alder
+2026-10-07T11:43:19  F-258  pass 3  torque 426 N.m  ok, S. Novak
+2026-10-07T11:43:26  F-257  pass 2  torque 319 N.m  ok, J. Alder
+2026-10-07T11:43:37  F-112  pass 2  torque 391 N.m  ok, M. Tran
+2026-10-07T11:43:42  F-152  pass 1  torque 336 N.m  ok, J. Alder
+2026-10-07T11:43:49  F-276  pass 2  torque 307 N.m  within tolerance, J. Alder
+2026-10-07T11:44:00  F-158  pass 3  torque 350 N.m  ok, J. Alder
+2026-10-07T11:44:10  F-299  pass 1  torque 423 N.m  within tolerance, M. Tran
+2026-10-07T11:44:16  F-124  pass 2  torque 377 N.m  ok, M. Tran
+2026-10-07T11:44:23  F-151  pass 3  torque 349 N.m  ok, R. Osei
+2026-10-07T11:44:28  F-349  pass 2  torque 364 N.m  within tolerance, S. Novak
+2026-10-07T11:44:38  F-306  pass 3  torque 410 N.m  ok, J. Alder
+2026-10-07T11:44:43  F-348  pass 1  torque 395 N.m  within tolerance, S. Novak
+2026-10-07T11:44:51  F-399  pass 2  torque 360 N.m  ok, J. Alder
+2026-10-07T11:45:00  F-338  pass 3  torque 413 N.m  ok, S. Novak
+2026-10-07T11:45:06  F-212  pass 3  torque 313 N.m  ok, S. Novak
+2026-10-07T11:45:12  F-205  pass 3  torque 425 N.m  within tolerance, M. Tran
+2026-10-07T11:45:23  F-217  pass 1  torque 340 N.m  ok, R. Osei
+2026-10-07T11:45:30  F-362  pass 2  torque 318 N.m  within tolerance, R. Osei
+2026-10-07T11:45:37  F-293  pass 3  torque 414 N.m  within tolerance, S. Novak
+2026-10-07T11:45:48  F-275  pass 1  torque 303 N.m  within tolerance, R. Osei
+2026-10-07T11:45:54  F-262  pass 2  torque 387 N.m  within tolerance, R. Osei
+2026-10-07T11:46:05  F-133  pass 2  torque 359 N.m  within tolerance, S. Novak
+2026-10-07T11:46:13  F-304  pass 3  torque 346 N.m  within tolerance, J. Alder
+2026-10-07T11:46:24  F-348  pass 3  torque 308 N.m  ok, R. Osei
+2026-10-07T11:46:29  F-203  pass 3  torque 408 N.m  within tolerance, S. Novak
+2026-10-07T11:46:37  F-349  pass 3  torque 401 N.m  ok, S. Novak
+2026-10-07T11:46:44  F-390  pass 1  torque 342 N.m  within tolerance, R. Osei
+2026-10-07T11:46:53  F-413  pass 3  torque 312 N.m  ok, M. Tran
+2026-10-07T11:47:01  F-408  pass 3  torque 388 N.m  ok, R. Osei
+2026-10-07T11:47:10  F-191  pass 2  torque 387 N.m  within tolerance, M. Tran
+2026-10-07T11:47:19  F-168  pass 2  torque 401 N.m  within tolerance, R. Osei
+2026-10-07T11:47:27  F-225  pass 1  torque 316 N.m  ok, J. Alder
+2026-10-07T11:47:36  F-188  pass 2  torque 303 N.m  ok, M. Tran
+2026-10-07T11:47:41  F-156  pass 3  torque 335 N.m  within tolerance, R. Osei
+2026-10-07T11:47:48  F-390  pass 1  torque 301 N.m  ok, R. Osei
+2026-10-07T11:47:55  F-148  pass 1  torque 404 N.m  ok, M. Tran
+2026-10-07T11:48:01  F-230  pass 1  torque 395 N.m  within tolerance, S. Novak
+2026-10-07T11:48:12  F-202  pass 2  torque 335 N.m  within tolerance, S. Novak
+2026-10-07T11:48:20  F-404  pass 2  torque 375 N.m  ok, J. Alder
+2026-10-07T11:48:26  F-200  pass 2  torque 350 N.m  ok, R. Osei
+2026-10-07T11:48:31  F-375  pass 3  torque 418 N.m  within tolerance, J. Alder
+2026-10-07T11:48:39  F-371  pass 2  torque 334 N.m  ok, S. Novak
+2026-10-07T11:48:46  F-350  pass 2  torque 340 N.m  ok, R. Osei
+2026-10-07T11:48:52  F-104  pass 3  torque 377 N.m  within tolerance, J. Alder
+2026-10-07T11:48:58  F-293  pass 1  torque 321 N.m  within tolerance, M. Tran
+2026-10-07T11:49:04  F-331  pass 3  torque 362 N.m  within tolerance, S. Novak
+2026-10-07T11:49:10  F-409  pass 1  torque 401 N.m  ok, J. Alder
+2026-10-07T11:49:19  F-269  pass 1  torque 372 N.m  ok, M. Tran
+2026-10-07T11:49:27  F-184  pass 2  torque 313 N.m  within tolerance, J. Alder
+2026-10-07T11:49:33  F-121  pass 1  torque 303 N.m  ok, R. Osei
+2026-10-07T11:49:38  F-182  pass 1  torque 386 N.m  ok, S. Novak
+2026-10-07T11:49:44  F-162  pass 1  torque 375 N.m  ok, R. Osei
+2026-10-07T11:49:51  F-316  pass 2  torque 345 N.m  within tolerance, R. Osei
+2026-10-07T11:49:56  F-291  pass 2  torque 418 N.m  ok, S. Novak
+2026-10-07T11:50:02  F-278  pass 3  torque 391 N.m  ok, S. Novak
+2026-10-07T11:50:11  F-235  pass 2  torque 383 N.m  within tolerance, J. Alder
+2026-10-07T11:50:17  F-390  pass 1  torque 353 N.m  ok, R. Osei
+2026-10-07T11:50:23  F-140  pass 3  torque 323 N.m  ok, J. Alder
+2026-10-07T11:50:30  F-317  pass 1  torque 301 N.m  within tolerance, R. Osei
+2026-10-07T11:50:38  F-226  pass 1  torque 335 N.m  ok, M. Tran
+2026-10-07T11:50:49  F-111  pass 2  torque 403 N.m  within tolerance, S. Novak
+2026-10-07T11:50:57  F-380  pass 1  torque 358 N.m  ok, M. Tran
+2026-10-07T11:51:04  F-280  pass 1  torque 430 N.m  ok, J. Alder
+2026-10-07T11:51:14  F-348  pass 2  torque 307 N.m  within tolerance, S. Novak
+2026-10-07T11:51:23  F-399  pass 1  torque 354 N.m  ok, R. Osei
+2026-10-07T11:51:29  F-390  pass 3  torque 345 N.m  ok, S. Novak
+2026-10-07T11:51:36  F-323  pass 3  torque 353 N.m  ok, J. Alder
+2026-10-07T11:51:41  F-292  pass 2  torque 300 N.m  ok, R. Osei
+2026-10-07T11:51:51  F-314  pass 3  torque 322 N.m  within tolerance, J. Alder
+2026-10-07T11:51:58  F-327  pass 2  torque 409 N.m  within tolerance, S. Novak
+2026-10-07T11:52:06  F-293  pass 1  torque 304 N.m  ok, S. Novak
+2026-10-07T11:52:12  F-250  pass 3  torque 421 N.m  ok, J. Alder
+2026-10-07T11:52:22  F-369  pass 3  torque 340 N.m  ok, M. Tran
+2026-10-07T11:52:33  F-392  pass 1  torque 409 N.m  ok, M. Tran
+2026-10-07T11:52:44  F-187  pass 2  torque 306 N.m  ok, M. Tran
+2026-10-07T11:52:53  F-121  pass 3  torque 379 N.m  within tolerance, R. Osei
+2026-10-07T11:53:02  F-172  pass 1  torque 407 N.m  within tolerance, M. Tran
+2026-10-07T11:53:13  F-200  pass 1  torque 419 N.m  ok, M. Tran
+2026-10-07T11:53:18  F-290  pass 1  torque 373 N.m  ok, M. Tran
+2026-10-07T11:53:29  F-298  pass 1  torque 370 N.m  ok, M. Tran
+2026-10-07T11:53:34  F-256  pass 1  torque 324 N.m  ok, S. Novak
+2026-10-07T11:53:41  F-168  pass 2  torque 327 N.m  ok, M. Tran
+2026-10-07T11:53:47  F-104  pass 2  torque 309 N.m  ok, R. Osei
+2026-10-07T11:53:54  F-309  pass 3  torque 403 N.m  ok, R. Osei
+2026-10-07T11:54:04  F-278  pass 2  torque 316 N.m  ok, J. Alder
+2026-10-07T11:54:15  F-266  pass 2  torque 359 N.m  ok, J. Alder
+2026-10-07T11:54:20  F-182  pass 2  torque 400 N.m  ok, J. Alder
+2026-10-07T11:54:29  F-204  pass 1  torque 312 N.m  ok, M. Tran
+2026-10-07T11:54:34  F-406  pass 2  torque 344 N.m  ok, M. Tran
+2026-10-07T11:54:41  F-309  pass 2  torque 361 N.m  within tolerance, S. Novak
+2026-10-07T11:54:50  F-196  pass 1  torque 363 N.m  within tolerance, J. Alder
+2026-10-07T11:54:55  F-287  pass 3  torque 411 N.m  ok, S. Novak
+2026-10-07T11:55:06  F-400  pass 1  torque 378 N.m  ok, R. Osei
+2026-10-07T11:55:11  F-269  pass 3  torque 396 N.m  within tolerance, M. Tran
+2026-10-07T11:55:21  F-130  pass 3  torque 409 N.m  ok, M. Tran
+2026-10-07T11:55:29  F-228  pass 3  torque 370 N.m  ok, R. Osei
+2026-10-07T11:55:39  F-197  pass 3  torque 418 N.m  ok, M. Tran
+2026-10-07T11:55:46  F-331  pass 3  torque 319 N.m  within tolerance, J. Alder
+2026-10-07T11:55:55  F-377  pass 3  torque 377 N.m  ok, S. Novak
+2026-10-07T11:56:01  F-265  pass 2  torque 314 N.m  ok, M. Tran
+2026-10-07T11:56:06  F-118  pass 2  torque 382 N.m  ok, S. Novak
+2026-10-07T11:56:17  F-132  pass 1  torque 317 N.m  ok, J. Alder
+2026-10-07T11:56:28  F-162  pass 3  torque 390 N.m  ok, R. Osei
+2026-10-07T11:56:34  F-182  pass 1  torque 401 N.m  ok, J. Alder
+2026-10-07T11:56:45  F-367  pass 2  torque 340 N.m  within tolerance, M. Tran
+2026-10-07T11:56:53  F-344  pass 3  torque 419 N.m  ok, M. Tran
+2026-10-07T11:56:58  F-168  pass 1  torque 379 N.m  within tolerance, J. Alder
+2026-10-07T11:57:09  F-160  pass 2  torque 345 N.m  ok, S. Novak
+2026-10-07T11:57:17  F-275  pass 3  torque 359 N.m  ok, S. Novak
+2026-10-07T11:57:27  F-175  pass 1  torque 410 N.m  ok, S. Novak
+2026-10-07T11:57:35  F-316  pass 2  torque 422 N.m  ok, S. Novak
+2026-10-07T11:57:43  F-302  pass 3  torque 337 N.m  ok, J. Alder
+2026-10-07T11:57:48  F-385  pass 2  torque 322 N.m  ok, M. Tran
+2026-10-07T11:57:55  F-357  pass 1  torque 390 N.m  ok, J. Alder
+2026-10-07T11:58:02  F-355  pass 3  torque 422 N.m  within tolerance, R. Osei
+2026-10-07T11:58:08  F-157  pass 1  torque 335 N.m  ok, S. Novak
+2026-10-07T11:58:18  F-106  pass 3  torque 414 N.m  ok, M. Tran
+2026-10-07T11:58:25  F-278  pass 1  torque 326 N.m  ok, J. Alder
+2026-10-07T11:58:32  F-255  pass 3  torque 324 N.m  within tolerance, J. Alder
+2026-10-07T11:58:43  F-389  pass 1  torque 397 N.m  within tolerance, R. Osei
+2026-10-07T11:58:52  F-219  pass 3  torque 331 N.m  ok, S. Novak
+2026-10-07T11:59:01  F-228  pass 3  torque 350 N.m  ok, M. Tran
+2026-10-07T11:59:10  F-297  pass 3  torque 364 N.m  within tolerance, R. Osei
+2026-10-07T11:59:15  F-168  pass 3  torque 300 N.m  within tolerance, J. Alder
+2026-10-07T11:59:25  F-192  pass 3  torque 424 N.m  ok, J. Alder
+2026-10-07T11:59:34  F-153  pass 2  torque 372 N.m  within tolerance, S. Novak
+2026-10-07T11:59:44  F-365  pass 3  torque 363 N.m  ok, S. Novak
+2026-10-07T11:59:52  F-132  pass 2  torque 410 N.m  ok, J. Alder
+2026-10-07T12:00:01  F-133  pass 3  torque 401 N.m  ok, M. Tran
+2026-10-07T12:00:09  F-267  pass 1  torque 334 N.m  ok, M. Tran
+2026-10-07T12:00:14  F-203  pass 2  torque 309 N.m  ok, M. Tran
+2026-10-07T12:00:23  F-205  pass 3  torque 410 N.m  ok, R. Osei
+2026-10-07T12:00:30  F-289  pass 3  torque 328 N.m  ok, S. Novak
+2026-10-07T12:00:35  F-215  pass 3  torque 310 N.m  ok, J. Alder
+2026-10-07T12:00:44  F-166  pass 2  torque 411 N.m  within tolerance, R. Osei
+2026-10-07T12:00:52  F-168  pass 3  torque 372 N.m  ok, S. Novak
+2026-10-07T12:00:58  F-285  pass 2  torque 339 N.m  ok, R. Osei
+2026-10-07T12:01:07  F-246  pass 1  torque 318 N.m  ok, S. Novak
+2026-10-07T12:01:18  F-317  pass 3  torque 333 N.m  ok, J. Alder
+2026-10-07T12:01:26  F-164  pass 3  torque 321 N.m  ok, R. Osei
+2026-10-07T12:01:32  F-405  pass 1  torque 415 N.m  within tolerance, S. Novak
+2026-10-07T12:01:38  F-207  pass 3  torque 305 N.m  ok, S. Novak
+2026-10-07T12:01:43  F-284  pass 2  torque 430 N.m  ok, J. Alder
+2026-10-07T12:01:50  F-313  pass 1  torque 303 N.m  ok, M. Tran
+2026-10-07T12:02:00  F-296  pass 2  torque 400 N.m  within tolerance, S. Novak
+2026-10-07T12:02:05  F-254  pass 1  torque 391 N.m  within tolerance, M. Tran
+2026-10-07T12:02:16  F-319  pass 2  torque 333 N.m  ok, M. Tran
+2026-10-07T12:02:26  F-384  pass 2  torque 396 N.m  within tolerance, J. Alder
+2026-10-07T12:02:33  F-323  pass 3  torque 396 N.m  ok, S. Novak
+2026-10-07T12:02:41  F-387  pass 3  torque 312 N.m  ok, R. Osei
+2026-10-07T12:02:50  F-290  pass 3  torque 401 N.m  ok, R. Osei
+2026-10-07T12:03:01  F-121  pass 3  torque 361 N.m  ok, S. Novak
+2026-10-07T12:03:06  F-312  pass 2  torque 301 N.m  within tolerance, M. Tran
+2026-10-07T12:03:12  F-336  pass 1  torque 397 N.m  within tolerance, J. Alder
+2026-10-07T12:03:18  F-121  pass 3  torque 407 N.m  within tolerance, J. Alder
+2026-10-07T12:03:28  F-139  pass 1  torque 392 N.m  ok, J. Alder
+2026-10-07T12:03:34  F-133  pass 3  torque 357 N.m  ok, R. Osei
+2026-10-07T12:03:41  F-283  pass 2  torque 342 N.m  ok, S. Novak
+2026-10-07T12:03:50  F-235  pass 3  torque 315 N.m  ok, R. Osei
+2026-10-07T12:03:59  F-353  pass 2  torque 381 N.m  ok, M. Tran
+2026-10-07T12:04:04  F-272  pass 3  torque 423 N.m  ok, M. Tran
+2026-10-07T12:04:13  F-322  pass 3  torque 415 N.m  ok, R. Osei
+2026-10-07T12:04:19  F-345  pass 1  torque 373 N.m  ok, S. Novak
+2026-10-07T12:04:25  F-387  pass 1  torque 429 N.m  ok, R. Osei
+2026-10-07T12:04:31  F-397  pass 3  torque 317 N.m  ok, S. Novak
+2026-10-07T12:04:41  F-164  pass 3  torque 307 N.m  within tolerance, M. Tran
+2026-10-07T12:04:48  F-220  pass 2  torque 345 N.m  within tolerance, J. Alder
+2026-10-07T12:04:54  F-195  pass 3  torque 410 N.m  ok, M. Tran
+2026-10-07T12:05:05  F-318  pass 3  torque 398 N.m  within tolerance, S. Novak
+2026-10-07T12:05:16  F-373  pass 3  torque 337 N.m  ok, S. Novak
+2026-10-07T12:05:22  F-334  pass 2  torque 423 N.m  within tolerance, M. Tran
+2026-10-07T12:05:27  F-278  pass 2  torque 407 N.m  within tolerance, S. Novak
+2026-10-07T12:05:38  F-220  pass 2  torque 404 N.m  within tolerance, R. Osei
+2026-10-07T12:05:47  F-402  pass 1  torque 358 N.m  within tolerance, R. Osei
+2026-10-07T12:05:53  F-268  pass 2  torque 318 N.m  within tolerance, J. Alder
+2026-10-07T12:06:02  F-398  pass 2  torque 343 N.m  ok, M. Tran
+2026-10-07T12:06:12  F-382  pass 2  torque 314 N.m  ok, R. Osei
+2026-10-07T12:06:23  F-233  pass 1  torque 325 N.m  ok, S. Novak
+2026-10-07T12:06:31  F-183  pass 1  torque 309 N.m  within tolerance, J. Alder
+2026-10-07T12:06:36  F-288  pass 1  torque 359 N.m  ok, S. Novak
+2026-10-07T12:06:41  F-387  pass 1  torque 371 N.m  ok, M. Tran
+2026-10-07T12:06:49  F-338  pass 1  torque 322 N.m  ok, M. Tran
+2026-10-07T12:06:55  F-332  pass 3  torque 329 N.m  ok, S. Novak
+2026-10-07T12:07:03  F-159  pass 3  torque 366 N.m  ok, S. Novak
+2026-10-07T12:07:12  F-250  pass 1  torque 304 N.m  ok, R. Osei
+2026-10-07T12:07:19  F-358  pass 2  torque 409 N.m  within tolerance, J. Alder
+2026-10-07T12:07:30  F-133  pass 1  torque 358 N.m  ok, S. Novak
+2026-10-07T12:07:36  F-241  pass 1  torque 329 N.m  within tolerance, J. Alder
+2026-10-07T12:07:42  F-176  pass 1  torque 355 N.m  ok, M. Tran
+2026-10-07T12:07:53  F-358  pass 2  torque 416 N.m  ok, J. Alder
+2026-10-07T12:07:59  F-293  pass 1  torque 397 N.m  within tolerance, J. Alder
+2026-10-07T12:08:06  F-312  pass 3  torque 320 N.m  within tolerance, J. Alder
+2026-10-07T12:08:12  F-359  pass 2  torque 307 N.m  within tolerance, M. Tran
+2026-10-07T12:08:20  F-102  pass 3  torque 339 N.m  ok, S. Novak
+2026-10-07T12:08:26  F-196  pass 2  torque 332 N.m  within tolerance, M. Tran
+2026-10-07T12:08:34  F-314  pass 3  torque 345 N.m  ok, R. Osei
+2026-10-07T12:08:43  F-222  pass 3  torque 414 N.m  ok, S. Novak
+2026-10-07T12:08:50  F-174  pass 2  torque 419 N.m  ok, S. Novak
+2026-10-07T12:09:00  F-391  pass 2  torque 394 N.m  within tolerance, R. Osei
+2026-10-07T12:09:07  F-387  pass 1  torque 418 N.m  ok, J. Alder
+2026-10-07T12:09:13  F-414  pass 3  torque 326 N.m  ok, R. Osei
+2026-10-07T12:09:19  F-144  pass 1  torque 385 N.m  within tolerance, J. Alder
+2026-10-07T12:09:25  F-243  pass 2  torque 392 N.m  within tolerance, S. Novak
+2026-10-07T12:09:36  F-221  pass 1  torque 336 N.m  ok, M. Tran
+2026-10-07T12:09:45  F-333  pass 3  torque 385 N.m  ok, J. Alder
+2026-10-07T12:09:55  F-412  pass 1  torque 306 N.m  within tolerance, J. Alder
+2026-10-07T12:10:03  F-243  pass 1  torque 349 N.m  ok, R. Osei
+2026-10-07T12:10:08  F-272  pass 1  torque 303 N.m  within tolerance, S. Novak
+2026-10-07T12:10:18  F-265  pass 3  torque 402 N.m  within tolerance, M. Tran
+2026-10-07T12:10:25  F-139  pass 3  torque 430 N.m  ok, J. Alder
+2026-10-07T12:10:35  F-256  pass 2  torque 311 N.m  within tolerance, R. Osei
+2026-10-07T12:10:40  F-243  pass 1  torque 322 N.m  within tolerance, R. Osei
+2026-10-07T12:10:47  F-265  pass 1  torque 416 N.m  ok, M. Tran
+2026-10-07T12:10:55  F-192  pass 3  torque 420 N.m  within tolerance, M. Tran
+2026-10-07T12:11:02  F-162  pass 3  torque 306 N.m  within tolerance, R. Osei
+2026-10-07T12:11:09  F-167  pass 3  torque 357 N.m  ok, R. Osei
+2026-10-07T12:11:19  F-259  pass 2  torque 331 N.m  within tolerance, S. Novak
+2026-10-07T12:11:28  F-290  pass 3  torque 314 N.m  ok, S. Novak
+2026-10-07T12:11:34  F-254  pass 3  torque 378 N.m  ok, J. Alder
+2026-10-07T12:11:39  F-365  pass 3  torque 325 N.m  within tolerance, R. Osei
+2026-10-07T12:11:47  F-415  pass 2  torque 329 N.m  ok, M. Tran
+2026-10-07T12:11:58  F-334  pass 1  torque 401 N.m  ok, S. Novak
+2026-10-07T12:12:03  F-297  pass 2  torque 422 N.m  ok, R. Osei
+2026-10-07T12:12:09  F-414  pass 1  torque 367 N.m  ok, R. Osei
+2026-10-07T12:12:19  F-220  pass 1  torque 357 N.m  ok, S. Novak
+2026-10-07T12:12:26  F-301  pass 3  torque 345 N.m  within tolerance, R. Osei
+2026-10-07T12:12:36  F-267  pass 1  torque 323 N.m  ok, J. Alder
+2026-10-07T12:12:41  F-204  pass 1  torque 401 N.m  ok, S. Novak
+2026-10-07T12:12:51  F-283  pass 3  torque 340 N.m  ok, R. Osei
+2026-10-07T12:13:02  F-353  pass 1  torque 372 N.m  ok, S. Novak
+2026-10-07T12:13:11  F-317  pass 1  torque 378 N.m  within tolerance, J. Alder
+2026-10-07T12:13:20  F-290  pass 3  torque 315 N.m  ok, S. Novak
+2026-10-07T12:13:25  F-411  pass 2  torque 335 N.m  ok, M. Tran
+2026-10-07T12:13:34  F-244  pass 2  torque 377 N.m  ok, J. Alder
+2026-10-07T12:13:44  F-294  pass 2  torque 403 N.m  ok, R. Osei
+2026-10-07T12:13:52  F-263  pass 2  torque 345 N.m  ok, J. Alder
+2026-10-07T12:14:03  F-147  pass 3  torque 425 N.m  ok, S. Novak
+2026-10-07T12:14:10  F-303  pass 3  torque 353 N.m  within tolerance, M. Tran
+2026-10-07T12:14:15  F-301  pass 3  torque 331 N.m  ok, R. Osei
+2026-10-07T12:14:24  F-325  pass 2  torque 406 N.m  ok, S. Novak
+2026-10-07T12:14:33  F-193  pass 3  torque 423 N.m  ok, M. Tran
+2026-10-07T12:14:41  F-215  pass 3  torque 308 N.m  ok, R. Osei
+2026-10-07T12:14:52  F-300  pass 3  torque 368 N.m  ok, R. Osei
+2026-10-07T12:15:01  F-368  pass 1  torque 423 N.m  ok, J. Alder
+2026-10-07T12:15:10  F-306  pass 3  torque 345 N.m  ok, R. Osei
+2026-10-07T12:15:18  F-332  pass 1  torque 331 N.m  ok, S. Novak
+2026-10-07T12:15:23  F-286  pass 2  torque 319 N.m  ok, M. Tran
+2026-10-07T12:15:28  F-183  pass 3  torque 370 N.m  ok, R. Osei
+2026-10-07T12:15:37  F-123  pass 1  torque 377 N.m  within tolerance, M. Tran
+2026-10-07T12:15:42  F-313  pass 1  torque 304 N.m  ok, S. Novak
+2026-10-07T12:15:49  F-144  pass 1  torque 314 N.m  ok, S. Novak
+2026-10-07T12:16:00  F-144  pass 3  torque 330 N.m  within tolerance, J. Alder
+2026-10-07T12:16:07  F-143  pass 2  torque 404 N.m  within tolerance, S. Novak
+2026-10-07T12:16:12  F-237  pass 2  torque 395 N.m  ok, M. Tran
+2026-10-07T12:16:22  F-178  pass 1  torque 393 N.m  ok, M. Tran
+2026-10-07T12:16:27  F-228  pass 1  torque 367 N.m  ok, M. Tran
+2026-10-07T12:16:34  F-336  pass 3  torque 428 N.m  ok, M. Tran
+2026-10-07T12:16:41  F-107  pass 2  torque 305 N.m  within tolerance, M. Tran
+2026-10-07T12:16:49  F-137  pass 1  torque 307 N.m  ok, R. Osei
+2026-10-07T12:16:57  F-140  pass 3  torque 319 N.m  within tolerance, S. Novak
+2026-10-07T12:17:02  F-384  pass 3  torque 328 N.m  ok, M. Tran
+2026-10-07T12:17:13  F-259  pass 2  torque 313 N.m  ok, M. Tran
+2026-10-07T12:17:23  F-107  pass 2  torque 384 N.m  ok, R. Osei
+2026-10-07T12:17:29  F-160  pass 3  torque 428 N.m  within tolerance, S. Novak
+2026-10-07T12:17:35  F-249  pass 3  torque 405 N.m  within tolerance, R. Osei
+2026-10-07T12:17:46  F-202  pass 1  torque 414 N.m  within tolerance, M. Tran
+2026-10-07T12:17:57  F-162  pass 2  torque 430 N.m  ok, M. Tran
+2026-10-07T12:18:05  F-160  pass 2  torque 359 N.m  within tolerance, R. Osei
+2026-10-07T12:18:11  F-189  pass 2  torque 345 N.m  within tolerance, R. Osei
+2026-10-07T12:18:22  F-327  pass 1  torque 366 N.m  ok, M. Tran
+2026-10-07T12:18:27  F-194  pass 1  torque 423 N.m  ok, S. Novak
+2026-10-07T12:18:37  F-176  pass 3  torque 398 N.m  within tolerance, R. Osei
+2026-10-07T12:18:44  F-215  pass 1  torque 419 N.m  ok, S. Novak
+2026-10-07T12:18:54  F-335  pass 1  torque 324 N.m  within tolerance, M. Tran
+2026-10-07T12:18:59  F-331  pass 1  torque 322 N.m  ok, J. Alder
+2026-10-07T12:19:09  F-222  pass 1  torque 421 N.m  ok, M. Tran
+2026-10-07T12:19:19  F-114  RETORQUE  torque 396 N.m  after 24 h
+2026-10-07T12:19:28  F-278  pass 3  torque 413 N.m  ok, M. Tran
+2026-10-07T12:19:38  F-118  pass 1  torque 374 N.m  ok, J. Alder
+2026-10-07T12:19:44  F-188  pass 2  torque 339 N.m  ok, M. Tran
+2026-10-07T12:19:52  F-340  pass 1  torque 316 N.m  ok, S. Novak
+2026-10-07T12:20:02  F-398  pass 3  torque 329 N.m  ok, S. Novak
+2026-10-07T12:20:11  F-375  pass 3  torque 421 N.m  ok, R. Osei
+2026-10-07T12:20:19  F-395  pass 2  torque 332 N.m  ok, S. Novak
+2026-10-07T12:20:28  F-393  pass 3  torque 301 N.m  ok, S. Novak
+2026-10-07T12:20:34  F-354  pass 2  torque 338 N.m  ok, M. Tran
+2026-10-07T12:20:42  F-178  pass 2  torque 326 N.m  ok, J. Alder
+2026-10-07T12:20:51  F-192  pass 3  torque 379 N.m  ok, J. Alder
+2026-10-07T12:21:01  F-379  pass 2  torque 370 N.m  ok, S. Novak
+2026-10-07T12:21:07  F-412  pass 3  torque 404 N.m  within tolerance, M. Tran
+2026-10-07T12:21:18  F-251  pass 3  torque 363 N.m  ok, S. Novak
+2026-10-07T12:21:25  F-412  pass 3  torque 420 N.m  ok, J. Alder
+2026-10-07T12:21:33  F-153  pass 2  torque 405 N.m  within tolerance, M. Tran
+2026-10-07T12:21:43  F-133  pass 1  torque 366 N.m  within tolerance, S. Novak
+2026-10-07T12:21:48  F-284  pass 3  torque 375 N.m  ok, M. Tran
+2026-10-07T12:21:54  F-399  pass 1  torque 329 N.m  ok, S. Novak
+2026-10-07T12:22:03  F-357  pass 1  torque 336 N.m  ok, S. Novak
+2026-10-07T12:22:10  F-342  pass 2  torque 414 N.m  within tolerance, M. Tran
+2026-10-07T12:22:19  F-291  pass 1  torque 411 N.m  within tolerance, J. Alder
+2026-10-07T12:22:26  F-209  pass 2  torque 323 N.m  ok, M. Tran
+2026-10-07T12:22:33  F-379  pass 1  torque 394 N.m  ok, S. Novak
+2026-10-07T12:22:42  F-414  pass 1  torque 342 N.m  within tolerance, M. Tran
+2026-10-07T12:22:52  F-298  pass 1  torque 401 N.m  ok, M. Tran
+2026-10-07T12:22:58  F-296  pass 2  torque 408 N.m  within tolerance, R. Osei
+2026-10-07T12:23:06  F-315  pass 1  torque 364 N.m  within tolerance, R. Osei
+2026-10-07T12:23:11  F-367  pass 1  torque 386 N.m  ok, J. Alder
+2026-10-07T12:23:18  F-354  pass 3  torque 425 N.m  ok, J. Alder
+2026-10-07T12:23:29  F-299  pass 3  torque 416 N.m  ok, M. Tran
+2026-10-07T12:23:40  F-276  pass 1  torque 354 N.m  within tolerance, M. Tran
+2026-10-07T12:23:50  F-344  pass 2  torque 422 N.m  within tolerance, R. Osei
+2026-10-07T12:23:56  F-218  pass 1  torque 364 N.m  ok, S. Novak
+2026-10-07T12:24:05  F-366  pass 3  torque 343 N.m  within tolerance, R. Osei
+2026-10-07T12:24:13  F-187  pass 2  torque 321 N.m  ok, M. Tran
+2026-10-07T12:24:22  F-320  pass 1  torque 418 N.m  within tolerance, J. Alder
+2026-10-07T12:24:29  F-277  pass 3  torque 357 N.m  ok, R. Osei
+2026-10-07T12:24:40  F-207  pass 2  torque 312 N.m  ok, R. Osei
+2026-10-07T12:24:46  F-208  pass 1  torque 349 N.m  ok, S. Novak
+2026-10-07T12:24:53  F-359  pass 1  torque 382 N.m  ok, J. Alder
+2026-10-07T12:25:02  F-216  pass 2  torque 390 N.m  ok, R. Osei
+2026-10-07T12:25:07  F-411  pass 3  torque 315 N.m  ok, M. Tran
+2026-10-07T12:25:18  F-363  pass 2  torque 316 N.m  ok, M. Tran
+2026-10-07T12:25:26  F-180  pass 2  torque 415 N.m  ok, M. Tran
+2026-10-07T12:25:31  F-322  pass 3  torque 387 N.m  ok, J. Alder
+2026-10-07T12:25:38  F-406  pass 2  torque 318 N.m  ok, R. Osei
+2026-10-07T12:25:46  F-309  pass 1  torque 417 N.m  ok, R. Osei
+2026-10-07T12:25:52  F-219  pass 3  torque 322 N.m  within tolerance, M. Tran
+2026-10-07T12:25:58  F-149  pass 2  torque 408 N.m  ok, S. Novak
+2026-10-07T12:26:09  F-339  pass 2  torque 303 N.m  ok, J. Alder
+2026-10-07T12:26:20  F-188  pass 2  torque 313 N.m  ok, R. Osei
+2026-10-07T12:26:26  F-187  pass 2  torque 377 N.m  ok, J. Alder
+2026-10-07T12:26:31  F-297  pass 1  torque 383 N.m  within tolerance, R. Osei
+2026-10-07T12:26:42  F-124  pass 1  torque 419 N.m  within tolerance, S. Novak
+2026-10-07T12:26:51  F-375  pass 3  torque 418 N.m  ok, J. Alder
+2026-10-07T12:26:57  F-108  pass 2  torque 365 N.m  ok, R. Osei
+2026-10-07T12:27:04  F-125  pass 3  torque 398 N.m  ok, R. Osei
+2026-10-07T12:27:15  F-250  pass 2  torque 335 N.m  ok, J. Alder
+2026-10-07T12:27:22  F-162  pass 2  torque 365 N.m  ok, R. Osei
+2026-10-07T12:27:33  F-134  pass 2  torque 344 N.m  within tolerance, J. Alder
+2026-10-07T12:27:43  F-337  pass 2  torque 358 N.m  ok, M. Tran
+2026-10-07T12:27:53  F-239  pass 2  torque 415 N.m  ok, M. Tran
+2026-10-07T12:28:01  F-320  pass 1  torque 308 N.m  within tolerance, J. Alder
+2026-10-07T12:28:12  F-339  pass 1  torque 338 N.m  ok, S. Novak
+2026-10-07T12:28:18  F-316  pass 2  torque 424 N.m  ok, M. Tran
+2026-10-07T12:28:24  F-259  pass 3  torque 363 N.m  ok, M. Tran
+2026-10-07T12:28:34  F-210  pass 3  torque 331 N.m  ok, R. Osei
+2026-10-07T12:28:40  F-325  pass 2  torque 309 N.m  ok, R. Osei
+2026-10-07T12:28:46  F-162  pass 2  torque 429 N.m  within tolerance, R. Osei
+2026-10-07T12:28:53  F-140  pass 3  torque 313 N.m  ok, S. Novak
+2026-10-07T12:29:02  F-231  pass 3  torque 327 N.m  ok, R. Osei
+2026-10-07T12:29:09  F-398  pass 2  torque 302 N.m  within tolerance, R. Osei
+2026-10-07T12:29:20  F-296  pass 3  torque 304 N.m  ok, J. Alder
+2026-10-07T12:29:26  F-297  pass 1  torque 328 N.m  within tolerance, S. Novak
+2026-10-07T12:29:36  F-166  pass 1  torque 360 N.m  within tolerance, J. Alder
+2026-10-07T12:29:42  F-227  pass 2  torque 315 N.m  within tolerance, R. Osei
+2026-10-07T12:29:51  F-373  pass 3  torque 388 N.m  within tolerance, M. Tran
+2026-10-07T12:30:01  F-135  pass 3  torque 310 N.m  ok, S. Novak
+2026-10-07T12:30:08  F-228  pass 3  torque 334 N.m  ok, J. Alder
+2026-10-07T12:30:14  F-202  pass 1  torque 311 N.m  ok, M. Tran
+2026-10-07T12:30:19  F-367  pass 3  torque 306 N.m  ok, J. Alder
+2026-10-07T12:30:26  F-217  pass 3  torque 411 N.m  ok, S. Novak
+2026-10-07T12:30:36  F-367  pass 2  torque 430 N.m  ok, R. Osei
+2026-10-07T12:30:45  F-161  pass 2  torque 385 N.m  within tolerance, J. Alder
+2026-10-07T12:30:52  F-275  pass 2  torque 388 N.m  within tolerance, J. Alder
+2026-10-07T12:31:01  F-408  pass 3  torque 379 N.m  ok, M. Tran
+2026-10-07T12:31:11  F-236  pass 2  torque 416 N.m  ok, S. Novak
+2026-10-07T12:31:18  F-340  pass 2  torque 388 N.m  ok, R. Osei
+2026-10-07T12:31:28  F-123  pass 2  torque 371 N.m  ok, S. Novak
+2026-10-07T12:31:39  F-241  pass 1  torque 348 N.m  ok, S. Novak
+2026-10-07T12:31:45  F-172  pass 2  torque 374 N.m  ok, M. Tran
+2026-10-07T12:31:52  F-247  pass 1  torque 377 N.m  ok, R. Osei
+2026-10-07T12:32:01  F-301  pass 2  torque 378 N.m  ok, S. Novak
+2026-10-07T12:32:11  F-212  pass 2  torque 427 N.m  within tolerance, M. Tran
+2026-10-07T12:32:21  F-122  pass 3  torque 425 N.m  ok, J. Alder
+2026-10-07T12:32:27  F-166  pass 2  torque 354 N.m  ok, R. Osei
+2026-10-07T12:32:35  F-233  pass 1  torque 301 N.m  ok, J. Alder
+2026-10-07T12:32:40  F-180  pass 3  torque 321 N.m  ok, J. Alder
+2026-10-07T12:32:47  F-369  pass 3  torque 330 N.m  within tolerance, J. Alder
+2026-10-07T12:32:52  F-213  pass 3  torque 394 N.m  ok, M. Tran
+2026-10-07T12:32:57  F-222  pass 3  torque 335 N.m  ok, J. Alder
+2026-10-07T12:33:02  F-271  pass 2  torque 385 N.m  ok, J. Alder
+2026-10-07T12:33:07  F-223  pass 2  torque 408 N.m  ok, R. Osei
+2026-10-07T12:33:12  F-220  pass 3  torque 311 N.m  within tolerance, J. Alder
+2026-10-07T12:33:17  F-259  pass 2  torque 371 N.m  ok, S. Novak
+2026-10-07T12:33:25  F-392  pass 1  torque 371 N.m  ok, M. Tran
+2026-10-07T12:33:31  F-172  pass 2  torque 391 N.m  ok, R. Osei
+2026-10-07T12:33:38  F-328  pass 3  torque 405 N.m  ok, S. Novak
+2026-10-07T12:33:48  F-344  pass 2  torque 316 N.m  within tolerance, S. Novak
+2026-10-07T12:33:59  F-185  pass 1  torque 403 N.m  within tolerance, S. Novak
+2026-10-07T12:34:08  F-205  pass 1  torque 390 N.m  ok, M. Tran
+2026-10-07T12:34:19  F-156  pass 1  torque 409 N.m  ok, R. Osei
+2026-10-07T12:34:28  F-389  pass 1  torque 344 N.m  ok, R. Osei
+2026-10-07T12:34:34  F-174  pass 1  torque 333 N.m  ok, M. Tran
+2026-10-07T12:34:42  F-139  pass 2  torque 419 N.m  ok, M. Tran
+2026-10-07T12:34:47  F-374  pass 2  torque 394 N.m  ok, R. Osei
+2026-10-07T12:34:53  F-134  pass 2  torque 329 N.m  ok, M. Tran
+2026-10-07T12:35:00  F-247  pass 1  torque 391 N.m  ok, M. Tran
+2026-10-07T12:35:07  F-266  pass 1  torque 421 N.m  ok, R. Osei
+2026-10-07T12:35:18  F-173  pass 2  torque 329 N.m  ok, R. Osei
+2026-10-07T12:35:25  F-327  pass 3  torque 366 N.m  ok, M. Tran
+2026-10-07T12:35:32  F-329  pass 2  torque 395 N.m  ok, M. Tran
+2026-10-07T12:35:40  F-382  pass 2  torque 302 N.m  ok, J. Alder
+2026-10-07T12:35:50  F-419  pass 2  torque 337 N.m  ok, R. Osei
+2026-10-07T12:35:56  F-390  pass 2  torque 387 N.m  within tolerance, S. Novak
+2026-10-07T12:36:02  F-372  pass 3  torque 376 N.m  ok, R. Osei
+2026-10-07T12:36:08  F-141  pass 2  torque 411 N.m  ok, R. Osei
+2026-10-07T12:36:19  F-383  pass 1  torque 330 N.m  within tolerance, S. Novak
+2026-10-07T12:36:29  F-307  pass 2  torque 337 N.m  within tolerance, R. Osei
+2026-10-07T12:36:35  F-156  pass 2  torque 358 N.m  ok, M. Tran
+2026-10-07T12:36:43  F-197  pass 2  torque 430 N.m  ok, J. Alder
+2026-10-07T12:36:53  F-173  pass 1  torque 343 N.m  ok, R. Osei
+2026-10-07T12:37:02  F-378  pass 3  torque 393 N.m  within tolerance, S. Novak
+2026-10-07T12:37:10  F-338  pass 1  torque 356 N.m  ok, J. Alder
+2026-10-07T12:37:18  F-229  pass 3  torque 329 N.m  ok, M. Tran
+2026-10-07T12:37:27  F-183  pass 3  torque 334 N.m  ok, M. Tran
+2026-10-07T12:37:37  F-327  pass 3  torque 368 N.m  ok, R. Osei
+2026-10-07T12:37:47  F-214  pass 1  torque 413 N.m  ok, J. Alder
+2026-10-07T12:37:52  F-292  pass 3  torque 331 N.m  within tolerance, R. Osei
+2026-10-07T12:38:00  F-327  pass 2  torque 369 N.m  ok, S. Novak
+2026-10-07T12:38:11  F-320  pass 2  torque 359 N.m  ok, R. Osei
+2026-10-07T12:38:19  F-193  pass 2  torque 421 N.m  ok, R. Osei
+2026-10-07T12:38:24  F-373  pass 2  torque 306 N.m  within tolerance, R. Osei
+2026-10-07T12:38:34  F-325  pass 1  torque 349 N.m  ok, S. Novak
+2026-10-07T12:38:45  F-173  pass 1  torque 351 N.m  ok, R. Osei
+2026-10-07T12:38:55  F-378  pass 2  torque 375 N.m  ok, S. Novak
+2026-10-07T12:39:00  F-381  pass 3  torque 306 N.m  ok, M. Tran
+2026-10-07T12:39:07  F-366  pass 1  torque 390 N.m  within tolerance, M. Tran
+2026-10-07T12:39:12  F-288  pass 3  torque 321 N.m  ok, M. Tran
+2026-10-07T12:39:17  F-199  pass 1  torque 403 N.m  ok, R. Osei
+2026-10-07T12:39:26  F-163  pass 2  torque 360 N.m  within tolerance, M. Tran
+2026-10-07T12:39:35  F-275  pass 2  torque 401 N.m  ok, J. Alder
+2026-10-07T12:39:40  F-383  pass 3  torque 342 N.m  ok, S. Novak
+2026-10-07T12:39:51  F-145  pass 1  torque 367 N.m  within tolerance, R. Osei
+2026-10-07T12:39:59  F-405  pass 2  torque 403 N.m  within tolerance, J. Alder
+2026-10-07T12:40:08  F-134  pass 1  torque 309 N.m  ok, S. Novak
+2026-10-07T12:40:13  F-372  pass 2  torque 372 N.m  ok, M. Tran
+2026-10-07T12:40:21  F-136  pass 3  torque 349 N.m  within tolerance, R. Osei
+2026-10-07T12:40:30  F-378  pass 1  torque 325 N.m  ok, S. Novak
+2026-10-07T12:40:38  F-143  pass 1  torque 340 N.m  ok, R. Osei
+2026-10-07T12:40:47  F-238  pass 3  torque 428 N.m  ok, J. Alder
+2026-10-07T12:40:55  F-290  pass 3  torque 317 N.m  within tolerance, M. Tran
+2026-10-07T12:41:01  F-263  pass 1  torque 303 N.m  within tolerance, J. Alder
+2026-10-07T12:41:10  F-314  pass 3  torque 397 N.m  ok, R. Osei
+2026-10-07T12:41:21  F-340  pass 1  torque 311 N.m  ok, R. Osei
+2026-10-07T12:41:29  F-298  pass 3  torque 415 N.m  within tolerance, S. Novak
+2026-10-07T12:41:37  F-208  pass 3  torque 355 N.m  ok, R. Osei
+2026-10-07T12:41:43  F-213  pass 2  torque 302 N.m  ok, S. Novak
+2026-10-07T12:41:52  F-258  pass 3  torque 400 N.m  ok, M. Tran
+2026-10-07T12:42:01  F-250  pass 1  torque 330 N.m  within tolerance, J. Alder
+2026-10-07T12:42:10  F-418  pass 3  torque 319 N.m  ok, J. Alder
+2026-10-07T12:42:17  F-310  pass 1  torque 339 N.m  ok, R. Osei
+2026-10-07T12:42:25  F-202  pass 1  torque 327 N.m  within tolerance, R. Osei
+2026-10-07T12:42:33  F-146  pass 1  torque 328 N.m  within tolerance, M. Tran
+2026-10-07T12:42:42  F-208  pass 2  torque 397 N.m  within tolerance, S. Novak
+2026-10-07T12:42:53  F-176  pass 1  torque 309 N.m  within tolerance, M. Tran
+2026-10-07T12:42:58  F-300  pass 1  torque 391 N.m  ok, R. Osei
+2026-10-07T12:43:03  F-331  pass 3  torque 407 N.m  ok, M. Tran
+2026-10-07T12:43:14  F-416  pass 3  torque 340 N.m  ok, M. Tran
+2026-10-07T12:43:25  F-418  pass 3  torque 361 N.m  ok, M. Tran
+2026-10-07T12:43:30  F-342  pass 1  torque 414 N.m  ok, J. Alder
+2026-10-07T12:43:38  F-284  pass 3  torque 411 N.m  within tolerance, R. Osei
+2026-10-07T12:43:49  F-232  pass 2  torque 430 N.m  ok, S. Novak
+2026-10-07T12:43:57  F-330  pass 2  torque 404 N.m  ok, S. Novak
+2026-10-07T12:44:08  F-411  pass 1  torque 329 N.m  ok, M. Tran
+2026-10-07T12:44:17  F-307  pass 3  torque 300 N.m  within tolerance, J. Alder
+2026-10-07T12:44:27  F-380  pass 1  torque 414 N.m  ok, S. Novak
+2026-10-07T12:44:33  F-341  pass 2  torque 430 N.m  within tolerance, J. Alder
+2026-10-07T12:44:39  F-382  pass 2  torque 393 N.m  ok, M. Tran
+2026-10-07T12:44:46  F-172  pass 2  torque 424 N.m  ok, R. Osei
+2026-10-07T12:44:57  F-412  pass 2  torque 388 N.m  within tolerance, R. Osei
+2026-10-07T12:45:02  F-253  pass 2  torque 316 N.m  ok, J. Alder
+2026-10-07T12:45:09  F-118  pass 2  torque 408 N.m  within tolerance, M. Tran
+2026-10-07T12:45:18  F-126  pass 3  torque 420 N.m  ok, J. Alder
+2026-10-07T12:45:27  F-188  pass 2  torque 365 N.m  within tolerance, J. Alder
+2026-10-07T12:45:34  F-364  pass 2  torque 357 N.m  ok, M. Tran
+2026-10-07T12:45:41  F-171  FINAL   torque 421 N.m  accepted by M. Tran
+2026-10-07T12:45:50  F-173  pass 1  torque 354 N.m  within tolerance, S. Novak
+2026-10-07T12:45:58  F-240  pass 3  torque 396 N.m  within tolerance, J. Alder
+2026-10-07T12:46:07  F-116  pass 1  torque 363 N.m  within tolerance, R. Osei
+2026-10-07T12:46:18  F-134  pass 3  torque 322 N.m  within tolerance, J. Alder
+2026-10-07T12:46:27  F-187  pass 3  torque 308 N.m  ok, R. Osei
+2026-10-07T12:46:32  F-353  pass 1  torque 387 N.m  within tolerance, M. Tran
+2026-10-07T12:46:42  F-182  pass 1  torque 336 N.m  ok, R. Osei
+2026-10-07T12:46:47  F-112  pass 2  torque 399 N.m  ok, M. Tran
+2026-10-07T12:46:58  F-287  pass 1  torque 327 N.m  ok, S. Novak
+2026-10-07T12:47:06  F-386  pass 3  torque 370 N.m  ok, R. Osei
+2026-10-07T12:47:15  F-271  pass 3  torque 310 N.m  ok, J. Alder
+# end of log; last flange accepted F-171, 421 N.m

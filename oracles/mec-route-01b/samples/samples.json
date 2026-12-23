@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Same route, still delivered in millimetres."
+  },
+  "fail-in-metres": {
+    "outcome": "fail",
+    "reason": "wrong_units",
+    "also": [],
+    "why": "Copied the room model's units."
+  }
+}

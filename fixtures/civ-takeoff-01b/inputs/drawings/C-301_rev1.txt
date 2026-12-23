@@ -1,0 +1,7 @@
+HARROW RIDGE PUMP STATION
+SHEET C-301   STORM DRAIN PLAN
+REVISION 1    DATE 2026-08-14
+
+PIPE     FROM     TO       DIAMETER     LENGTH
+SD-1     CB-1     CB-2     300 mm       18.5 m
+SD-2     CB-2     MH-1     375 mm       26.0 m

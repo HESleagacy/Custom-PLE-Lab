@@ -1,0 +1,47 @@
+{
+  "id": "civ-takeoff-01d",
+  "family": "civ-takeoff-01",
+  "version": 1,
+  "discipline": "civil",
+  "group": "engineering",
+  "deliverables": {
+    "takeoff": {
+      "path": "/app/out/takeoff.xlsx",
+      "kind": "xlsx"
+    },
+    "basis": {
+      "path": "/app/out/basis.md",
+      "kind": "text"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1200
+  },
+  "checker_from": "civ-takeoff-01a",
+  "title": "Paving takeoff with one thickness missing",
+  "tags": [
+    "evidence",
+    "uncertainty",
+    "export"
+  ],
+  "variant": {
+    "kind": "missing_evidence",
+    "of": "civ-takeoff-01a",
+    "what": "The heavy-duty thickness is referred to a memorandum that is not supplied",
+    "changed": [
+      "CV-2",
+      "total"
+    ],
+    "unchanged": [
+      "CP-1",
+      "CP-2",
+      "IJ-1",
+      "CV-1",
+      "revision"
+    ]
+  }
+}

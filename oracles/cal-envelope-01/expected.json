@@ -1,0 +1,74 @@
+{
+  "combinations": {
+    "uplift": "0.9D + 1.0W",
+    "compression": "1.2D + 1.6L"
+  },
+  "values": {
+    "net_uplift_kn": {
+      "value": 14.8,
+      "tol": 0.05,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 3.4,
+          "reason": "wrong_combination",
+          "why": "combination 3, where more dead load resists"
+        },
+        {
+          "value": 9.4,
+          "reason": "wrong_combination",
+          "why": "1.2D used with uplift"
+        },
+        {
+          "value": 13.0,
+          "reason": "wrong_combination",
+          "why": "loads not factored"
+        },
+        {
+          "value": 31.0,
+          "reason": "wrong_combination",
+          "why": "dead load ignored"
+        }
+      ]
+    },
+    "compression_kn": {
+      "value": 40.8,
+      "tol": 0.05,
+      "unit": "kN",
+      "traps": [
+        {
+          "value": 36.6,
+          "reason": "wrong_combination",
+          "why": "combination 3"
+        },
+        {
+          "value": 25.2,
+          "reason": "wrong_combination",
+          "why": "combination 1"
+        },
+        {
+          "value": 30.0,
+          "reason": "wrong_combination",
+          "why": "loads not factored"
+        }
+      ]
+    },
+    "anchors": {
+      "value": 2,
+      "tol": 0.01,
+      "unit": "",
+      "traps": [
+        {
+          "value": 1,
+          "reason": "wrong_combination",
+          "why": "enough only for the smaller uplift"
+        },
+        {
+          "value": 3,
+          "reason": "wrong_combination",
+          "why": "sized without the dead load"
+        }
+      ]
+    }
+  }
+}
