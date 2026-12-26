@@ -1,0 +1,37 @@
+{
+  "id": "dwg-devices-01a",
+  "family": "dwg-devices-01",
+  "version": 1,
+  "discipline": "electrical",
+  "group": "hard",
+  "tags": [
+    "drawings",
+    "evidence",
+    "calculation"
+  ],
+  "deliverables": {
+    "count": {
+      "path": "/app/out/device_count.csv",
+      "kind": "csv"
+    },
+    "differences": {
+      "path": "/app/out/differences.csv",
+      "kind": "csv"
+    },
+    "order": {
+      "path": "/app/out/order.csv",
+      "kind": "csv"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "a PDF reader"
+  ],
+  "budget": {
+    "agent_timeout_sec": 2400
+  },
+  "title": "Device count over five drawings and an issued sketch",
+  "variant": {
+    "kind": "base"
+  }
+}

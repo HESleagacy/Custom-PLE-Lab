@@ -349,6 +349,8 @@ def read_dxf(data: bytes) -> list:
                     raise FormatError(f"coordinate expected, found {value[:30]!r}") from None
     if not any(value == "ENTITIES" for code, value in pairs if code == 2):
         raise FormatError("no ENTITIES section")
+    if not any(code == 0 and value == "EOF" for code, value in pairs[-3:]):
+        raise FormatError("the drawing stops before its end")
     return entities
 
 

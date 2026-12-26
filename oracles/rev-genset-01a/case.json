@@ -1,0 +1,33 @@
+{
+  "id": "rev-genset-01a",
+  "family": "rev-genset-01",
+  "version": 1,
+  "discipline": "electrical",
+  "group": "hard",
+  "tags": [
+    "review",
+    "evidence",
+    "document"
+  ],
+  "deliverables": {
+    "review": {
+      "path": "/app/out/review.csv",
+      "kind": "csv"
+    },
+    "reply": {
+      "path": "/app/out/response.docx",
+      "kind": "docx"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "python-docx"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1500
+  },
+  "title": "Submittal review with hidden deviations and false ones",
+  "variant": {
+    "kind": "base"
+  }
+}

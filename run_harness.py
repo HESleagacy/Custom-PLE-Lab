@@ -493,7 +493,7 @@ def main() -> int:
     parser.add_argument("harness", nargs="+", help="NAME=REPOSITORY@COMMIT or NAME=FOLDER; the first of two is the baseline")
     parser.add_argument("--case", action="append", default=[], help="a case id (repeatable)")
     parser.add_argument("--tag", action="append", default=[], help="a tag, discipline or family; several must all match")
-    parser.add_argument("--panel", default="", choices=["", "fast", "comparison", "release"])
+    parser.add_argument("--panel", default="", choices=["", "fast", "comparison", "hard", "release"])
     parser.add_argument("--repeats", type=int, help="attempts per case and harness (default: the panel's, or 1)")
     parser.add_argument("--out", type=Path, required=True, help="where to keep the run, for example ple-lab/runs/first")
     parser.add_argument("--env-file", help="NAME=value lines with the model's key, as for the kit")

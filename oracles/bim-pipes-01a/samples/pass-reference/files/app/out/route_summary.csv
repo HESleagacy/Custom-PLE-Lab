@@ -1,0 +1,6 @@
+service,length_m,bends,least_clearance_mm,cost_usd
+CHWS,22.0,5,100,8920.0
+CHWR,26.7,4,100,9957.0
+HWS,24.54,7,100,5379.1
+CWS,21.22,5,100,2415.9
+CA,24.63,6,100,1747.8

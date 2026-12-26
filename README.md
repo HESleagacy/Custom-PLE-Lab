@@ -3,10 +3,12 @@
 Original, fictional engineering cases with independent graders. They answer two questions: did the harness deliver correct files from the
 right evidence, and is a changed harness better than the baseline?
 
-- **31 cases in 20 families**, plus 6 reserved cases. Everything here is our own. No official task content is included.
+- **47 cases in 28 families**, plus 14 reserved cases in 7 families. Everything here is our own. No official task content is included.
 - **Python 3.9 or later, nothing to install,** except to run a harness. Run `lab.py` from this folder.
-- **No real model has run on it yet.** The graders are tested on known good and bad outputs. How hard the cases are is unknown until the first
-  live runs.
+- **The hard panel is the one to improve against.** Its 16 cases are long, and each has 30 to 81 separate checks, so a better attempt scores higher
+  even if both fail. The older comparison panel became too easy: in its last live round every case passed.
+- **No model has run on the hard panel yet.** Its graders are tested on known good and bad outputs. How hard it is stays unknown until the first live
+  round.
 
 ## Start here
 
@@ -15,7 +17,7 @@ right evidence, and is a changed harness better than the baseline?
 python3 oracles/civ-takeoff-01a/check.py --output oracles/civ-takeoff-01a/samples/pass-reference
 python3 oracles/civ-takeoff-01a/check.py --output oracles/civ-takeoff-01a/samples/fail-newer-revision
 
-# Every patch: all graders and simulated failures, about 2 seconds, no model calls
+# Every patch: all graders and simulated failures, about 3 seconds, no model calls
 python3 lab.py fast
 ```
 
@@ -40,7 +42,7 @@ Add `--json` for the full record. [`examples/failure_report.json`](examples/fail
 | `python3 lab.py fast [--case ID] [--tag T]` | Checks the graders against stored outputs and scripted failures |
 | `python3 lab.py stage ID FOLDER` | Copies what a solver may see, and nothing else, to a fresh folder |
 | `python3 lab.py check ID OUTPUT [--json]` | Grades one output folder |
-| `python3 lab.py grade RUN --panel comparison --out base.json` | Grades a whole run |
+| `python3 lab.py grade RUN --panel hard --out base.json` | Grades a whole run |
 | `python3 lab.py compare base.json candidate.json` | Compares two graded runs |
 | `python3 lab.py trace trajectory.json` | Turns a private trajectory into counts that are safe to share |
 | `python3 lab.py pins [--write]` | Checks that no case has changed since it was pinned |
@@ -71,17 +73,17 @@ uv run --project ple --python 3.12 python ple-lab/run_harness.py \
 
 **3. Run it: the same command with `--run`.** This builds both harnesses and calls the model.
 
-**4. Measure the baseline, then compare.** When one case works, run the baseline alone on the comparison panel: 8 cases with 3 repeats each make
-24 attempts, at most 9 hours. On a Mac, put `caffeinate -i` in front of a long run so that the machine does not sleep.
+**4. Measure the present version, then compare.** When one case works, run the version you have now, alone, on the hard panel: 16 cases with 2
+repeats each make 32 attempts, at most 18 hours. On a Mac, put `caffeinate -i` in front of a long run so that the machine does not sleep.
 
 ```bash
-uv run --project ple --python 3.12 python ple-lab/run_harness.py baseline=Datumloop-ple@pi-baseline \
+uv run --project ple --python 3.12 python ple-lab/run_harness.py now=Harness-PLE@COMMIT \
   --model openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b --model-url https://integrate.api.nvidia.com/v1 \
-  --env-file ple-lab/.env --panel comparison --out ple-lab/runs/main --run
+  --env-file ple-lab/.env --panel hard --out ple-lab/runs/hard --run
 ```
 
-To test a change, put it after the baseline in the same command, under a name of its own: `mcp-fix=Datumloop-ple@MY-BRANCH`. The baseline's
-attempts are used again, so each candidate adds 24. [When to keep a change](#when-to-keep-a-change) is the rule for deciding.
+To test a change, put it second in the same command, under a name of its own: `mcp-fix=Harness-PLE@MY-BRANCH`. The attempts of the first are
+used again, so each candidate adds 32. [When to keep a change](#when-to-keep-a-change) is the rule for deciding.
 
 - **A harness** is `NAME=REPOSITORY@COMMIT`, where a branch name works too, or `NAME=FOLDER`. A commit is copied out and the repository is
   only read, so `pi-baseline` stays untouched. With two, the first is the baseline.
@@ -131,7 +133,7 @@ without running the harness.
 | `checks` | Every requirement: expected, observed, file, and `pass`, `fail`, `unknown` or `skipped` |
 | `mandatory` | Counts. An attempt passes only if every mandatory check passes |
 | `advisories` | Things worth improving that do not fail the case, such as a compliant design that costs more than it needs to |
-| `score` | Share of mandatory checks passed. Cable sizing and pipe routing use the paper's form instead: 40 % for that share, and 60 % for how close the design is to the best one, which counts only if every mandatory check passes |
+| `score` | Share of mandatory checks passed. Design cases use the paper's form instead: 40 % for that share, and 60 % for how close the design is to the best one. In `ele-feeder` and `mec-route` the 60 % count only if every mandatory check passes. The four design families of the hard panel are scored item by item, for example each pipe segment or beam mark, as the paper does. There a plain legal design earns nothing for design, so it scores 0.40 |
 | `runtime_sec`, `requests`, `usage`, `cost_usd` | As recorded; `null` means unknown |
 
 `compare` lines two runs up case by case and keeps two measures apart: the **pass rate**, which is the share of attempts that passed every
@@ -146,23 +148,26 @@ larger than noise, and its gain in pass rate is not.
 
 ## When to keep a change
 
-Set on 2026-12-23, before any candidate had run, so that a result cannot pick its own rule.
+Set on 2026-12-23, before any candidate had run, so that a result cannot pick its own rule. Changed on 2026-12-27, before any model had run on the
+hard panel: that panel decides now, because the comparison panel has become too easy to show a gain.
 
-1. **Baseline first.** Run it alone on the comparison panel, as in step 4 above. This shows which cases are too easy or too hard, and every later
-   candidate reuses it.
+1. **The present version first.** Run it alone on the hard panel, as in step 4 above. This shows which cases are too easy or too hard, and every
+   later candidate reuses it. Read the attempts that score below 0.2: a brief that is not clear is our fault, not the harness's.
 2. **Score decides.** Keep a general change, such as a new prompt or an added checking step, if its mean gain in score on that panel is
    `larger than noise`. Score gives partial credit, as the official tasks do, so it also sees attempts that still fail but get more right.
 3. **Judge a fix for one known failure on the case that shows it,** such as `trn-mcp-01` for MCP tools, with `--repeats 6` and an `--out` folder
-   of its own. Keep it if the gain in score there is `larger than noise`, and the comparison panel shows no loss that is. The panel alone would
+   of its own. Keep it if the gain in score there is `larger than noise`, and the hard panel shows no loss that is. The panel alone would
    miss most such fixes.
-4. **Pass rate warns.** If a case loses two or more of its three passes, read those attempts before you keep the change. That is a reason to
-   look, not to reject: with nothing changed it still happens in 2 to 6 of 10 comparisons.
-5. **A tie keeps the baseline.** If the change still looks promising, continue once with `--repeats 6` and then decide. Do not go on adding
-   repeats until it wins.
+4. **The comparison panel warns.** Run it before you keep a change. If a case there loses two or more of its three passes, read those attempts
+   first. That is a reason to look, not to reject: between versions that pass only some of the time it happens in 2 to 6 of 10 comparisons with
+   nothing changed.
+5. **A tie keeps the present version.** If the change still looks promising, continue once with twice the repeats and then decide. Do not go on
+   adding repeats until it wins.
 6. **The lab is not the competition.** What you submit also has to hold up with the final `google-cloud` model, on the official tasks and, once,
    on the release panel.
 
-How far to trust this, from simulated comparisons:
+How far to trust this, from simulated comparisons on the comparison panel. The hard panel has no such table yet, because its noise is known only
+after the first live round:
 
 | Compared on | Kept by luck, with nothing changed | A real fix is noticed |
 |---|---|---|
@@ -176,9 +181,10 @@ Luck adds up: after ten changes that do nothing, the chance that at least one wa
 
 | Panel | Cases | When |
 |---|---|---|
-| **Fast** ([`fast.json`](panels/fast.json)) | All 31 public cases, on stored and scripted outputs | Every patch |
-| **Comparison** ([`comparison.json`](panels/comparison.json)) | `civ-takeoff-01a` `01c`, `ele-feeder-01a` `01c`, `mec-route-01a` `01c`, `str-loadpath-01a` `01c`; 3 repeats per arm | Promising changes only |
-| **Release** ([`release.json`](panels/release.json)) | `rsv-01a` to `rsv-03b`. Ids only: contents are held back | Once per release candidate |
+| **Fast** ([`fast.json`](panels/fast.json)) | All 47 public cases, on stored and scripted outputs | Every patch |
+| **Hard** ([`hard.json`](panels/hard.json)) | The 16 cases of the eight hard families; 2 repeats per arm | Every change that may be kept |
+| **Comparison** ([`comparison.json`](panels/comparison.json)) | `civ-takeoff-01a` `01c`, `ele-feeder-01a` `01c`, `mec-route-01a` `01c`, `str-loadpath-01a` `01c`; 3 repeats per arm | Before a change is kept, to see that nothing broke |
+| **Release** ([`release.json`](panels/release.json)) | `rsv-01a` to `rsv-07b`. Ids only: contents are held back | Once per release candidate |
 | **Official** ([`official_manifest.json`](panels/official_manifest.json)) | All 29 dev tasks, a proposed pilot and a proposed follow-up set | After approval |
 
 `panels/pins.json` pins everything that defines a case, in four parts: its time limit, its inputs, its answers and scoring, and the samples and
@@ -189,6 +195,21 @@ official manifest lists ids, titles and settings, not task content. Generated re
 
 Each family has a design note, `oracles/<first case>/NOTES.md`: why it is realistic, a plausible wrong answer, how the checker tells wrong from
 valid, and what to change in the harness if it fails.
+
+**The hard panel.** Each family has a base case **a** and a twin **c** in which some of the right answers differ.
+
+| Case | The work | What makes it hard | Checks |
+|---|---|---|---|
+| **lim-main-01** | Choose the pipes of a water main | Fifteen limits in five files, two of them in footnotes and one changed by an addendum. The cheapest pipe for each segment breaks a limit on all of them together | 81 |
+| **opt-floor-01** | Choose the beams of a floor | Every different section costs money, so the lightest beam for each span is not the cheapest floor | 77 |
+| **chk-sewer-01** | Design a sewer that the district's program accepts | The program covers half of the rules, and its log has to belong to the delivered file | 50 |
+| **cas-loop-01** | Bring a pump package up to date after a change | One change reaches a workbook, a record, a drawing and a memo. A second notice is only a draft | 36, 37 |
+| **rev-genset-01** | Review a submittal and answer the contractor | The letter claims full compliance. Some deviations are hidden, and some apparent ones are not real | 37 |
+| **dwg-devices-01** | Count the devices on a set of PDF drawings and order them | The symbols are lines, not text. A plan is split over two sheets, rooms repeat, and a sketch replaces one of them | 42 |
+| **bim-pipes-01** | Route five services through a 3D model and deliver them as IFC | Three openings for five services, so the best way for one blocks another | 76 |
+| **mcp-closeout-01** | Close, assign or retest nine issues in a project system | 57 tools with similar names, lists in pages, and changes that stay. The readings are new in every run | 30 |
+
+**The other cases.**
 
 | Case | Exercises | The trap |
 |---|---|---|
@@ -215,13 +236,42 @@ valid, and what to change in the harness if it fails.
 
 Variants are kept in the same panel as their base case. [`NEXT_CASES.md`](NEXT_CASES.md) ranks what to add next.
 
+### Why the hard cases look the way they do
+
+| What research on such benchmarks found | What we do |
+|---|---|
+| The best agent met 91 % of the limits, but all of them on only 41 % of the designs. A design no better than a plain legal one earns no credit ([PLE](https://arxiv.org/abs/2610.30537)) | Many limits at once, some for the whole design. A plain legal design scores 0.40 |
+| Difficulty must come from the work, never from vague instructions or hidden traps ([PLE](https://arxiv.org/abs/2610.30537)) | Every rule that is graded is written in the inputs. The solver is told which documents govern |
+| A trivial agent that returned nothing passed 38 % of one benchmark's tasks ([Agentic Benchmark Checklist](https://arxiv.org/abs/2507.02825)) | Empty files score 0.03 to 0.14, and handing back the old issue at most 0.22 |
+| Agents reviewing submittals report problems that are not there; the best one scored 23 of 100 ([AEC-Bench](https://arxiv.org/abs/2603.29199)) | A false finding costs as much as a missed one |
+| After a change, 18 to 34 % of the values that had to change stayed as they were ([CivilCADBench](https://arxiv.org/abs/2611.28853)) | Each changed value is checked in every file, and leaving the rest alone counts only if something was brought up to date |
+| No model solved more than 3.4 % of the tasks of changing a 3D model to a strict standard ([BIM-Edit](https://arxiv.org/abs/2606.20146)) | The model is measured, not only opened, and every pipe run is a check of its own |
+| A test for changing instructions needs notices that change nothing, too ([ClawArena](https://arxiv.org/abs/2604.04202)) | Drafts, withdrawn items and refused requests stand beside the changes that count |
+| Comparing the same tasks and repeating them cuts the noise; two runs cut the variance by a third, four by half ([Error bars for evals](https://arxiv.org/abs/2411.00640)) | The same cases for both versions, at least twice |
+| Tasks that 30 to 70 % of runs pass say the most about a difference ([Efficient benchmarking](https://arxiv.org/abs/2603.23749)) | After the first live round, drop or replace what always passes or always fails |
+
+What known outputs score, to read a result by:
+
+| Output | Score |
+|---|---|
+| Empty files with the right names and columns | 0.03 to 0.14 |
+| The old issue handed back, or a report on work that was not done in the system | 0.22 to 0.37 |
+| A design that breaks a limit all its parts share, or comes with a check record that is not true of it | 0.15 to 0.40 |
+| A plain design that breaks no limit | 0.40 |
+| The contractor's word or an old schedule copied instead of checked | 0.43 to 0.57 |
+| One kind of mistake that runs through the work, such as one sheet of two, wrong units or a stale drawing | 0.50 to 0.90 |
+| A good design in which one or two parts break a limit of their own | 0.64 to 0.93 |
+| A single slip | 0.87 to 0.97 |
+| Everything right and the best design known | 1.00 |
+
 ## Adding or correcting a case
 
 **A new failure from a run.** Write the smallest original case that shows the same pattern. Do not copy the official task or its answer.
 
 1. `fixtures/<id>/`: `brief.md` and `inputs/`. State every format and precision you will check.
 2. `oracles/<id>/expected.json`: the answers, worked out by hand before any solver sees the case.
-3. `oracles/<id>/check.py`: `grade(g)`, and `derive(inputs)`, which works the answers out again from the inputs. The two must agree.
+3. `oracles/<id>/check.py`: `grade(g)`, and `derive(inputs)`, which works the answers out again from the inputs. The two must agree. For a design case,
+   `share_quality` in `labkit/shared.py` scores each part of the design as the paper does.
 4. `oracles/<id>/samples/`: at least one output that passes and one for each mistake you expect, listed in `samples.json`.
 5. `oracles/<id>/NOTES.md`, then `python3 lab.py fast --case <id>` and `python3 lab.py pins --write`.
 
@@ -232,8 +282,8 @@ are the same.
 
 ## Official dev tasks
 
-These run with Google's own kit, not with this suite. **Nothing below has been run. It needs approval, a model key and, for some tasks, a judge
-key.** On an x86-64 Linux machine with Docker and authorised access to the dataset, from the `ple/` checkout:
+These run with Google's own kit, not with this suite. **None of them has been scored yet. A run needs approval, a model key and, for some tasks, a
+judge key.** On an x86-64 Linux machine with Docker and authorised access to the dataset, from the `ple/` checkout:
 
 ```bash
 # Pilot: one task, automated checks only
@@ -254,21 +304,22 @@ uv run python eval/run.py ENTRY --env-file local.env --trials 1 --no-export --ou
 
 ## How this was checked
 
-**The graders,** on 2026-12-23, with Python 3.9 and 3.12:
+**The graders,** on 2026-12-27, with Python 3.9 and 3.12:
 
 | Check | Result |
 |---|---|
-| Stored and scripted outputs, each with its expected verdict and reason | 130 of 130 |
-| Answers worked out by hand, then recomputed from the inputs by separate code | All agree. Two cases are partly outside this: `evd-image-01` has three values that must be read by eye, and `trn-mcp-01` has new numbers on every start |
-| Files made with `openpyxl`, `python-docx` and `ezdxf`, as a solver would | 13 of 13 judged correctly |
-| Valid answers worded or rounded differently, and hedged or mis-united ones | 96 of 96 judged correctly |
-| Passing outputs with one value changed, or with rubbish in place of a file | 1,537 tried; the 68 accepted are in free text or leave the result the same |
+| Stored and scripted outputs, each with its expected verdict and reason | 215 of 215 |
+| Answers worked out first, then recomputed from the inputs by separate code | All agree. Partly outside this are `evd-image-01`, with three values that must be read by eye, and `trn-mcp-01` and `mcp-closeout-01`, whose readings are new on every start |
+| Devices of `dwg-devices-01` counted again from the shapes in the PDF | 151 and 145, as in the answers |
+| Files of the hard and the newest reserved cases made again with `openpyxl`, `python-docx`, `ezdxf` and `ifcopenshell`, as a solver would | 116 of 116 judged correctly |
+| Valid answers worded or rounded differently, and hedged or mis-united ones | 159 of 159 judged correctly |
+| Passing outputs with one value changed, or with rubbish in place of a file | 4,204 tried; the 103 accepted are in free text or leave the result the same |
 
-`authoring/test_checkers.py --mutate` repeats the last two.
+`authoring/test_checkers.py --mutate` repeats all but the first two and the libraries, in about a minute. `lab.py fast` does the first two.
 
-**Pins and comparisons,** on the same day. Each of 19 kinds of change to a case is either reported as the right part or rightly ignored, and
-comparisons in which pass rate and score disagree come out as worked by hand. `authoring/test_suite.py` repeats this in about 2 seconds. It
-failed each time when the code was broken on purpose in 15 places.
+**Pins, scores and comparisons.** Each of 19 kinds of change to a case is either reported as the right part or rightly ignored. Design scores, and
+comparisons in which pass rate and score disagree, come out as worked by hand. `authoring/test_suite.py` repeats this in about 2 seconds. It
+failed each time when the code was broken on purpose in 36 places.
 
 **`run_harness.py`,** on 2026-12-23, on an Apple silicon Mac with Docker 29.9. A scripted server on the same machine played the model:
 
@@ -279,23 +330,24 @@ failed each time when the code was broken on purpose in 15 places.
 | A lost container, Docker going away, a model that is unreachable, silent or hanging | Recorded as an infrastructure fault, and the run stopped |
 | Ctrl-C, a closed terminal, a stop during a build | No container left behind, and the same command went on |
 
-It has not met a real model, a `google-cloud/*` model server or a Linux machine yet. `authoring/test_adapter.py` repeats the part that needs no
-Docker. The generators and tests in `authoring/` are in our working copy, not in the review ZIP.
+Since 2026-12-26 it has also run the comparison panel with a real model, on GitHub's Linux machines. It has not met a `google-cloud/*` model server
+yet. The solver's container got tools for PDF and IFC files on 2026-12-27, and its image has not been built since. `authoring/test_adapter.py`
+repeats the part that needs no Docker. The generators and tests in `authoring/` are in our working copy, not in the review ZIP.
 
 ## Limits
 
 - The graders check facts, numbers, geometry and consistency. They do not judge how well a memo argues.
 - The fast panel tests the graders and the scripted failures. It says nothing about the harness until real outputs are graded.
-- Eight comparison cases with three repeats can show a large change, not a small one. Read `standard_error` before believing a gain.
-- One author wrote the cases, the answers and the graders, including the reserved ones. A family written by someone else would be a better
-  release check.
+- Eight cases with three repeats, or sixteen with two, can show a large change, not a small one. Read `standard_error` before believing a gain.
+- One author wrote the cases, the answers and the graders, including the reserved ones, and also works on the harness. A family written by someone
+  else would be a better release check.
 
 ## Deferred
 
 - **The simulated failures against the real harness.** `labkit/evaluator.py` plays them in memory, against scripted stand-ins. For a real harness
   `run_harness.py` has to add them to the live session: a late or repeated reply, a save cut off half way, a cancelled session, an input that
   changes midway. `sim-exectimeout-01` needs none of these, because its program really takes 150 seconds.
-- **Live calibration.** Run the comparison panel against the untouched baseline in fresh workspaces, then use the results to assess case difficulty and whether any proposed additions are needed.
-- **An IFC version of the pipe route**, once an IFC reader is available where the graders run.
+- **Live calibration.** Run the hard panel once with the present harness. Then drop or replace the cases that every attempt passes or every attempt
+  fails, and correct any brief that turns out not to be clear.
 - **Independent review.** Have someone outside the authoring pass review the cases and expected answers, especially before treating the reserved panel as strong holdout evidence.
-- **Difficulty.** After the first live runs, drop or harden cases that every run passes, and check any case that every run fails.
+- **An easier or harder version of a hard case,** if the first live round shows that most of them score alike.

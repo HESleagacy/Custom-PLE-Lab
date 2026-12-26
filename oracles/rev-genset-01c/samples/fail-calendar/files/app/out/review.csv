@@ -1,0 +1,15 @@
+clause,status,submitted_value,evidence
+2.1,COMPLIES,1000,data_sheet.xlsx
+2.2,COMPLIES,14.2,factory_test.txt
+2.3,COMPLIES,24.73,data_sheet.xlsx
+2.4,COMPLIES,75,data_sheet.xlsx
+2.5,COMPLIES,8.7,factory_test.txt
+2.6,COMPLIES,40,data_sheet.xlsx
+2.7,COMPLIES,105,data_sheet.xlsx
+2.8,DEVIATES,8,data_sheet.xlsx
+2.9,DEVIATES,1.9,data_sheet.xlsx
+2.10,COMPLIES,2,transmittal.md
+2.11,COMPLIES,5,transmittal.md
+2.12,COMPLIES,65,data_sheet.xlsx
+2.13,NOT SHOWN,NOT SHOWN,transmittal.md
+2.14,COMPLIES,1.25,data_sheet.xlsx

@@ -1,4 +1,4 @@
-"""Tests what a decision about a patch rests on: what a pin covers, and what a comparison says. No model and no Docker.
+"""Tests what a decision about a patch rests on: what a pin covers, how a design is scored, and what a comparison says. No model and no Docker.
 
     python3 authoring/test_suite.py
 """
@@ -8,12 +8,14 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import types
 from pathlib import Path
 
 LAB = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LAB))
 
-from labkit.engine import Case, SuiteError, grade  # noqa: E402  (needs the path above)
+from labkit.engine import Case, Grader, SuiteError, grade, grader_sha256  # noqa: E402  (needs the path above)
+from labkit.shared import quality, share_quality  # noqa: E402
 from labkit.suite import PARTS, compare  # noqa: E402
 
 failures = []
@@ -127,6 +129,45 @@ def test_pins_command(scratch: Path) -> None:
     expect(not (lab / "reserved").exists() and set(reserved) <= set(pinned), "pinning in a copy without the reserved cases keeps their pins")
 
 
+# ---------------------------------------------------------------- the score of a design
+
+def scored(items: dict, *checks: tuple) -> float:
+    """The score of a design with these items, from (check, status) pairs."""
+    return Grader._item_score(types.SimpleNamespace(items=items), [{"id": c, "status": s} for c, s in checks])
+
+
+def test_score() -> None:
+    # by hand: 80 / 90 = 0.889 lies 0.444 of the way from the plain design's 0.8 to 1
+    expect([quality(cost, 80, 100) for cost in (80, 90, 100, 130, 70)] == [1.0, 0.4444, 0.0, 0.0, 1.0], "a design is worth 0 at the plain cost and 1 at the best one")
+    expect(quality(0, 80, 100) == quality(-5, 80, 100) == quality(80, 100, 100) == 0.0, "a cost of nothing, or a case without room to improve, earns nothing")
+    broken = types.SimpleNamespace(items={})
+    expect(share_quality(broken, {"A": 40}, {"A": 40, "B": 40}, {"A": 50, "B": 50}) == 0.4444 and broken.items == {"A": 0.4444, "B": 0.4444}, "an item that breaks a limit counts at its plain cost")
+
+    good = [("A:limits", "pass"), ("A:cost", "pass"), ("B:limits", "pass"), ("B:cost", "pass"), ("file:x", "pass"), ("limit:total", "pass")]
+    without = lambda *names: [(c, "fail" if c in names else s) for c, s in good]  # noqa: E731
+    halves = {"A": 0.5, "B": 0.5}
+    expect(scored(halves, *good) == 0.7, "a legal design half way to the best scores 0.4 + 0.6 x 0.5")
+    # by hand: A keeps 0.7; B passes 3 of its 4 checks and loses its design credit: 0.3
+    expect(scored(halves, *without("B:limits")) == 0.5, "an item that breaks a limit loses its own design credit only")
+    # by hand: 3 of 4 checks each, and no design credit
+    expect(scored(halves, *without("limit:total")) == 0.3, "a limit on the whole design takes the credit from every item")
+    expect(scored(halves, *without("file:x")) == 0.6, "another shared check costs every item its share, not its design credit")
+    expect(scored(halves, *good, ("A:extra", "skipped")) == 0.7, "a skipped check does not count")
+    expect(scored(halves, *good, ("A:extra", "unknown")) == round((0.32 + 0.7) / 2, 4), "a check that could not be judged does")
+    expect(scored({"A": 1.0, "AB": 1.0}, ("A:x", "pass"), ("AB:x", "fail")) == 0.5, "items whose names begin alike are kept apart")
+    expect(scored({"A": 1.0, "B": 1.0}, ("A:x", "pass")) == 0.5, "an item that was never checked earns nothing")
+
+
+def test_shared_code(scratch: Path) -> None:
+    lab = copy_lab(scratch / "lab")
+    for name in ("engine", "ifc", "office", "reasons", "shared"):
+        before = subprocess.run([sys.executable, "-c", "from labkit.engine import grader_sha256; print(grader_sha256())"], cwd=lab, capture_output=True, text=True).stdout
+        add(lab / "labkit" / f"{name}.py")
+        after = subprocess.run([sys.executable, "-c", "from labkit.engine import grader_sha256; print(grader_sha256())"], cwd=lab, capture_output=True, text=True).stdout
+        expect(before != after and len(after.strip()) == 64, f"a change to labkit/{name}.py is a change to every grader")
+    expect(len(grader_sha256()) == 64, "the version of the graders is a hash")
+
+
 # ---------------------------------------------------------------- comparisons
 
 def run(case_scores: dict, **changes) -> dict:
@@ -185,10 +226,11 @@ def test_grade(scratch: Path) -> None:
 
 
 with tempfile.TemporaryDirectory() as temp:
-    for test in (test_pins, test_pins_command, test_grade):
+    for test in (test_pins, test_pins_command, test_grade, test_shared_code):
         place = Path(temp) / test.__name__
         place.mkdir()
         test(place)
+    test_score()
     test_compare()
 print(f"{len(failures)} problems")
 sys.exit(1 if failures else 0)

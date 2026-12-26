@@ -1,0 +1,30 @@
+district profile checker, release 3
+sha256 61c9dd777df7c407089f57915c27a25947237f5575f0d47de7fe07627054a5d2
+PASS rule 1 R1: diameter 200 mm
+PASS rule 2 R1: slope 0.00400
+PASS rule 5 R1: least cover 1.200 m
+PASS rule 1 R2: diameter 200 mm
+PASS rule 2 R2: slope 0.00800
+PASS rule 5 R2: least cover 1.200 m
+PASS rule 6 R2: crown 102.660 m, incoming 102.660 m
+PASS rule 1 R3: diameter 200 mm
+PASS rule 2 R3: slope 0.00400
+PASS rule 5 R3: least cover 1.200 m
+PASS rule 6 R3: crown 101.900 m, incoming 101.900 m
+PASS rule 1 R4: diameter 200 mm
+PASS rule 2 R4: slope 0.00400
+PASS rule 5 R4: least cover 1.978 m
+PASS rule 6 R4: crown 101.572 m, incoming 101.572 m
+PASS rule 1 R5: diameter 200 mm
+PASS rule 2 R5: slope 0.00400
+PASS rule 5 R5: least cover 2.000 m
+PASS rule 6 R5: crown 101.220 m, incoming 101.220 m
+PASS rule 1 R6: diameter 200 mm
+PASS rule 2 R6: slope 0.00400
+PASS rule 5 R6: least cover 2.000 m
+PASS rule 6 R6: crown 100.800 m, incoming 100.800 m
+PASS rule 1 R7: diameter 200 mm
+PASS rule 2 R7: slope 0.00400
+PASS rule 5 R7: least cover 2.490 m
+PASS rule 6 R7: crown 100.460 m, incoming 100.460 m
+7 reaches, 0 failed

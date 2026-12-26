@@ -1,0 +1,7 @@
+segment,from_chainage_m,to_chainage_m,design_flow_l_s,static_pressure_kpa,ground_temperature_c,resistivity_ohm_cm,serves_hydrants,crossing,crossing_length_m
+S1,0,420,40,610,18,4200,no,none,0
+S2,420,700,46,700,23,1650,no,road,18
+S3,700,1190,31,780,27,3100,yes,none,0
+S4,1190,1430,31,820,24,1500,no,railway,32
+S5,1430,1950,24,690,22,2600,no,none,0
+S6,1950,2230,13,560,19,1800,yes,none,0

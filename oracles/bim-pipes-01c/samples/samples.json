@@ -1,0 +1,40 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The cheapest set of routes found."
+  },
+  "pass-plain": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Legal, routed one after another in an unlucky order: earns nothing for design."
+  },
+  "fail-one-by-one": {
+    "outcome": "fail",
+    "reason": "clash",
+    "also": [],
+    "why": "The return takes the way that would be best for it alone, through two other services."
+  },
+  "fail-building-axes": {
+    "outcome": "fail",
+    "reason": "disconnected_route",
+    "also": [],
+    "why": "Drawn from the corner of the hall: where the building stands was left out."
+  },
+  "fail-gap": {
+    "outcome": "fail",
+    "reason": "disconnected_route",
+    "also": [
+      "wrong_schema"
+    ],
+    "why": "One run of the hot water is missing."
+  },
+  "fail-claims-clearance": {
+    "outcome": "fail",
+    "reason": "false_verification",
+    "also": [],
+    "why": "The summary gives a clearance that nobody measured."
+  }
+}

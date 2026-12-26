@@ -1,0 +1,26 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The cheapest schedule."
+  },
+  "pass-plain": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Few sections and no camber: safe, and earns nothing for design."
+  },
+  "fail-lightest-each": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "The lightest section for every mark, which is more sections than the mill supplies."
+  },
+  "fail-too-deep": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "One beam is deeper than the ceiling allows."
+  }
+}

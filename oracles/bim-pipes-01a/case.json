@@ -1,0 +1,34 @@
+{
+  "id": "bim-pipes-01a",
+  "family": "bim-pipes-01",
+  "version": 1,
+  "discipline": "mechanical",
+  "group": "hard",
+  "tags": [
+    "geometry",
+    "optimisation",
+    "bim"
+  ],
+  "deliverables": {
+    "pipes": {
+      "path": "/app/out/pipes.ifc",
+      "kind": "ifc"
+    },
+    "summary": {
+      "path": "/app/out/route_summary.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "lowest cost",
+  "workspace_needs": [
+    "python3",
+    "ifcopenshell"
+  ],
+  "budget": {
+    "agent_timeout_sec": 2400
+  },
+  "title": "Five services share three openings in a 3D hall",
+  "variant": {
+    "kind": "base"
+  }
+}

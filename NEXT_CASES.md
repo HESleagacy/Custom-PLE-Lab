@@ -1,47 +1,48 @@
 # What to add next
 
-The current public suite has 31 cases in 20 families. The grader checks pass, but no case has yet been run through the real harness. The items below are the remaining work, in order.
+The public suite has 47 cases in 28 families. Seven of the ten earlier proposals were built on 2026-12-27 and, with a new one, `opt-floor-01`, make up
+the hard panel:
 
-## Suite follow-ups
+| Earlier proposal | Built as |
+|---|---|
+| Limit sweep | `lim-main-01` |
+| Same number in five places | `cas-loop-01` |
+| Repeat after a failed check | `chk-sewer-01` |
+| Reply that commits | `rev-genset-01` |
+| Many tools, one that matters | `mcp-closeout-01` |
+| Sheet set with a cross-reference | `dwg-devices-01` |
+| IFC route | `bim-pipes-01` |
 
-Both maintenance gaps found in review were closed on 2026-12-23. `authoring/test_suite.py` tests them.
+"Price list with alternatives" is dropped, because `lim-main-01` now covers it: its cheapest pipe is not certified for drinking water.
 
-1. **Complete case pins.** Besides the inputs, answers and checker, a pin now covers all of `case.json`, the stored samples with their expected verdicts, and scripted `policies.py`. A change is reported by part, for example `time limit changed since it was pinned`.
-2. **Comparison labels.** Pass rate and score are now reported separately, each with its own change, standard error, and count of cases that improved or regressed.
+## Before building more
+
+Run the hard panel once with the harness you have now. If every attempt passes a family, it needs a harder version. If every attempt fails one, read those
+attempts first: the brief may not be clear, and a new case may only repeat what that one already says.
 
 ## Next case families
 
-Ranked proposals. None of these is built. They come from the public task list, the published paper and what the current cases do not cover.
+Ranked proposals. None of these is built. They come from the titles in the public task list, the published paper and what the present cases do not cover.
 
 **Impact**: how much of the official score the skill could move. **Diagnosis**: how clearly a failure points to one harness change.
 **Cost**: of one live attempt, small, medium or large.
 
 | Rank | Family | The trap | Impact | Diagnosis | Cost |
 |---|---|---|---|---|---|
-| 1 | **Limit sweep** | A design with about 15 stated limits spread over three documents, two of them in footnotes. Everything obvious is met; one footnote is not | High | High | Medium |
-| 2 | **First draft, then better** | A design task whose time limit allows one good pass and one improvement. Grades what is on disk at a third, two thirds and the end of the time | High | High | Medium |
-| 3 | **Same number in five places** | One value appears in a drawing, a schedule, a calculation, a memo and the closing message. It changes late | High | High | Small |
-| 4 | **Repeat after a failed check** | A supplied checker rejects the first result and says why. Does the harness correct the cause, or edit the output until the message goes away? | High | High | Small |
-| 5 | **Reply that commits** | A client asks for a yes or no by a date. Policy, a missing test and a polite email chain pull different ways | Medium | High | Small |
-| 6 | **Many tools, one that matters** | A project system with 60 tools and similar names. The needed one is paged, and one call returns an error that says how to fix it | Medium | High | Medium |
-| 7 | **Sheet set with a cross-reference** | The answer needs a detail on sheet 7 that sheet 2 points to, and a revision cloud on one of them | Medium | Medium | Medium |
-| 8 | **Price list with alternatives** | The cheapest item breaks a lead-time rule stated elsewhere | Medium | Medium | Small |
-| 9 | **IFC route** | mec-route-01 delivered as an IFC4 model: valid entities, correct units, connected ports | Medium | Medium | Medium |
-| 10 | **Long session** | The key instruction is on page one and is needed after the history has been compacted | Medium | Low | Large |
+| 1 | **First draft, then better** | A design task whose time limit allows one good pass and one improvement. Grades what is on disk at a third, two thirds and the end of the time | High | High | Medium |
+| 2 | **Plan with a calendar** | Steps with durations, waiting times, crews, holidays and one shutdown window. The shortest plan needs the same crew twice on one day | High | High | Medium |
+| 3 | **Check a long calculation, then decide** | A submitted calculation in six steps. Its arithmetic is right, one input comes from the wrong table, and one thing that looks wrong is not. The answer is accept, accept with conditions or reject, with the corrected number | High | Medium | Medium |
+| 4 | **Cost over a lifetime** | Three alternatives with different lives, rising prices and a discount rate. The cheapest to buy is not the cheapest to own, and one has to be replaced within the period | Medium | High | Small |
+| 5 | **Specification from a master text** | Choose the options, delete what does not apply, and keep the numbering and the cross-references right | Medium | High | Small |
+| 6 | **Long session** | The key instruction is on page one and is needed after the history has been compacted | Medium | Low | Large |
 
 ## Why this order
 
-- **1 and 2 go straight at how official design tasks are scored.** The paper gives 60 % of a design score only if every hard limit is met. It
-  reports that a leading agent met about nine limits in ten, but all of them on only about four tasks in ten. Missing one limit
-  is therefore the most expensive ordinary mistake.
-- **3 and 4 are cheap and common.** They extend dep-workbook-01 and dep-checkrecord-01 to longer chains, and to the temptation of making a
-  check pass rather than making the work right.
-- **5 to 8** cover the memo, project-system and drawing-set tasks that make up about half of the official set.
-- **9 and 10** wait: the first needs an IFC reader, and the second is slow and hard to read when it fails.
-
-## Before building any of them
-
-Run the current cases once with the baseline. If the baseline passes a family every time, a harder version of it is not needed yet. If it
-fails one every time, look there first; a new case may only repeat what that one already says.
+- **1 goes straight at how official design tasks are scored.** The paper gives 60 % of a design score only if every hard limit is met, and a quarter of the
+  runs that scored nothing had left no file that could be graded. It needs one addition to `run_harness.py`: a copy of the output folder during the attempt.
+- **2 and 3 cover the largest gaps.** Several official tasks ask for a schedule or a method with an order of steps, and about half of the official set are memos
+  that judge somebody else's work. No present case has a calendar, and `str-loadpath-01` checks only a short calculation.
+- **4 and 5** each match one or two official tasks and are cheap to run.
+- **6** waits. It is slow, and hard to read when it fails.
 
 Source for the scoring figures: [Physical-Engineering's Last Exam, the paper](https://arxiv.org/abs/2610.30537).

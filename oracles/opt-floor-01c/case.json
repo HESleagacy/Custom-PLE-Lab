@@ -1,0 +1,39 @@
+{
+  "id": "opt-floor-01c",
+  "family": "opt-floor-01",
+  "version": 1,
+  "discipline": "structural",
+  "group": "hard",
+  "tags": [
+    "calculation",
+    "optimisation"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/beam_schedule.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "lowest total cost",
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1800
+  },
+  "title": "The same floor with plant over the longer bays",
+  "checker_from": "opt-floor-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "opt-floor-01a",
+    "what": "B3 moves into the plant zone, and B7 may be 400 mm deep instead of 300",
+    "changed": [
+      "best",
+      "minimum_total",
+      "naive_total"
+    ],
+    "unchanged": [
+      "loads"
+    ]
+  }
+}

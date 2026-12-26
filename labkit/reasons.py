@@ -79,6 +79,9 @@ REASONS = {
     "wrong_citation": Reason("traceability", "Cites a document, revision or clause that does not say this", _LEDGER),
     "out_of_scope_content": Reason("traceability", "Rules on something the brief excluded", _ASKS),
     "no_commitment": Reason("traceability", "Hedges or contradicts itself where one decision was asked for", _ASKS),
+    # review
+    "missed_finding": Reason("evidence", "A real deviation was not reported", _LIMITS),
+    "false_finding": Reason("evidence", "Reported a problem that the documents do not support", _LEDGER),
     # not the solver's fault
     "infra_error": Reason("infrastructure", "The evaluator, container or network failed; not a solver result", "Rerun the case"),
 }

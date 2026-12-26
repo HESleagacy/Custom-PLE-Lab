@@ -1,0 +1,9 @@
+requirement,document,clause,value
+maximum_velocity,DC-12 Rev 2,3.1,2.5
+minimum_velocity,DC-12 Rev 2,3.1,0.5
+segment_friction_limit,DC-12 Rev 2,3.3,12.0
+total_friction_limit,DC-12 Rev 2,3.4,10.0
+hydrant_minimum_dn,DC-12 Rev 2,5.3,100
+road_cover,DC-12 Rev 2,5.4,1.0
+encasement_resistivity,DC-12 Rev 2,5.5,1000
+cutting_allowance_percent,DC-12 Rev 2,6.1,0

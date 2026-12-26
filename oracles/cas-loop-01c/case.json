@@ -1,0 +1,57 @@
+{
+  "id": "cas-loop-01c",
+  "family": "cas-loop-01",
+  "version": 1,
+  "discipline": "mechanical",
+  "group": "hard",
+  "tags": [
+    "dependency",
+    "calculation",
+    "document",
+    "export"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/pump_schedule.xlsx",
+      "kind": "xlsx"
+    },
+    "record": {
+      "path": "/app/out/design.json",
+      "kind": "json"
+    },
+    "schematic": {
+      "path": "/app/out/schematic.dxf",
+      "kind": "dxf"
+    },
+    "memo": {
+      "path": "/app/out/memo.docx",
+      "kind": "docx"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl",
+    "python-docx"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1800
+  },
+  "title": "A smaller change that moves other sizes",
+  "checker_from": "cas-loop-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "cas-loop-01a",
+    "what": "Z3 rises by 14 kW, not 118; Z5 goes to 10 K, not 8; Z2 grows by 90 m, not 35",
+    "changed": [
+      "new",
+      "changed",
+      "total_flow_l_s",
+      "total_motor_kw",
+      "system_volume_l"
+    ],
+    "unchanged": [
+      "header_dn",
+      "vessel_l"
+    ]
+  }
+}

@@ -4,6 +4,7 @@
   "version": 1,
   "status": "fixed from the first live run on; until then the harness owner can still change it",
   "purpose": "Decide whether a promising change is better than the baseline, on original engineering cases.",
+  "since_2026-12-27": "The hard panel decides about general changes now, because every case here passed in the last live round. This panel shows whether a change breaks something. Its cases and the way they are run have not changed.",
   "cases": [
     "civ-takeoff-01a", "civ-takeoff-01c",
     "ele-feeder-01a", "ele-feeder-01c",

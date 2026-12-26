@@ -1,0 +1,30 @@
+{
+  "limits": {
+    "vmin": 0.75,
+    "cover": 1.2,
+    "outfall": 99.3
+  },
+  "best": [
+    200,
+    200,
+    300,
+    300,
+    300,
+    300,
+    300
+  ],
+  "values": {
+    "minimum_cost": {
+      "value": 88803.19,
+      "tol": 88.80319,
+      "unit": "$",
+      "traps": []
+    },
+    "naive_cost": {
+      "value": 94063.98,
+      "tol": 94.06398,
+      "unit": "$",
+      "traps": []
+    }
+  }
+}

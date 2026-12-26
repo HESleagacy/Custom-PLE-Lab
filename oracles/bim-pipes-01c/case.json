@@ -1,0 +1,45 @@
+{
+  "id": "bim-pipes-01c",
+  "family": "bim-pipes-01",
+  "version": 1,
+  "discipline": "mechanical",
+  "group": "hard",
+  "tags": [
+    "geometry",
+    "optimisation",
+    "bim"
+  ],
+  "deliverables": {
+    "pipes": {
+      "path": "/app/out/pipes.ifc",
+      "kind": "ifc"
+    },
+    "summary": {
+      "path": "/app/out/route_summary.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "lowest cost",
+  "workspace_needs": [
+    "python3",
+    "ifcopenshell"
+  ],
+  "budget": {
+    "agent_timeout_sec": 2400
+  },
+  "title": "The same hall with one opening further south",
+  "checker_from": "bim-pipes-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "bim-pipes-01a",
+    "what": "The second opening in the fire wall is 1.2 m further south",
+    "changed": [
+      "best",
+      "plain"
+    ],
+    "unchanged": [
+      "rules",
+      "empty_hall_cost"
+    ]
+  }
+}

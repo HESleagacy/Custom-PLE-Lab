@@ -1,0 +1,29 @@
+{
+  "id": "mcp-closeout-01a",
+  "family": "mcp-closeout-01",
+  "version": 1,
+  "discipline": "commissioning",
+  "group": "hard",
+  "tags": [
+    "tools",
+    "evidence",
+    "calculation"
+  ],
+  "deliverables": {
+    "closeout": {
+      "path": "/app/out/closeout.json",
+      "kind": "json"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "runner/mcp_server.py started beside the task"
+  ],
+  "budget": {
+    "agent_timeout_sec": 2400
+  },
+  "title": "Nine issues to close, assign or test again in a system with 57 tools",
+  "variant": {
+    "kind": "base"
+  }
+}

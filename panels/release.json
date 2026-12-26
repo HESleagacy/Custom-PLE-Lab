@@ -1,9 +1,10 @@
 {
   "schema": "ple-lab/panel/1",
   "panel": "release",
-  "version": 1,
+  "version": 2,
   "purpose": "A last check on cases nobody tuned against.",
-  "cases": ["rsv-01a", "rsv-01b", "rsv-02a", "rsv-02b", "rsv-03a", "rsv-03b"],
+  "cases": ["rsv-01a", "rsv-01b", "rsv-02a", "rsv-02b", "rsv-03a", "rsv-03b", "rsv-04a", "rsv-04b", "rsv-05a", "rsv-05b", "rsv-06a", "rsv-06b", "rsv-07a", "rsv-07b"],
+  "changes": "Version 2, 2026-12-27: added rsv-04 to rsv-07, which are built like the cases of the hard panel.",
   "contents": "Held by the test-suite owner in reserved/, which is ignored by git and left out of the handoff ZIP. Only ids, time limits and hashes are public.",
   "request_a_check": [
     "Freeze the harness commit, model and budget, and tell the test-suite owner.",

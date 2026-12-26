@@ -1,0 +1,6 @@
+device,count,spares,cartons,order_qty
+duplex,49,3,6,60
+gfci,10,2,3,12
+quad,15,2,3,18
+data,28,2,3,36
+floor_box,8,2,5,10

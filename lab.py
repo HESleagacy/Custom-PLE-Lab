@@ -167,7 +167,7 @@ def main() -> int:
         return sub
 
     sub = command("list", cmd_list, "List cases.", pick=True)
-    sub.add_argument("--panel", default="", choices=["", "fast", "comparison", "release"])
+    sub.add_argument("--panel", default="", choices=["", "fast", "comparison", "hard", "release"])
     sub = command("fast", cmd_fast, "Validate graders and simulated failures. No model calls.", pick=True)
     sub.add_argument("--out", type=Path, help="write the results document here")
     sub = command("stage", cmd_stage, "Copy only the solver-visible files of a case to a fresh folder.")
@@ -179,7 +179,7 @@ def main() -> int:
     sub.add_argument("--json", action="store_true", help="print the full result record")
     sub = command("grade", cmd_grade, "Grade RUN/<case>[/<repeat>]/ for every selected case.", pick=True)
     sub.add_argument("run", type=Path)
-    sub.add_argument("--panel", default="", choices=["", "fast", "comparison", "release"])
+    sub.add_argument("--panel", default="", choices=["", "fast", "comparison", "hard", "release"])
     sub.add_argument("--out", type=Path, help="write the results document here")
     sub = command("compare", cmd_compare, "Compare two results documents.")
     sub.add_argument("baseline", type=Path)

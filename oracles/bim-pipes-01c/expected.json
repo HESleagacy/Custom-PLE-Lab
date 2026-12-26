@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "structure": 100.0,
+    "tray": 150.0,
+    "service": 75.0,
+    "headroom": 2.5,
+    "near": 0.6,
+    "roof": 4.6
+  },
+  "best": {
+    "CHWS": 8920.0,
+    "CHWR": 10504.0,
+    "HWS": 5781.2,
+    "CWS": 2549.3,
+    "CA": 1695.6
+  },
+  "plain": {
+    "CHWS": 15253.0,
+    "CHWR": 11764.0,
+    "HWS": 5374.15,
+    "CWS": 2417.25,
+    "CA": 1626.0
+  },
+  "values": {
+    "empty_hall_cost": {
+      "value": 22875.0,
+      "tol": 22.875,
+      "unit": "$",
+      "traps": []
+    }
+  }
+}

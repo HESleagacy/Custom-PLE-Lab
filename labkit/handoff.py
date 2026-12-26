@@ -17,12 +17,12 @@ from .engine import LAB, SuiteError, case_ids, files_under
 
 ROOT = "ple-lab"  # the one folder everything sits in
 SINGLE = ["README.md", "NEXT_CASES.md", "lab.py", "run_harness.py", "adapter/Dockerfile", *(f"adapter/standin/{n}" for n in ("requirements.txt", "serve.py", "submission.yaml")),
-          *(f"labkit/{n}.py" for n in ("__init__", "engine", "evaluator", "office", "reasons", "suite", "trace")),
-          *(f"panels/{n}.json" for n in ("fast", "comparison", "release", "official_manifest", "pins")),
+          *(f"labkit/{n}.py" for n in ("__init__", "engine", "evaluator", "ifc", "office", "reasons", "shared", "suite", "trace")),
+          *(f"panels/{n}.json" for n in ("fast", "comparison", "hard", "release", "official_manifest", "pins")),
           "examples/failure_report.json", "examples/comparison.json"]
 PER_CASE = {  # allowed names inside fixtures/<id>/ and oracles/<id>/
-    "fixtures": r"brief\.md|inputs/.+\.(md|csv|txt|json|xlsx|dxf|png|log|py)|runner/(events\.json|mcp_server\.py)",
-    "oracles": r"(case|expected)\.json|(check|policies)\.py|NOTES\.md|samples/.+\.(json|jsonl|md|csv|txt|xlsx|docx|dxf|zip)"}
+    "fixtures": r"brief\.md|inputs/.+\.(md|csv|txt|json|xlsx|docx|pdf|ifc|dxf|png|log|py)|runner/(events\.json|mcp_server\.py)",
+    "oracles": r"(case|expected)\.json|(check|policies)\.py|NOTES\.md|samples/.+\.(json|jsonl|md|csv|txt|xlsx|docx|dxf|ifc|zip)"}
 FORBIDDEN = {
     "an API key": rb"nvapi-[\w-]{16,}|hf_[A-Za-z0-9]{20,}|sk-[\w-]{20,}|AKIA[0-9A-Z]{16}|AIza[\w-]{30,}",
     "a private key": rb"-----BEGIN [A-Z ]*PRIVATE KEY",

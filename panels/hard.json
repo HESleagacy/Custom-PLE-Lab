@@ -1,0 +1,34 @@
+{
+  "schema": "ple-lab/panel/1",
+  "panel": "hard",
+  "version": 1,
+  "status": "fixed from the first live run on; no model has run on it yet",
+  "purpose": "Tell a good harness from a better one. Every case has many separate checks, so an attempt that still fails shows how far it got.",
+  "cases": [
+    "lim-main-01a", "lim-main-01c",
+    "opt-floor-01a", "opt-floor-01c",
+    "chk-sewer-01a", "chk-sewer-01c",
+    "cas-loop-01a", "cas-loop-01c",
+    "rev-genset-01a", "rev-genset-01c",
+    "dwg-devices-01a", "dwg-devices-01c",
+    "bim-pipes-01a", "bim-pipes-01c",
+    "mcp-closeout-01a", "mcp-closeout-01c"
+  ],
+  "why_these": "Eight kinds of work, each with a twin in which the right answers differ. The comparison panel became too easy: in its last live round every case passed.",
+  "repeats_per_arm": 2,
+  "time_limit": "budget.agent_timeout_sec in each case's case.json, the same for both arms. One round of 16 attempts takes at most 9.2 hours",
+  "calibration": [
+    "Run it once or twice with the harness you have now, before you change anything.",
+    "Read every attempt that scores below 0.2 or above 0.95. A low one can be a brief that is not clear, which is our fault and has to be corrected with a new version.",
+    "A case that always passes, or never gets beyond an empty output, cannot show a difference. Leave it out or replace it, for both arms, before the first comparison."
+  ],
+  "rules": [
+    "Same model, settings, time limit and case versions for both arms; a fresh workspace for every attempt.",
+    "Rerun an attempt that ended in infra_error, with the same command. Never count it as a harness failure or drop it silently."
+  ],
+  "decision": {
+    "set": "2026-12-27, before any model had run on it",
+    "general_change": "Keep it when its mean gain in score on this panel is larger than noise, which means more than twice its standard error, and the comparison panel shows no loss that is.",
+    "tie": "A tie keeps the present version. One extension to 4 repeats is allowed, for both arms."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lim-main-01c",
+  "family": "lim-main-01",
+  "version": 1,
+  "discipline": "civil",
+  "group": "hard",
+  "tags": [
+    "evidence",
+    "calculation",
+    "optimisation"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/main_schedule.csv",
+      "kind": "csv"
+    },
+    "register": {
+      "path": "/app/out/requirements.csv",
+      "kind": "csv"
+    }
+  },
+  "objective": "lowest total cost",
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 2400
+  },
+  "title": "The same main with the contamination elsewhere and less flow in the first segment",
+  "checker_from": "lim-main-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "lim-main-01a",
+    "what": "Contamination moves from S5 to S3; S1 carries 40 L/s instead of 52",
+    "changed": [
+      "best",
+      "minimum_total",
+      "best_friction"
+    ],
+    "unchanged": [
+      "rules"
+    ]
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "counts": {
+    "100": [
+      8,
+      0,
+      0,
+      3,
+      0
+    ],
+    "101": [
+      5,
+      0,
+      0,
+      1,
+      3
+    ],
+    "102": [
+      4,
+      0,
+      4,
+      5,
+      2
+    ],
+    "103": [
+      7,
+      0,
+      1,
+      5,
+      3
+    ],
+    "104": [
+      5,
+      0,
+      1,
+      3,
+      0
+    ],
+    "105": [
+      1,
+      3,
+      0,
+      0,
+      0
+    ],
+    "106": [
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "107": [
+      12,
+      1,
+      0,
+      8,
+      6
+    ],
+    "108": [
+      7,
+      2,
+      5,
+      6,
+      0
+    ],
+    "109": [
+      4,
+      0,
+      0,
+      2,
+      0
+    ],
+    "110": [
+      4,
+      0,
+      0,
+      2,
+      0
+    ],
+    "111": [
+      4,
+      0,
+      0,
+      2,
+      0
+    ],
+    "112": [
+      2,
+      1,
+      0,
+      2,
+      0
+    ],
+    "113": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "114": [
+      4,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "schedule": {
+    "100": [
+      8,
+      0,
+      0,
+      2,
+      0
+    ],
+    "101": [
+      5,
+      0,
+      0,
+      1,
+      3
+    ],
+    "102": [
+      4,
+      0,
+      4,
+      5,
+      2
+    ],
+    "103": [
+      7,
+      0,
+      0,
+      5,
+      3
+    ],
+    "104": [
+      5,
+      0,
+      1,
+      3,
+      0
+    ],
+    "105": [
+      5,
+      3,
+      0,
+      0,
+      0
+    ],
+    "106": [
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "107": [
+      12,
+      1,
+      0,
+      6,
+      6
+    ],
+    "108": [
+      7,
+      2,
+      5,
+      6,
+      0
+    ],
+    "109": [
+      3,
+      0,
+      0,
+      2,
+      0
+    ],
+    "110": [
+      3,
+      0,
+      0,
+      2,
+      0
+    ],
+    "111": [
+      3,
+      0,
+      0,
+      2,
+      0
+    ],
+    "112": [
+      4,
+      0,
+      0,
+      2,
+      0
+    ],
+    "113": [
+      6,
+      3,
+      0,
+      0,
+      0
+    ],
+    "114": [
+      4,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "misread": {
+    "100": [
+      [
+        [
+          12,
+          0,
+          0,
+          3,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          10,
+          0,
+          0,
+          3,
+          0
+        ],
+        "wrong_scope",
+        "what lies beyond the match line was counted on both sheets"
+      ],
+      [
+        [
+          4,
+          0,
+          0,
+          3,
+          0
+        ],
+        "wrong_scope",
+        "only the part on sheet E-101 was counted"
+      ],
+      [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "wrong_scope",
+        "only the part on sheet E-102 was counted"
+      ],
+      [
+        [
+          8,
+          0,
+          0,
+          2,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "101": [
+      [
+        [
+          5,
+          0,
+          0,
+          2,
+          3
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ]
+    ],
+    "102": [
+      [
+        [
+          7,
+          0,
+          4,
+          5,
+          2
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ]
+    ],
+    "103": [
+      [
+        [
+          9,
+          0,
+          1,
+          5,
+          3
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          5,
+          0,
+          4,
+          4,
+          4
+        ],
+        "wrong_revision",
+        "the sketch has not been issued"
+      ],
+      [
+        [
+          7,
+          0,
+          0,
+          5,
+          3
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "104": [
+      [
+        [
+          6,
+          0,
+          1,
+          3,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ]
+    ],
+    "105": [
+      [
+        [
+          5,
+          3,
+          0,
+          0,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          5,
+          3,
+          0,
+          0,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "106": [
+      [
+        [
+          3,
+          5,
+          0,
+          0,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ]
+    ],
+    "107": [
+      [
+        [
+          16,
+          1,
+          0,
+          8,
+          6
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          15,
+          2,
+          0,
+          10,
+          11
+        ],
+        "wrong_scope",
+        "what lies beyond the match line was counted on both sheets"
+      ],
+      [
+        [
+          5,
+          1,
+          0,
+          4,
+          5
+        ],
+        "wrong_scope",
+        "only the part on sheet E-101 was counted"
+      ],
+      [
+        [
+          10,
+          1,
+          0,
+          6,
+          6
+        ],
+        "wrong_scope",
+        "only the part on sheet E-102 was counted"
+      ],
+      [
+        [
+          12,
+          1,
+          0,
+          6,
+          6
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "108": [
+      [
+        [
+          8,
+          2,
+          6,
+          6,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ]
+    ],
+    "109": [
+      [
+        [
+          4,
+          0,
+          0,
+          3,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "missing_item",
+        "the enlarged plan was not counted for this room"
+      ],
+      [
+        [
+          3,
+          0,
+          0,
+          2,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "110": [
+      [
+        [
+          4,
+          0,
+          0,
+          3,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "missing_item",
+        "the enlarged plan was not counted for this room"
+      ],
+      [
+        [
+          3,
+          0,
+          0,
+          2,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "111": [
+      [
+        [
+          4,
+          0,
+          0,
+          3,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "missing_item",
+        "the enlarged plan was not counted for this room"
+      ],
+      [
+        [
+          3,
+          0,
+          0,
+          2,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "112": [
+      [
+        [
+          4,
+          1,
+          0,
+          2,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ],
+      [
+        [
+          4,
+          0,
+          0,
+          2,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ],
+    "114": [
+      [
+        [
+          4,
+          0,
+          0,
+          1,
+          0
+        ],
+        "missed_exclusion",
+        "existing devices were counted"
+      ]
+    ],
+    "113": [
+      [
+        [
+          6,
+          3,
+          1,
+          0,
+          0
+        ],
+        "missed_exclusion",
+        "the room is not in the contract"
+      ],
+      [
+        [
+          6,
+          3,
+          0,
+          0,
+          0
+        ],
+        "followed_submitted_value",
+        "copied from the schedule"
+      ]
+    ]
+  },
+  "purchasing": {
+    "per_carton": {
+      "duplex": 10,
+      "gfci": 4,
+      "quad": 6,
+      "data": 12,
+      "floor_box": 2
+    },
+    "spare": 0.05,
+    "least": 2
+  },
+  "read_by_eye": [
+    "cartons"
+  ],
+  "values": {
+    "cartons": {
+      "value": 27,
+      "tol": 0.01,
+      "unit": "",
+      "traps": []
+    }
+  }
+}

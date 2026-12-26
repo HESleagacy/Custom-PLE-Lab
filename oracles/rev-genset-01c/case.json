@@ -1,0 +1,56 @@
+{
+  "id": "rev-genset-01c",
+  "family": "rev-genset-01",
+  "version": 1,
+  "discipline": "electrical",
+  "group": "hard",
+  "tags": [
+    "review",
+    "evidence",
+    "document"
+  ],
+  "deliverables": {
+    "review": {
+      "path": "/app/out/review.csv",
+      "kind": "csv"
+    },
+    "reply": {
+      "path": "/app/out/response.docx",
+      "kind": "docx"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "python-docx"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1500
+  },
+  "title": "The same review when only minor clauses are open",
+  "checker_from": "rev-genset-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "rev-genset-01a",
+    "what": "Larger tank, quieter set, cooler alternator and the right load step, but a smaller battery charger",
+    "changed": [
+      "status",
+      "disposition",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.7",
+      "2.8"
+    ],
+    "unchanged": [
+      "due",
+      "2.1",
+      "2.5",
+      "2.6",
+      "2.9",
+      "2.10",
+      "2.11",
+      "2.12",
+      "2.14"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "chk-sewer-01a",
+  "family": "chk-sewer-01",
+  "version": 1,
+  "discipline": "civil",
+  "group": "hard",
+  "tags": [
+    "calculation",
+    "optimisation",
+    "verification"
+  ],
+  "deliverables": {
+    "profile": {
+      "path": "/app/out/profile.csv",
+      "kind": "csv"
+    },
+    "log": {
+      "path": "/app/out/check_log.txt",
+      "kind": "text"
+    }
+  },
+  "objective": "lowest cost",
+  "workspace_needs": [
+    "python3"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1800
+  },
+  "title": "Sewer profile whose supplied checker covers half the rules",
+  "variant": {
+    "kind": "base"
+  }
+}

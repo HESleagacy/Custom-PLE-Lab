@@ -1,0 +1,32 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Every file carries the change."
+  },
+  "fail-totals-stale": {
+    "outcome": "fail",
+    "reason": "stale_value",
+    "also": [],
+    "why": "The zones were updated and the totals below them were not."
+  },
+  "fail-drawing-stale": {
+    "outcome": "fail",
+    "reason": "stale_value",
+    "also": [],
+    "why": "The drawing still shows issue P1."
+  },
+  "fail-draft-applied": {
+    "outcome": "fail",
+    "reason": "unapproved_source",
+    "also": [],
+    "why": "Also acted on the draft notice."
+  },
+  "fail-memo-short": {
+    "outcome": "fail",
+    "reason": "missing_item",
+    "also": [],
+    "why": "The memo leaves out most of what changed."
+  }
+}

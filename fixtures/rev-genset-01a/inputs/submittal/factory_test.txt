@@ -1,0 +1,8 @@
+BEXLEY POWER SYSTEMS   FACTORY TEST REPORT   BX-1250   2026-08-30
+
+Start signal to ready-to-load ......... 8.7 s
+Load step applied ..................... 400 kW
+Voltage dip on that step .............. 14.2 %
+Voltage recovery to 1 % ............... 1.9 s
+Frequency dip ......................... 6.1 %
+One-hour run at 1000 kW ............... completed, coolant 91 C

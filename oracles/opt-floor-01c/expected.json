@@ -1,0 +1,33 @@
+{
+  "loads": {
+    "dead": 3.4,
+    "live": 3.0,
+    "plant": 7.5,
+    "freq": 3.3
+  },
+  "best": {
+    "B1": "IPE330",
+    "B2": "IPE330",
+    "B3": "IPE500",
+    "B4": "IPE500",
+    "B5": "IPE270",
+    "B6": "IPE330",
+    "B7": "IPE330",
+    "B8": "IPE500",
+    "B9": "IPE270"
+  },
+  "values": {
+    "minimum_total": {
+      "value": 108899.96,
+      "tol": 10.889996,
+      "unit": "$",
+      "traps": []
+    },
+    "naive_total": {
+      "value": 117848.84,
+      "tol": 11.784884,
+      "unit": "$",
+      "traps": []
+    }
+  }
+}

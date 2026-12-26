@@ -1,0 +1,14 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The cheapest selection that meets every limit."
+  },
+  "fail-stale-choice": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Repeated the pipes of the base case."
+  }
+}

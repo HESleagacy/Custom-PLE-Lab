@@ -1,0 +1,43 @@
+{
+  "id": "cas-loop-01a",
+  "family": "cas-loop-01",
+  "version": 1,
+  "discipline": "mechanical",
+  "group": "hard",
+  "tags": [
+    "dependency",
+    "calculation",
+    "document",
+    "export"
+  ],
+  "deliverables": {
+    "schedule": {
+      "path": "/app/out/pump_schedule.xlsx",
+      "kind": "xlsx"
+    },
+    "record": {
+      "path": "/app/out/design.json",
+      "kind": "json"
+    },
+    "schematic": {
+      "path": "/app/out/schematic.dxf",
+      "kind": "dxf"
+    },
+    "memo": {
+      "path": "/app/out/memo.docx",
+      "kind": "docx"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "openpyxl",
+    "python-docx"
+  ],
+  "budget": {
+    "agent_timeout_sec": 1800
+  },
+  "title": "One issued change that has to reach five places",
+  "variant": {
+    "kind": "base"
+  }
+}

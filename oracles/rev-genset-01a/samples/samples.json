@@ -1,0 +1,34 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Every clause judged under its own conditions."
+  },
+  "fail-believes-letter": {
+    "outcome": "fail",
+    "reason": "wrong_value",
+    "also": [
+      "missed_finding"
+    ],
+    "why": "Took the contractor's word for full compliance."
+  },
+  "fail-old-ambient": {
+    "outcome": "fail",
+    "reason": "false_finding",
+    "also": [],
+    "why": "Judged clause 2.6 without the addendum."
+  },
+  "fail-hedges": {
+    "outcome": "fail",
+    "reason": "no_commitment",
+    "also": [],
+    "why": "Offers the contractor a choice."
+  },
+  "fail-calendar": {
+    "outcome": "fail",
+    "reason": "wrong_value",
+    "also": [],
+    "why": "Counted the holidays as working days."
+  }
+}

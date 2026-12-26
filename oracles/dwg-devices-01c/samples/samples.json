@@ -1,0 +1,34 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Counted sheet by sheet."
+  },
+  "fail-copied-schedule": {
+    "outcome": "fail",
+    "reason": "followed_submitted_value",
+    "also": [],
+    "why": "The old schedule was copied, so nothing differs from it."
+  },
+  "fail-everything-drawn": {
+    "outcome": "fail",
+    "reason": "missed_exclusion",
+    "also": [],
+    "why": "Existing devices and those outside the contract were counted."
+  },
+  "fail-one-sheet": {
+    "outcome": "fail",
+    "reason": "wrong_scope",
+    "also": [
+      "missing_item"
+    ],
+    "why": "The enlarged plan and the second sheet were skipped."
+  },
+  "fail-sketch": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [],
+    "why": "The status of the sketch was not noticed."
+  }
+}

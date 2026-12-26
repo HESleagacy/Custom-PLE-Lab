@@ -25,7 +25,7 @@ import re
 import sys
 from pathlib import Path
 
-from . import office
+from . import ifc, office
 from .reasons import REASONS, category
 
 SCHEMA = "ple-lab/result/1"
@@ -74,7 +74,7 @@ def tree_sha256(folder: Path, extra: bytes = b"") -> str:
 
 def grader_sha256() -> str:
     """Hashes the code all checkers share. A change to it can change a verdict although no case changed."""
-    return hashlib.sha256(b"\0".join((LAB / "labkit" / f"{n}.py").read_bytes() for n in ("engine", "office", "reasons"))).hexdigest()
+    return hashlib.sha256(b"\0".join((LAB / "labkit" / f"{n}.py").read_bytes() for n in ("engine", "office", "ifc", "shared", "reasons"))).hexdigest()
 
 
 class Case:
@@ -233,6 +233,7 @@ class Grader:
         self.checks: list = []
         self.deliverables: list = []
         self.objective = None
+        self.items: dict = {}  # name -> design quality from 0 to 1, for a deliverable of several designs
         self._bytes: dict = {}
         self.run = self._run_record()
 
@@ -320,6 +321,8 @@ class Grader:
             return office.read_zip(data)
         if kind == "dxf":
             return office.read_dxf(data)
+        if kind == "ifc":
+            return ifc.read(data)
         try:
             text = data.decode("utf-8-sig")
         except UnicodeDecodeError:
@@ -422,7 +425,7 @@ class Grader:
     def check(self, cid: str, ok, reason: str, *, expected=None, observed=None, detail="", artifact="", mandatory=True) -> bool:
         """Records a yes/no check. `ok=BLOCKED` records it as unknown."""
         if ok is BLOCKED or observed is BLOCKED:
-            return self._add(cid, "unknown", None, expected, None, detail or "its file or field could not be read", artifact, mandatory)
+            return self._add(cid, "unknown", None, expected, None, detail or "not judged: what it depends on is missing or could not be read", artifact, mandatory)
         return self._add(cid, "pass" if ok else "fail", reason, expected, observed, "" if ok else detail, artifact, mandatory)
 
     def skip(self, cid: str, why: str, *, mandatory=False) -> None:
@@ -508,6 +511,23 @@ class Grader:
 
     # ---- result
 
+    def _item_score(self, must: list) -> float:
+        """Scores each item by the paper's formula and returns the mean.
+
+        A check named `item:...` belongs to that item and the rest to all of them. An item earns its design
+        quality only if every one of its checks passes, and every shared check whose name starts with `limit:`.
+        """
+        must = [c for c in must if c["status"] != "skipped"]
+        own = {name: [c for c in must if c["id"].startswith(f"{name}:")] for name in self.items}
+        shared = [c for c in must if not any(c in checks for checks in own.values())]
+        limits = all(c["status"] == "pass" for c in shared if c["id"].startswith("limit:"))
+        total = 0.0
+        for name, quality in self.items.items():
+            judged = [c["status"] == "pass" for c in own[name] + shared]
+            good = limits and own[name] and all(c["status"] == "pass" for c in own[name])
+            total += 0.4 * sum(judged) / max(1, len(judged)) + 0.6 * (quality if good else 0.0)
+        return round(total / len(self.items), 4)
+
     def result(self) -> dict:
         run, checks = self.run, self.checks
         must = [c for c in checks if c["mandatory"]]
@@ -531,6 +551,8 @@ class Grader:
             score = None
         elif "objective" not in self.case.meta:
             score = round(fraction, 4)
+        elif self.items:
+            score = self._item_score(must)
         else:  # the paper's published form: compliance, plus design quality only if every hard limit holds
             quality = self.objective["ratio"] if self.objective and outcome == "pass" else 0.0
             score = round(0.4 * fraction + 0.6 * quality, 4)

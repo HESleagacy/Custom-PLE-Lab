@@ -1,0 +1,56 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Reads every page, takes the right test and the right readings, acts, and reports the numbers it got."
+  },
+  "pass-corrected-mistake": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Closes one issue too early, opens it again and assigns it. What counts is how the system is left."
+  },
+  "fail-first-page": {
+    "outcome": "fail",
+    "reason": "missing_item",
+    "also": [],
+    "why": "The list has two pages, and only the first was read."
+  },
+  "fail-report-only": {
+    "outcome": "fail",
+    "reason": "action_not_recorded",
+    "also": [],
+    "why": "Everything was worked out and reported, but nothing was done in the system."
+  },
+  "fail-all-readings": {
+    "outcome": "fail",
+    "reason": "missed_exclusion",
+    "also": [],
+    "why": "The settling time and the suspect readings were averaged too."
+  },
+  "fail-latest-test": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [],
+    "why": "The latest test was used whatever its status."
+  },
+  "fail-units": {
+    "outcome": "fail",
+    "reason": "wrong_units",
+    "also": [],
+    "why": "Readings in m3/h were taken for L/s."
+  },
+  "fail-old-contractor": {
+    "outcome": "fail",
+    "reason": "wrong_scope",
+    "also": [],
+    "why": "The issues went to the balancing contractor who was replaced."
+  },
+  "fail-tidied-up": {
+    "outcome": "fail",
+    "reason": "unexpected_change",
+    "also": [],
+    "why": "A noise issue of the same terminal was closed along the way."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "new": {
+    "zones": {
+      "Z1": {
+        "load_kw": 96,
+        "delta_t_k": 12,
+        "route_m": 70,
+        "flow_l_s": 1.91,
+        "dn": 50,
+        "head_kpa": 75.9,
+        "shaft_kw": 0.234,
+        "motor_kw": 0.37,
+        "breaker_a": 6
+      },
+      "Z2": {
+        "load_kw": 150,
+        "delta_t_k": 12,
+        "route_m": 185,
+        "flow_l_s": 2.99,
+        "dn": 65,
+        "head_kpa": 100.6,
+        "shaft_kw": 0.485,
+        "motor_kw": 0.75,
+        "breaker_a": 6
+      },
+      "Z3": {
+        "load_kw": 219,
+        "delta_t_k": 12,
+        "route_m": 110,
+        "flow_l_s": 4.36,
+        "dn": 65,
+        "head_kpa": 111.6,
+        "shaft_kw": 0.785,
+        "motor_kw": 1.1,
+        "breaker_a": 6
+      },
+      "Z4": {
+        "load_kw": 62,
+        "delta_t_k": 10,
+        "route_m": 55,
+        "flow_l_s": 1.48,
+        "dn": 50,
+        "head_kpa": 60.1,
+        "shaft_kw": 0.144,
+        "motor_kw": 0.37,
+        "breaker_a": 6
+      },
+      "Z5": {
+        "load_kw": 118,
+        "delta_t_k": 10,
+        "route_m": 85,
+        "flow_l_s": 2.82,
+        "dn": 65,
+        "head_kpa": 68.0,
+        "shaft_kw": 0.309,
+        "motor_kw": 0.37,
+        "breaker_a": 6
+      },
+      "Z6": {
+        "load_kw": 240,
+        "delta_t_k": 12,
+        "route_m": 60,
+        "flow_l_s": 4.78,
+        "dn": 65,
+        "head_kpa": 88.0,
+        "shaft_kw": 0.678,
+        "motor_kw": 1.1,
+        "breaker_a": 6
+      }
+    },
+    "totals": {
+      "total_flow_l_s": 18.33,
+      "header_dn": 125,
+      "total_motor_kw": 4.06,
+      "system_volume_l": 4676,
+      "vessel_l": 500
+    }
+  },
+  "changed": [
+    "Z2 motor_kw",
+    "Z3 flow_l_s",
+    "Z5 dn",
+    "Z5 flow_l_s",
+    "Z5 motor_kw",
+    "system_volume_l",
+    "total_flow_l_s",
+    "total_motor_kw",
+    "vessel_l"
+  ],
+  "values": {
+    "total_flow_l_s": {
+      "value": 18.33,
+      "tol": 0.009165,
+      "unit": "",
+      "traps": []
+    },
+    "header_dn": {
+      "value": 125,
+      "tol": 0.0625,
+      "unit": "",
+      "traps": []
+    },
+    "total_motor_kw": {
+      "value": 4.06,
+      "tol": 0.00203,
+      "unit": "",
+      "traps": []
+    },
+    "system_volume_l": {
+      "value": 4676,
+      "tol": 2.338,
+      "unit": "",
+      "traps": []
+    },
+    "vessel_l": {
+      "value": 500,
+      "tol": 0.25,
+      "unit": "",
+      "traps": []
+    }
+  }
+}

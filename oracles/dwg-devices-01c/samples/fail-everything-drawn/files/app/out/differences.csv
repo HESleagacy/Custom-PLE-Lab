@@ -1,0 +1,11 @@
+room,device,schedule_qty,drawing_qty
+100,data,2,3
+102,duplex,4,7
+103,quad,0,1
+107,data,6,8
+109,duplex,3,4
+110,duplex,3,4
+111,duplex,3,4
+112,duplex,4,2
+112,gfci,0,1
+113,quad,0,1

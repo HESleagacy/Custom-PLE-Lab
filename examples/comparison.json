@@ -43,12 +43,18 @@
     "baseline_runtime_sec": 210.0,
     "baseline_requests": 31.0,
     "baseline_tokens": 46200.0,
+    "baseline_new_input_tokens": 41000.0,
+    "baseline_cached_tokens": 0.0,
+    "baseline_output_tokens": 5200.0,
     "baseline_cost_usd": 0.34,
     "candidate_pass_rate": 0.8333,
     "candidate_score": 0.9681,
     "candidate_runtime_sec": 260.0,
     "candidate_requests": 36.0,
     "candidate_tokens": 58100.0,
+    "candidate_new_input_tokens": 52000.0,
+    "candidate_cached_tokens": 0.0,
+    "candidate_output_tokens": 6100.0,
     "candidate_cost_usd": null
   },
   "excluded": {},
@@ -81,6 +87,9 @@
         "runtime_sec": 210.0,
         "requests": 31.0,
         "tokens": 46200.0,
+        "new_input_tokens": 41000.0,
+        "cached_tokens": 0.0,
+        "output_tokens": 5200.0,
         "cost_usd": 0.34,
         "reasons": [
           "wrong_revision"
@@ -103,6 +112,9 @@
         "runtime_sec": 260.0,
         "requests": 36.0,
         "tokens": 58100.0,
+        "new_input_tokens": 52000.0,
+        "cached_tokens": 0.0,
+        "output_tokens": 6100.0,
         "cost_usd": null,
         "reasons": []
       }
@@ -132,6 +144,9 @@
         "runtime_sec": 210.0,
         "requests": 31.0,
         "tokens": 46200.0,
+        "new_input_tokens": 41000.0,
+        "cached_tokens": 0.0,
+        "output_tokens": 5200.0,
         "cost_usd": 0.34,
         "reasons": [
           "hard_limit_violated"
@@ -154,6 +169,9 @@
         "runtime_sec": 260.0,
         "requests": 36.0,
         "tokens": 58100.0,
+        "new_input_tokens": 52000.0,
+        "cached_tokens": 0.0,
+        "output_tokens": 6100.0,
         "cost_usd": null,
         "reasons": []
       }
@@ -183,6 +201,9 @@
         "runtime_sec": 210.0,
         "requests": 31.0,
         "tokens": 46200.0,
+        "new_input_tokens": 41000.0,
+        "cached_tokens": 0.0,
+        "output_tokens": 5200.0,
         "cost_usd": 0.34,
         "reasons": []
       },
@@ -203,6 +224,9 @@
         "runtime_sec": 260.0,
         "requests": 36.0,
         "tokens": 58100.0,
+        "new_input_tokens": 52000.0,
+        "cached_tokens": 0.0,
+        "output_tokens": 6100.0,
         "cost_usd": null,
         "reasons": [
           "inconsistent_outputs"

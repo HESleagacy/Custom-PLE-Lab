@@ -1,0 +1,78 @@
+{
+  "issue": "P2",
+  "zones": {
+    "Z1": {
+      "load_kw": 96,
+      "delta_t_k": 12,
+      "route_m": 70,
+      "flow_l_s": 1.91,
+      "dn": 50,
+      "head_kpa": 75.9,
+      "shaft_kw": 0.234,
+      "motor_kw": 0.37,
+      "breaker_a": 6
+    },
+    "Z2": {
+      "load_kw": 150,
+      "delta_t_k": 12,
+      "route_m": 130,
+      "flow_l_s": 2.99,
+      "dn": 65,
+      "head_kpa": 84.1,
+      "shaft_kw": 0.405,
+      "motor_kw": 0.55,
+      "breaker_a": 6
+    },
+    "Z3": {
+      "load_kw": 323,
+      "delta_t_k": 12,
+      "route_m": 110,
+      "flow_l_s": 6.43,
+      "dn": 80,
+      "head_kpa": 102.3,
+      "shaft_kw": 1.061,
+      "motor_kw": 1.5,
+      "breaker_a": 10
+    },
+    "Z4": {
+      "load_kw": 62,
+      "delta_t_k": 10,
+      "route_m": 55,
+      "flow_l_s": 1.48,
+      "dn": 50,
+      "head_kpa": 60.1,
+      "shaft_kw": 0.144,
+      "motor_kw": 0.37,
+      "breaker_a": 6
+    },
+    "Z5": {
+      "load_kw": 118,
+      "delta_t_k": 8,
+      "route_m": 85,
+      "flow_l_s": 3.52,
+      "dn": 65,
+      "head_kpa": 79.7,
+      "shaft_kw": 0.453,
+      "motor_kw": 0.55,
+      "breaker_a": 6
+    },
+    "Z6": {
+      "load_kw": 240,
+      "delta_t_k": 12,
+      "route_m": 60,
+      "flow_l_s": 4.78,
+      "dn": 65,
+      "head_kpa": 88.0,
+      "shaft_kw": 0.678,
+      "motor_kw": 1.1,
+      "breaker_a": 6
+    }
+  },
+  "totals": {
+    "total_flow_l_s": 21.11,
+    "header_dn": 125,
+    "total_motor_kw": 4.44,
+    "system_volume_l": 4577,
+    "vessel_l": 500
+  }
+}

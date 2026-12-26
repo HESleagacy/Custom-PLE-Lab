@@ -1,0 +1,6 @@
+service,use,insulated_diameter_mm,start_x_m,start_y_m,start_z_m,end_x_m,end_y_m,end_z_m,least_run_m,price_per_m,price_per_bend
+CHWS,chilled water supply,300,40.600,30.600,3.500,58.600,28.700,1.400,0.6,310,420
+CHWR,chilled water return,300,40.600,29.800,3.500,58.600,27.900,1.400,0.6,310,420
+HWS,hot water,180,40.600,27.200,3.000,59.000,29.900,1.200,0.4,165,190
+CWS,cold water,120,40.600,23.600,2.900,55.200,22.000,1.200,0.3,95,80
+CA,compressed air,60,40.600,21.200,2.800,53.000,31.300,1.200,0.2,60,45

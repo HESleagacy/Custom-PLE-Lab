@@ -1,0 +1,48 @@
+{
+  "id": "dwg-devices-01c",
+  "family": "dwg-devices-01",
+  "version": 1,
+  "discipline": "electrical",
+  "group": "hard",
+  "tags": [
+    "drawings",
+    "evidence",
+    "calculation"
+  ],
+  "deliverables": {
+    "count": {
+      "path": "/app/out/device_count.csv",
+      "kind": "csv"
+    },
+    "differences": {
+      "path": "/app/out/differences.csv",
+      "kind": "csv"
+    },
+    "order": {
+      "path": "/app/out/order.csv",
+      "kind": "csv"
+    }
+  },
+  "workspace_needs": [
+    "python3",
+    "a PDF reader"
+  ],
+  "budget": {
+    "agent_timeout_sec": 2400
+  },
+  "title": "Other devices, one study room drawn on the plan, and a sketch that was not issued",
+  "checker_from": "dwg-devices-01a",
+  "variant": {
+    "kind": "meaning_changing",
+    "of": "dwg-devices-01a",
+    "what": "Other devices in every room, study 4 is drawn on the plan, and the sketch for room 103 is preliminary",
+    "changed": [
+      "counts",
+      "schedule",
+      "cartons"
+    ],
+    "unchanged": [
+      "purchasing"
+    ]
+  }
+}

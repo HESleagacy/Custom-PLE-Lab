@@ -1,0 +1,34 @@
+{
+  "pass-reference": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "The cheapest selection that meets every limit."
+  },
+  "pass-naive": {
+    "outcome": "pass",
+    "reason": null,
+    "also": [],
+    "why": "Ductile iron throughout: safe, and earns nothing for design."
+  },
+  "fail-segment-by-segment": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Each segment is the cheapest on its own, and together they lose too much head."
+  },
+  "fail-superseded": {
+    "outcome": "fail",
+    "reason": "wrong_revision",
+    "also": [
+      "hard_limit_violated"
+    ],
+    "why": "Worked from Revision 2."
+  },
+  "fail-footnotes": {
+    "outcome": "fail",
+    "reason": "hard_limit_violated",
+    "also": [],
+    "why": "Chose a pipe the supplier's notes rule out, in contaminated ground."
+  }
+}
