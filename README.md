@@ -331,8 +331,14 @@ failed each time when the code was broken on purpose in 36 places.
 | Ctrl-C, a closed terminal, a stop during a build | No container left behind, and the same command went on |
 
 Since 2026-12-26 it has also run the comparison panel with a real model, on GitHub's Linux machines. It has not met a `google-cloud/*` model server
-yet. The solver's container got tools for PDF and IFC files on 2026-12-27, and its image has not been built since. `authoring/test_adapter.py`
-repeats the part that needs no Docker. The generators and tests in `authoring/` are in our working copy, not in the review ZIP.
+yet.
+
+On 2026-12-27 the solver's container got tools for PDF, DXF and IFC files. On the same Mac, each of them opened the cases' own files in it, with no
+network. Then two scripted harnesses did the whole hard panel in it, 32 attempts without a fault. The one that hands in the reference answers passed all
+16 cases, also the one in which it has to work through the project system. The one that hands in known wrong answers failed all 16, each for the
+expected reason.
+
+`authoring/test_adapter.py` repeats the part that needs no Docker. The generators and tests in `authoring/` are in our working copy, not in the review ZIP.
 
 ## Limits
 

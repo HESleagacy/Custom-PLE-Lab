@@ -359,18 +359,18 @@
       "support_sha256": "5a4f966feb3aafd237b05f970f533a8fbb93b0537fc08ec1f15328a0be03d1ba"
     },
     "rsv-03a": {
-      "version": 1,
+      "version": 2,
       "time_limit_sec": 900,
       "fixture_sha256": "098f19cb64fae50352c3f84857d5aed0db7d079f12b261a2f16f66943cc475ee",
-      "oracle_sha256": "1ecdb56b0f88947aef0615472bb7d1eea8168d50f74343367d257f387a2703b7",
-      "support_sha256": "53d3f7d786836721e5b966f9195a70b3e9ac7ca424cd143a649e6657fed13fce"
+      "oracle_sha256": "96fc108fcfa1781e4c6daf5d342a2b937fd7d851753c50f1340de67b6cd8273b",
+      "support_sha256": "42a6a7df0a013bac1da6605ea5d278883e79bfe3e441a3d7601ca04989878e5f"
     },
     "rsv-03b": {
-      "version": 1,
+      "version": 2,
       "time_limit_sec": 900,
       "fixture_sha256": "c51f34ccaa6f706add349d670475eb562aeb94a185683d6516aa0605d4454c61",
-      "oracle_sha256": "b5587aa427de3edceeef911783ac639cb56cdd8efbdce19a0bd7042e39faaa79",
-      "support_sha256": "6369e752b3ed6dbc2a7b0df65c0282fbd2385b033e38000b88b98459bb8a7f99"
+      "oracle_sha256": "08c1f64e5202630e54f27526e3beabb932809a63e5d73087c34f3d31f6540ce1",
+      "support_sha256": "dda04c28e71ed97dcdb643e28ed0bbf3b3ca59384877dbc924a043ce31b19394"
     },
     "rsv-04a": {
       "version": 1,
