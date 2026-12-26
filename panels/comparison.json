@@ -20,10 +20,11 @@
   ],
   "decision": {
     "set": "2026-12-23, before any candidate had run",
-    "keep": "Keep a change when its mean gain in score is larger than noise, which means more than twice its standard error.",
-    "check_first": "If a case loses two or more of its three passes, explain that from those attempts before keeping the change.",
+    "general_change": "Keep it when its mean gain in score on this panel is larger than noise, which means more than twice its standard error.",
+    "fix_for_one_failure": "Compare it on the case that shows the failure, with 6 repeats. Keep it when its gain in score there is larger than noise and this panel shows no loss that is.",
+    "look_first": "If a case loses two or more of its three passes, read those attempts before keeping the change. It is a reason to look, not to reject.",
     "tie": "A tie keeps the baseline. One extension to 6 repeats is allowed, for both harnesses.",
-    "reliability": "Simulated: with nothing changed it keeps a change by luck in about 3 of 100 comparisons, or 5 with the extension. It notices a real gain of about 0.1 half of the time with 3 repeats, and about three quarters of the time with 6."
+    "reliability": "Simulated; the table is in README.md under 'When to keep a change'."
   },
   "official_subset": {"file": "official_manifest.json", "proposal": "follow_up", "note": "Kept separate: official and original scores are never averaged together."}
 }

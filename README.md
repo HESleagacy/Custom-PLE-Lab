@@ -69,9 +69,19 @@ uv run --project ple --python 3.12 python ple-lab/run_harness.py \
   --env-file ple-lab/.env --case civ-takeoff-01a --out ple-lab/runs/first
 ```
 
-**3. Run it: the same command with `--run`.** This builds both harnesses and calls the model. When one case works, use a new `--out` and
-`--panel comparison` in place of `--case`: 8 cases, 3 repeats each, 48 attempts, at most 18 hours. On a Mac, put `caffeinate -i` in front of a
-long run so that the machine does not sleep.
+**3. Run it: the same command with `--run`.** This builds both harnesses and calls the model.
+
+**4. Measure the baseline, then compare.** When one case works, run the baseline alone on the comparison panel: 8 cases with 3 repeats each make
+24 attempts, at most 9 hours. On a Mac, put `caffeinate -i` in front of a long run so that the machine does not sleep.
+
+```bash
+uv run --project ple --python 3.12 python ple-lab/run_harness.py baseline=Datumloop-ple@pi-baseline \
+  --model openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b --model-url https://integrate.api.nvidia.com/v1 \
+  --env-file ple-lab/.env --panel comparison --out ple-lab/runs/main --run
+```
+
+To test a change, put it after the baseline in the same command, under a name of its own: `mcp-fix=Datumloop-ple@MY-BRANCH`. The baseline's
+attempts are used again, so each candidate adds 24. [When to keep a change](#when-to-keep-a-change) is the rule for deciding.
 
 - **A harness** is `NAME=REPOSITORY@COMMIT`, where a branch name works too, or `NAME=FOLDER`. A commit is copied out and the repository is
   only read, so `pi-baseline` stays untouched. With two, the first is the baseline.
@@ -80,8 +90,8 @@ long run so that the machine does not sleep.
 - **The key** is `MODEL_API_KEY`, from the environment or `--env-file`. For an NVIDIA address, `NVIDIA_API_KEY` works too. For
   `google-cloud/*` models set `MODEL_PROXY_URL` and `MODEL_PROXY_KEY`, as for the kit. Keys are masked in everything that is saved.
 - **To measure noise,** give the same commit twice: `a=Datumloop-ple@pi-baseline b=Datumloop-ple@pi-baseline`.
-- **To go on after a stop,** run the same command again. Finished attempts are kept, and only missing ones are run. A changed harness, model or
-  case is refused, so that one folder never mixes two experiments.
+- **To go on after a stop,** run the same command again. Finished attempts are kept, and only missing ones are run. A changed model or case
+  needs a new `--out` folder, and a changed harness another name, so that no result ever mixes two versions.
 - **A harness that crashes, never starts or runs out of time** has failed, and the line under the attempt says which.
 - **An infrastructure fault** (Docker, the network, or a model that never answers) is recorded and not scored, and the same command tries that
   attempt again. Two in a row, or a silent model, stop the run.
@@ -138,18 +148,29 @@ larger than noise, and its gain in pass rate is not.
 
 Set on 2026-12-23, before any candidate had run, so that a result cannot pick its own rule.
 
-1. **Run the baseline alone first,** on the comparison panel: 24 attempts, at most 9 hours. It shows which cases are too easy or too hard. Give
-   every later candidate the same `--out` folder and a name of its own, and it reuses these attempts.
-2. **Score decides.** Keep a change when its mean gain in score is `larger than noise`. Score gives partial credit, as the official tasks do, so
-   it also sees attempts that still fail but get more right.
-3. **Pass rate warns.** If a case loses two or more of its three passes, find out why from those attempts before you keep the change. One lost
-   pass is usually luck.
-4. **A tie keeps the baseline.** If the change still looks promising, continue once with `--repeats 6` and then decide. Do not go on adding
+1. **Baseline first.** Run it alone on the comparison panel, as in step 4 above. This shows which cases are too easy or too hard, and every later
+   candidate reuses it.
+2. **Score decides.** Keep a general change, such as a new prompt or an added checking step, if its mean gain in score on that panel is
+   `larger than noise`. Score gives partial credit, as the official tasks do, so it also sees attempts that still fail but get more right.
+3. **Judge a fix for one known failure on the case that shows it,** such as `trn-mcp-01` for MCP tools, with `--repeats 6` and an `--out` folder
+   of its own. Keep it if the gain in score there is `larger than noise`, and the comparison panel shows no loss that is. The panel alone would
+   miss most such fixes.
+4. **Pass rate warns.** If a case loses two or more of its three passes, read those attempts before you keep the change. That is a reason to
+   look, not to reject: with nothing changed it still happens in 2 to 6 of 10 comparisons.
+5. **A tie keeps the baseline.** If the change still looks promising, continue once with `--repeats 6` and then decide. Do not go on adding
    repeats until it wins.
-5. **Eight cases are not the competition.** The version to submit also has to hold up on the official tasks and, once, on the release panel.
+6. **The lab is not the competition.** What you submit also has to hold up with the final `google-cloud` model, on the official tasks and, once,
+   on the release panel.
 
-In simulated comparisons where nothing had changed, this rule kept a change by luck about 3 times in 100, or 5 with the one extension. It noticed
-a real gain of about 0.1 half of the time with 3 repeats, and about three quarters of the time with 6.
+How far to trust this, from simulated comparisons:
+
+| Compared on | Kept by luck, with nothing changed | A real fix is noticed |
+|---|---|---|
+| The panel, 3 repeats | 3 in 100 | 1 to 2 times in 10 if it fixes one hard case, 3 to 5 if two, 5 to 7 if three |
+| The panel, continued to 6 | 5 in 100 | 2 to 3 times in 10 if it fixes one hard case, 5 to 7 if two, 8 to 9 if three |
+| The one case it is for, 6 repeats | 4 in 100 | 8 to 9 times in 10 |
+
+Luck adds up: after ten changes that do nothing, the chance that at least one was kept is about 1 in 7. The release panel is there to catch that.
 
 ## Panels
 
@@ -271,7 +292,9 @@ Docker. The generators and tests in `authoring/` are in our working copy, not in
 
 ## Deferred
 
-- **The simulated failures against the real harness.** `labkit/evaluator.py` speaks the kit's messages in memory; it needs a WebSocket front.
+- **The simulated failures against the real harness.** `labkit/evaluator.py` plays them in memory, against scripted stand-ins. For a real harness
+  `run_harness.py` has to add them to the live session: a late or repeated reply, a save cut off half way, a cancelled session, an input that
+  changes midway. `sim-exectimeout-01` needs none of these, because its program really takes 150 seconds.
 - **Live calibration.** Run the comparison panel against the untouched baseline in fresh workspaces, then use the results to assess case difficulty and whether any proposed additions are needed.
 - **An IFC version of the pipe route**, once an IFC reader is available where the graders run.
 - **Independent review.** Have someone outside the authoring pass review the cases and expected answers, especially before treating the reserved panel as strong holdout evidence.

@@ -155,6 +155,9 @@ def test_compare() -> None:
     expect((row["pass_rate_change"], row["score_change"]) == (0.3333, 0.2667), "each case gives both changes as numbers")
     # by hand: passes 0,1,0 and 1,1,0 vary by 1/3 each: sqrt(1/9 + 1/9). Scores vary by 0.19 and 0.1633: sqrt(0.0633 + 0.0544)
     expect((rate["standard_error"], score["standard_error"]) == (0.4714, 0.3432), "each measure has its own standard error")
+    # by hand: 3 passes in 6 vary by 0.3, and 3 in 3 by nothing. Pooled that is 5 x 0.3 / 7, times 1/6 + 1/3: sqrt(0.1071)
+    uneven = compare(run({"c": ["1.0", "1.0", "1.0", 0.0, 0.0, 0.0]}), run({"c": ["1.0", "1.0", "1.0"]}))["summary"]["pass_rate"]
+    expect((uneven["standard_error"], uneven["larger_than_noise"]) == (0.3273, False), "a side with few attempts, all alike, does not make the noise look small")
     expect(rate["larger_than_noise"] is False and score["larger_than_noise"] is False, "one more pass in three attempts is within noise")
     alone = compare(run({"c": [0.2]}), run({"c": ["1.0"]}))
     expect(alone["summary"]["score"]["larger_than_noise"] is None and "single attempt" in alone["warnings"][0], "one attempt each leaves the noise unknown")

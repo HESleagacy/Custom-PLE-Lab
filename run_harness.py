@@ -400,7 +400,8 @@ def same_run(arm: Arm, args: argparse.Namespace) -> dict:
     old = suite.read_json(path) if path.is_file() else new
     changed = [k for k in new if old.get(k) != new[k] and k not in ("label", "harness") and (k, new[k]) != ("harness_files", None)]
     if changed:
-        raise SuiteError(f"{path.parent} was made with a different {' and '.join(changed)}; use a new --out folder")
+        cure = "use a new --out folder" if set(changed) - {"harness_commit", "harness_files"} else "give this harness another name"
+        raise SuiteError(f"{path.parent} was made with a different {' and '.join(changed)}; {cure}")
     return new
 
 

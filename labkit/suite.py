@@ -260,13 +260,23 @@ def _change(base: list, cand: list) -> float:
     return round(statistics.fmean(cand) - statistics.fmean(base), 4) + 0.0  # not -0.0
 
 
+def _noise(base: list, cand: list) -> float:
+    """How uncertain one case's change is: the variance of the difference between the two means.
+
+    Attempts of the same case and side show how much results move with nothing changed. Both sides are pooled. Otherwise a side
+    with few attempts, all alike by luck, would make the change look more certain than it is.
+    """
+    n, m = len(base), len(cand)
+    spread = ((n - 1) * statistics.variance(base) + (m - 1) * statistics.variance(cand)) / (n + m - 2)
+    return spread * (1 / n + 1 / m)
+
+
 def _overall(pairs: list) -> dict:
     """Says how one measure moved. `pairs` holds each case's baseline and candidate values, one value per attempt."""
     moves = [_change(*pair) for pair in pairs]
     mean, error = _mean(moves), None
     if pairs and all(len(values) > 1 for pair in pairs for values in pair):
-        # Repeats of the same case and arm show how much results move with nothing changed.
-        error = round(math.sqrt(sum(statistics.variance(v) / len(v) for pair in pairs for v in pair)) / len(pairs), 4)
+        error = round(math.sqrt(sum(_noise(*pair) for pair in pairs)) / len(pairs), 4)
     return {"improved": sum(m > 0 for m in moves), "regressed": sum(m < 0 for m in moves), "same": sum(m == 0 for m in moves),
             "mean_change": mean, "standard_error": error, "larger_than_noise": None if error is None else abs(mean) > 2 * error}
 
