@@ -229,6 +229,15 @@ def _mean(values: list):
     return round(statistics.fmean(values), 4) if values and all(v is not None for v in values) else None
 
 
+SPLIT = ("new_input_tokens", "cached_tokens", "output_tokens")
+
+
+def _tokens(usage: dict) -> dict:
+    """Splits an attempt's tokens by what they cost; unknown stays None."""
+    read, cached, out = (usage.get(k) for k in ("input_tokens", "cache_read_tokens", "output_tokens"))
+    return dict(zip(SPLIT, (None if read is None or cached is None else read - cached, cached, out)))
+
+
 def _side(results: list) -> dict:
     valid = [r for r in results if r["outcome"] in ("pass", "fail")]
     return {
@@ -243,6 +252,8 @@ def _side(results: list) -> dict:
         "runtime_sec": _mean([r["runtime_sec"] for r in valid]),
         "requests": _mean([r["requests"] for r in valid]),
         "tokens": _mean([sum(r["usage"][k] for k in USAGE[:2]) if all(r["usage"][k] is not None for k in USAGE[:2]) else None for r in valid]),
+        # A cached token costs a small part of a new one, so the total alone hides what a change really costs.
+        **{k: _mean([_tokens(r["usage"])[k] for r in valid]) for k in SPLIT},
         "cost_usd": _mean([r["cost_usd"] for r in valid]),
         "reasons": sorted({x for r in valid for x in r["reasons"]}),
     }
@@ -326,7 +337,7 @@ def compare(base: dict, cand: dict) -> dict:
     elif fewest == 2:
         warnings.append("at least one case has fewer than three attempts per arm, so the noise estimate is rough, even if it is 0")
     total = {f"{side}_{k}": _mean([r[side][k] for r in rows]) for side in ("baseline", "candidate")
-             for k in ("pass_rate", "score", "runtime_sec", "requests", "tokens", "cost_usd")}
+             for k in ("pass_rate", "score", "runtime_sec", "requests", "tokens", *SPLIT, "cost_usd")}
     return {
         "schema": "ple-lab/comparison/2",
         "baseline": base["run"], "candidate": cand["run"],

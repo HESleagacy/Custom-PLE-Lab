@@ -121,7 +121,8 @@ def _print_means(total: dict) -> None:
         error = "" if moved["standard_error"] is None else f" (standard error {moved['standard_error']:.3f})"
         print(f"  {name:12} {total[f'baseline_{key}']:.3f} -> {total[f'candidate_{key}']:.3f} {moved['mean_change']:+.3f}  {noise}{error}; "
               f"{moved['improved']} improved, {moved['regressed']} regressed, {moved['same']} same")
-    for key, name, digits in (("runtime_sec", "seconds", 0), ("requests", "requests", 0), ("tokens", "tokens", 0), ("cost_usd", "cost in USD", 2)):
+    for key, name, digits in (("runtime_sec", "seconds", 0), ("requests", "requests", 0), ("tokens", "tokens", 0), ("new_input_tokens", "  new input", 0),
+                              ("cached_tokens", "  cached input", 0), ("output_tokens", "  output", 0), ("cost_usd", "cost in USD", 2)):
         values = [total[f"{side}_{key}"] for side in ("baseline", "candidate")]
         print(f"  {name:12} {' -> '.join('unknown' if v is None else f'{v:,.{digits}f}' for v in values)}")
 
