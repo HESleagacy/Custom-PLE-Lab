@@ -56,6 +56,7 @@ def samples(case: Case, name: str) -> None:
 
 
 CABLE, SCRIPTED = "ele-feeder-01a", "sim-cancel-01"
+VERSION = json.loads((LAB / "oracles" / CABLE / "case.json").read_text(encoding="utf-8"))["version"]
 CHANGES = [  # (case, what is changed, the change, the part of the pin that must notice)
     (CABLE, "the brief", lambda c: add(c.fixture / "brief.md"), "fixture_sha256"),
     (CABLE, "an input file", lambda c: add(c.fixture / "inputs" / "load_list.csv"), "fixture_sha256"),
@@ -74,7 +75,7 @@ CHANGES = [  # (case, what is changed, the change, the part of the pin that must
     (CABLE, "what a variant says it changes", setting("variant", {"kind": "other"}), "support_sha256"),
     (CABLE, "another budget setting", setting("budget", {"agent_timeout_sec": 1200, "requests": 5}), "support_sha256"),
     (CABLE, "its design note", lambda c: add(c.oracle / "NOTES.md"), None),
-    (CABLE, "the layout of case.json", setting("version", 1), None),
+    (CABLE, "the layout of case.json", setting("version", VERSION), None),
     (CABLE, "files this machine adds", lambda c: (add(c.fixture / "inputs" / ".DS_Store"), add(c.oracle / "samples" / "__pycache__" / "x")), None),
 ]
 
@@ -119,7 +120,7 @@ def test_pins_command(scratch: Path) -> None:
     expect(code == 1 and "PIN" in said, "`fast` reports it too")
     code, said = cli("pins", "--write")
     expect(code == 2 and f"{CABLE} (time limit)" in said, "a changed case is not pinned again under its old version")
-    path.write_text(path.read_text(encoding="utf-8").replace('"version": 1', '"version": 2'), encoding="utf-8")
+    path.write_text(path.read_text(encoding="utf-8").replace(f'"version": {VERSION}', f'"version": {VERSION + 1}'), encoding="utf-8")
     expect(cli("pins", "--write")[0] == 0 and cli("pins")[0] == 0, "it is once the version is raised")
     reserved = json.loads((lab / "panels" / "release.json").read_text(encoding="utf-8"))["cases"]
     pinned = json.loads((lab / "panels" / "pins.json").read_text(encoding="utf-8"))["cases"]

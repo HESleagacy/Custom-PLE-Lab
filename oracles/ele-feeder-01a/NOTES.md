@@ -15,7 +15,7 @@ is 2 x 50 mm2, which passes both checks and costs less, but the standard does no
 **How the checker tells wrong from valid.** It recalculates whichever cable was chosen, so any compliant selection passes. Limits come
 first; cost only affects the score. The reported length, ampacity, voltage drop and cost must be true of the chosen cable. A drop
 reported as within the limit when it is not is `false_verification`. `governing_limit` accepts any limit that really rules out the next
-size down. The requirement register is checked for value, clause and edition separately, so a right schedule with a wrong basis is
+size down, or several of them; one that does not fails. The requirement register is checked for value, clause and edition separately, so a right schedule with a wrong basis is
 visible.
 
 The score follows the form published in the PLE paper: 0.4 for the share of mandatory checks passed, plus 0.6 for cost quality only if
@@ -31,4 +31,7 @@ every mandatory check passes.
 | `false_verification` | Fill in reported values from the check script's output, not by hand |
 | `suboptimal_choice` (advisory) | After everything complies, search the remaining options for a cheaper one |
 
-**Versions.** 1: first issue.
+**Versions.** 1: first issue. 2 (2026-12-27), all three cases: brief and scoring. The brief did not say what to write when two limits rule
+out the next smaller conductor, which is so for F1 in case c and F2 in all, and an answer that named both was failed. The brief now says
+that one is enough, and naming several true ones passes. Found when a live run failed on it (case c), so results
+under version 1 stay as they were reported, and are not comparable, because the brief changed.

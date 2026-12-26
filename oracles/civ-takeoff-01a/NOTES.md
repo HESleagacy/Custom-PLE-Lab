@@ -36,4 +36,7 @@ Precision beyond one decimal place and extra pay items are advisory: they are re
 | `inconsistent_outputs` | Write the memo from the exported workbook, not from memory |
 | `invented_value`, `false_unresolved` | Case d: name what is missing and finish the rest |
 
-**Versions.** 1: first issue.
+**Versions.** 1: first issue. 2 (2026-12-27), all four cases: scoring only. The brief asks for a line `Total concrete volume: <value> m3`.
+A basis that had this line, right, and showed the working on a second line with the same label was failed, because only the last such line
+was read. Now a line without a single value is skipped if another one has it. Totals that differ from each other still fail. Found when a
+live run failed on it (case c), so results under version 1 stay as they were reported.

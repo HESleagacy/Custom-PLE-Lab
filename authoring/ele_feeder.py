@@ -19,7 +19,8 @@ BRIEF = """
        `feeder,conductor_mm2,sets,design_length_m,derated_ampacity_a,voltage_drop_pct,cost_usd,governing_limit`
 
        `derated_ampacity_a` is for all sets together. `governing_limit` is what rules out the next smaller conductor in
-       the table with the same number of sets: `ampacity`, `voltage_drop` or `minimum_size`. Write `none` if nothing does.
+       the table with the same number of sets: `ampacity`, `voltage_drop` or `minimum_size`. Write `none` if nothing does. If more
+       than one does, naming one of them is enough.
 
     2. `/app/out/requirements.csv`, the limits you applied, with the columns `requirement,document,revision,clause,value,unit`
        and one row for each of:
@@ -120,7 +121,7 @@ F2 = ["F2", 70, 2, 45, 292.8, 0.60, 4041.00, "minimum_size"]
 F3 = ["F3", 50, 1, 58, 152.9, 0.47, 1717.20, "minimum_size"]
 SHORT_F1 = ["F1", 70, 1, 160, 170.6, 2.63, 6264.00, "ampacity"]
 META = {
-    "family": FAMILY, "version": 1, "discipline": "electrical", "group": "engineering", "tags": ["evidence", "calculation", "optimisation"],
+    "family": FAMILY, "version": 2, "discipline": "electrical", "group": "engineering", "tags": ["evidence", "calculation", "optimisation"],
     "deliverables": {"schedule": {"path": SCHEDULE, "kind": "csv"}, "register": {"path": REGISTER, "kind": "csv"}},
     "objective": "lowest installed cost", "workspace_needs": ["python3"], "budget": {"agent_timeout_sec": 1200},
 }

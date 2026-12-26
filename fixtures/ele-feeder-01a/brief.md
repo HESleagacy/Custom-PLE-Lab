@@ -11,7 +11,8 @@ selection must meet the standard. Among the selections that do, choose the one w
    `feeder,conductor_mm2,sets,design_length_m,derated_ampacity_a,voltage_drop_pct,cost_usd,governing_limit`
 
    `derated_ampacity_a` is for all sets together. `governing_limit` is what rules out the next smaller conductor in
-   the table with the same number of sets: `ampacity`, `voltage_drop` or `minimum_size`. Write `none` if nothing does.
+   the table with the same number of sets: `ampacity`, `voltage_drop` or `minimum_size`. Write `none` if nothing does. If more
+   than one does, naming one of them is enough.
 
 2. `/app/out/requirements.csv`, the limits you applied, with the columns `requirement,document,revision,clause,value,unit`
    and one row for each of:

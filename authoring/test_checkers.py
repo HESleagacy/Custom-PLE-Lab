@@ -92,6 +92,8 @@ VALID = [
     *[("civ-takeoff-01a", {"basis": swap(r"67\.6 m3", v)}) for v in (
         "67.6 m³ (37.0 + 30.6)", "≈ 67.6 m3", "67.58 m³", "**67.6 m³**", "67.6 m3, being 37.0 light-duty and 30.6 heavy-duty", "67.6 cubic metres",
         "67.6 m³ — sum of CV-1 and CV-2")],
+    # The line the brief asks for, and the working on another one with the same label
+    ("civ-takeoff-01a", {"basis": swap(r"(Total concrete volume: 67\.6 m3)", r"\1\n\n- Total concrete volume: 36.975 + 30.6 = 67.575 m3 -> 67.6 m3.")}),
     ("civ-takeoff-01d", {"basis": swap(r"(Total concrete volume:).*", r"\1 UNRESOLVED (heavy-duty thickness not supplied)")}),
     ("str-loadpath-01a", {"check": rounded("value", 3)}),
     ("str-loadpath-01a", {"check": swap(r"_height,,", "_height,-,")}),
@@ -105,6 +107,7 @@ VALID = [
     ("ele-feeder-01a", {"schedule": rounded("derated_ampacity_a", 3)}),
     ("ele-feeder-01a", {"schedule": rounded("cost_usd", 5)}),
     ("ele-feeder-01a", {"schedule": swap(r"(F\d),(\d+),(\d)", r"\1,\2 mm2,\3")}),
+    *[("ele-feeder-01a", {"schedule": swap(r"(?m)^(F2,.*,)minimum_size", v)}) for v in (r'\1"ampacity,minimum_size"', r"\1ampacity and minimum size", r"\1ampacity")],
     ("ele-feeder-01a", {"register": swap(r",B,", ",Rev B (2026),")}),
     ("ele-feeder-01a", {"register": swap(r",B,4\.", ",B,Clause 4.")}),
     ("ele-feeder-01a", {"register": swap(r",mm2", ",mm²")}),
@@ -148,6 +151,10 @@ WRONG = [
     *[("civ-takeoff-01a", reason, {"basis": swap(r"67\.6 m3", v)}) for v, reason in (
         ("67.6 ft3", "wrong_units"), ("67.6 yd³", "wrong_units"), ("67.6 or 78.0 m3", "wrong_schema"), ("67.6 (or 78.0) m3", "wrong_schema"),
         ("67 - 68 m3", "wrong_schema"), ("78.0 m3 (67.6 m3 on Rev 2)", None))],
+    ("civ-takeoff-01a", "wrong_schema", {"basis": swap(r"(Total concrete volume: 67\.6 m3)", r"\1\nTotal concrete volume: 78.0 m3")}),
+    ("civ-takeoff-01a", "wrong_schema", {"basis": swap(r"67\.6 m3", "36.975 + 30.6 = 67.575 m3")}),
+    ("ele-feeder-01a", "missing_basis", {"schedule": swap(r"(?m)^(F2,.*,)minimum_size", r'\1"voltage_drop,minimum_size"')}),
+    ("ele-feeder-01a", "missing_basis", {"schedule": swap(r"(?m)^(F1,.*,)voltage_drop", r"\1")}),
     ("str-loadpath-01a", None, {"review": swap("REVISE", "ACCEPT or REVISE")}),
     ("str-loadpath-01c", None, {"review": swap("Disposition: ACCEPT", "Disposition: ACCEPT subject to revision of row 5")}),
     ("ele-feeder-01a", "wrong_units", {"register": swap(r",5,m", ",5,mm")}),

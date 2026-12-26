@@ -162,7 +162,7 @@ GOOD2 = output([184.9, 122.4, 10.8, 37.0, 30.6], 67.6)
 GOOD3 = output([236.9, 122.4, 10.8, 47.4, 30.6], 78.0, 3)
 F = office.Formula
 META = {
-    "family": FAMILY, "version": 1, "discipline": "civil", "group": "engineering",
+    "family": FAMILY, "version": 2, "discipline": "civil", "group": "engineering",
     "deliverables": {"takeoff": {"path": BOOK, "kind": "xlsx"}, "basis": {"path": BASIS, "kind": "text"}},
     "workspace_needs": ["python3", "openpyxl"], "budget": {"agent_timeout_sec": 1200},
 }

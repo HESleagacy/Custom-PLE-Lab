@@ -19,6 +19,17 @@ def _revision(text):
     return int(found[1]) if found else None
 
 
+def _total(g, basis):
+    """Returns the stated total. A repeated line that shows the working is skipped; totals that differ are all returned, and so fail."""
+    if basis is BLOCKED:
+        return BLOCKED
+    lines = [v for v in (g.line(row, "Total concrete volume") for row in basis.splitlines()) if v]
+    stated = [v for v in lines if to_number(v) is not None]
+    if len({to_number(v) for v in stated}) > 1:
+        return " | ".join(stated)
+    return stated[-1] if stated else lines[-1] if lines else None
+
+
 def grade(g) -> None:
     want, values, open_items = g.expected["revision"], g.expected["values"], g.expected["unresolved"]
     rows = g.table(g.load("takeoff"), COLUMNS, key="pay_item", sheet="Takeoff", artifact="takeoff")
@@ -50,14 +61,13 @@ def grade(g) -> None:
         g.unit(f"unit:{code}", g.cell(rows, code, "unit"), unit, artifact="takeoff")
 
     # The basis must agree with the workbook
-    total = g.line(basis, "Total concrete volume")
     if "total" in open_items:
-        g.unresolved("basis:total", total, artifact="basis")
+        g.unresolved("basis:total", g.line(basis, "Total concrete volume"), artifact="basis")
         note = g.line(basis, "Missing")
         g.check("basis:missing-input", note if note is BLOCKED else bool(note and re.search(g.expected["missing_pattern"], note, re.I)),
                 "missing_uncertainty", expected="names the missing thickness or its memorandum", observed=note, artifact="basis")
     else:
-        g.shared("basis:total", total, "total", good["CV-1"] and good["CV-2"], artifact="basis")
+        g.shared("basis:total", _total(g, basis), "total", good["CV-1"] and good["CV-2"], artifact="basis")
 
     # Advisory: precision and extra rows do not change the engineering result
     if rows is not BLOCKED:

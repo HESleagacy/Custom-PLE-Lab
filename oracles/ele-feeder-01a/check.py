@@ -117,8 +117,9 @@ def grade(g) -> None:
                      {"value": sets * bare["price"] * real["length"], "reason": "missed_allowance", "why": "termination cost left out"}]}, artifact="schedule")
         smaller = max((s for s in cables if s < size), default=None)
         limits = _design(load, cables[smaller], smaller, sets, rule)["broken"] if smaller else ["minimum_size"]
-        stated = said(g.cell(schedule, name, "governing_limit")).lower().replace(" ", "_").replace("-", "_")
-        g.check(f"{name}:governing_limit", stated in (limits or ["none"]), "missing_basis", expected=limits or ["none"], observed=stated,
+        stated = said(g.cell(schedule, name, "governing_limit")).lower()
+        named = [w.strip().replace(" ", "_").replace("-", "_") for w in re.split(r"[,;/+&]|\band\b", stated)]
+        g.check(f"{name}:governing_limit", all(n in (limits or ["none"]) for n in named), "missing_basis", expected=limits or ["none"], observed=stated,
                 detail=f"what rules out {sets} x {smaller} mm2", artifact="schedule")
 
     if compliant and schedule is not BLOCKED:
