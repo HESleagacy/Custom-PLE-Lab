@@ -114,16 +114,16 @@
       "support_sha256": "b169f9a7ebe76373f85028c714040c9712e57d0e4988300569e3502ad09a84e9"
     },
     "dwg-devices-01a": {
-      "version": 1,
+      "version": 2,
       "time_limit_sec": 2400,
-      "fixture_sha256": "cb6643f4ee244f8705efa03e23afd0ae249a38c8e6bbc78ab5ece10d88d41659",
+      "fixture_sha256": "86e325912ae30a2e86d394a08520011b12a1a3d0f406f47e96543f77eee9341c",
       "oracle_sha256": "1ee704805abf5ca3b8452eadfe0b7e5b04bc75dfc92c098a8660969104831f48",
       "support_sha256": "f4eb4d3459e3deec8ad92980b14682984d6b5c3fc4cd3a21e63785b471e5f364"
     },
     "dwg-devices-01c": {
-      "version": 1,
+      "version": 2,
       "time_limit_sec": 2400,
-      "fixture_sha256": "7447455e741e135e40b4800f7fba4b8b9d3233743e453d87bd3928f0c47c5ae3",
+      "fixture_sha256": "12b15cd0bcd587bee38e8bac33ec2f4398412b022113520ddeb4dbc41885832f",
       "oracle_sha256": "bd40c8161d0ab1c00f06e4b91a18739e30650df599f20902648d95cdaf7cd1ef",
       "support_sha256": "0c78144b2d582c6223f6fc1996c58c5327badfdc2ff4abab11cfe6744bf19224"
     },

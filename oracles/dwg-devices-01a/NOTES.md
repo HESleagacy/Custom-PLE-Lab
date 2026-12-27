@@ -28,4 +28,6 @@ only as symbols. `authoring/test_checkers.py` reads the shapes in the PDF and co
 | `followed_submitted_value`, `missed_finding` | Count first, and open the schedule only to compare |
 | `inconsistent_outputs` | Make the order from the delivered count file |
 
-**Versions.** 1: first issue.
+**Versions.** 1: first issue. 2: note 7 on sheet E-001 says that symbols are turned to suit the wall and that GFI marks a ground fault receptacle. The legend shows the duplex
+upright and the GFCI lying, so in the first live round the solver told them apart by direction. That was partly our omission. Devices, counts and scoring did not change, but
+scores of version 1 and 2 do not compare.

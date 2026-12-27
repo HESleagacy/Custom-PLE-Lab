@@ -253,7 +253,8 @@ def notes_sheet(sketch: str):
              "3. The plan is split over sheets E-101 and E-102 at a match line. What a sheet shows beyond the match line is for reference and is supplied under the other sheet.",
              "4. The devices of rooms marked TYP. are drawn once, on the enlarged plan they refer to. Every such room gets all devices of that plan. Mirrored rooms get the same.",
              "5. A sketch (ASK) that has been issued replaces the part of the plan that it shows. A sketch that has not been issued has no effect.",
-             "6. Where the device schedule and the drawings differ, the drawings govern."]
+             "6. Where the device schedule and the drawings differ, the drawings govern.",
+             "7. On the plans, symbols are turned to suit the wall they stand on. A ground fault receptacle always has the letters GFI beside it."]
     for n, line in enumerate(lines):
         sheet.text(50, 496 - 20 * n, line, 10)
     sheet.text(50, 350, "SHEET LIST", 13, True)
@@ -295,7 +296,7 @@ def output(schedule: dict, counts: dict, reported=None) -> tuple:
     return files, f"The order is {sum(r[3] for r in rows)} cartons."
 
 
-META = {"family": FAMILY, "version": 1, "discipline": "electrical", "group": "hard", "tags": ["drawings", "evidence", "calculation"],
+META = {"family": FAMILY, "version": 2, "discipline": "electrical", "group": "hard", "tags": ["drawings", "evidence", "calculation"],
         "deliverables": {"count": {"path": COUNT, "kind": "csv"}, "differences": {"path": DIFFERENCES, "kind": "csv"}, "order": {"path": ORDER, "kind": "csv"}},
         "workspace_needs": ["python3", "a PDF reader"], "budget": {"agent_timeout_sec": 2400}}
 

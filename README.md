@@ -7,8 +7,9 @@ right evidence, and is a changed harness better than the baseline?
 - **Python 3.9 or later, nothing to install,** except to run a harness. Run `lab.py` from this folder.
 - **The hard panel is the one to improve against.** Its 16 cases are long, and each has 30 to 81 separate checks, so a better attempt scores higher
   even if both fail. The older comparison panel became too easy: in its last live round every case passed.
-- **No model has run on the hard panel yet.** Its graders are tested on known good and bad outputs. How hard it is stays unknown until the first live
-  round.
+- **The hard panel has had one live round** (27 December 2026, one attempt per case, our harness on a free development model): 9 of 16 cases were
+  perfect, average 0.73. The pipe routes and the device counts were the hardest. One attempt says little about small differences. The
+  device counts have a new version since then, because the drawings did not say that symbols are turned.
 
 ## Start here
 
